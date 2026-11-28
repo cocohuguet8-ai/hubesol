@@ -175,3 +175,13 @@ Closed items checked: HQ-145 neutral labels (use labels are Fill the gap / Put i
 
 - Key Word Transformation: none written. No natural on-level KWT exists for a vs an at A1 (the choice is only a/an); the KWT requirement is per hub.
 - `npm run e2e`: the harness only plays verb-tenses pages; run against a temporary copy of this page, 58 of 62 checks pass and the 4 failures are the known Matching categoriesFirst limitation (same 4 on the original page, see PR #547).
+
+## v5 (28/11/2026): revisió a mà abans del retest
+
+| Ítem | Canvi | Motiu |
+|---|---|---|
+| Put it in order 2, 3, 4, 5, 8, 10, 17 | Accepten també l’ordenació amb el lloc o el temps al començament i coma (per exemple «On the last page, I made an error.»). | Segona ordenació natural que abans es rebutjava (regla 1). |
+| Find the mistake 10 | «a RAF base» canviat per «a MRI scan». | «a RAF» té una lectura possible (RAF dit com una paraula); «a MRI» només en té una (regla 8). |
+| Quiz 3 | La tercera opció passa a «That was a unusual mistake.» | L’opció anterior parlava d’un altre nom («happy ending»), no d’un error. |
+
+Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → exit 0. `npm run lint`, `npm run build` i `audit_semantic.py` en verd. L’e2e no s’ha tornat a passar en aquesta ronda.

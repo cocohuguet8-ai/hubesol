@@ -93,7 +93,7 @@ One row per item (quiz + every practice section). `frame` = sentence with the ar
 | Find the mistake | 7 | — | <ART> + noun | an + o- word | My mum owns <ART> <O> shop. |
 | Find the mistake | 8 | — | <ART> + noun | an + silent h | She turned <ART> <SH> upside down. |
 | Find the mistake | 9 | — | <ART> + abbreviation | an + abbreviation (vowel letter name) | He works for <ART> <AV> team. |
-| Find the mistake | 10 | — | <ART> + abbreviation | an + abbreviation (vowel letter name) | My uncle lives near <ART> <AV> base. |
+| Find the mistake | 10 | — | <ART> + abbreviation | an + abbreviation (vowel letter name) | My uncle had <ART> <AV> scan last week. |
 | Find the mistake | 11 | — | <ART> + adjective + noun | an + vowel-sound adjective | That was <ART> <ADJV> film. |
 | Find the mistake | 12 | last year | <ART> + noun | a + “you” sound | He joined <ART> <JU> last year. |
 | Find the mistake | 13 | — | <ART> + noun | a + “you” sound | The book has <ART> <JU> about food. |
@@ -146,7 +146,7 @@ One row per item (quiz + every practice section). `frame` = sentence with the ar
 - Find the mistake 7: Why no context makes this correct: “a online” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
 - Find the mistake 8: Why no context makes this correct: “a hourglass” is impossible: ‘hourglass’ always has a silent h, so it starts with a vowel sound and cannot follow ‘a’.
 - Find the mistake 9: Why no context makes this correct: “a NBA” is impossible: the first letter name (“en”) is a vowel sound in every accent, so ‘a’ cannot go before it.
-- Find the mistake 10: Why no context makes this correct: “a RAF” is impossible: the first letter name (“ar”) is a vowel sound in every accent, so ‘a’ cannot go before it.
+- Find the mistake 10: Why no context makes this correct: “a MRI” is impossible: the first letter name (“em”) starts with a vowel sound in every accent, so ‘a’ cannot go before it.
 - Find the mistake 11: Why no context makes this correct: “a excellent” is impossible: ‘excellent’ starts with a vowel sound, and the article agrees with the next word, whatever the noun is.
 - Find the mistake 12: Why no context makes this correct: “an union” is impossible: ‘union’ starts with the consonant sound “you” in every accent, so ‘an’ cannot go before it.
 - Find the mistake 13: Why no context makes this correct: “an unit” is impossible: ‘unit’ starts with the consonant sound “you” in every accent, so ‘an’ cannot go before it.

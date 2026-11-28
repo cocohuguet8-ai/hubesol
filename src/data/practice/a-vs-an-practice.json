@@ -266,7 +266,19 @@
           "last",
           "page."
         ],
-        "orderHint": "The sentence starts with “I”. The article “an” goes directly before “error”, with nothing in between."
+        "orderHint": "The sentence starts with “I”. The article “an” goes directly before “error”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "alts": [
+          [
+            "on",
+            "the",
+            "last",
+            "page,",
+            "I",
+            "made",
+            "an",
+            "error."
+          ]
+        ]
       },
       {
         "use": "Put it in order",
@@ -279,7 +291,18 @@
           "the",
           "bed."
         ],
-        "orderHint": "The sentence starts with “He”. The article “an” goes directly before “insect”, with nothing in between."
+        "orderHint": "The sentence starts with “He”. The article “an” goes directly before “insect”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "alts": [
+          [
+            "under",
+            "the",
+            "bed,",
+            "he",
+            "found",
+            "an",
+            "insect."
+          ]
+        ]
       },
       {
         "use": "Put it in order",
@@ -293,7 +316,19 @@
           "the",
           "snow."
         ],
-        "orderHint": "The sentence starts with “The”. The article “an” goes directly before “igloo”, with nothing in between."
+        "orderHint": "The sentence starts with “The”. The article “an” goes directly before “igloo”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "alts": [
+          [
+            "in",
+            "the",
+            "snow,",
+            "the",
+            "children",
+            "built",
+            "an",
+            "igloo."
+          ]
+        ]
       },
       {
         "use": "Put it in order",
@@ -306,7 +341,18 @@
           "the",
           "kitchen."
         ],
-        "orderHint": "The sentence starts with “There”. The article “an” goes directly before “oven”, with nothing in between."
+        "orderHint": "The sentence starts with “There”. The article “an” goes directly before “oven”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "alts": [
+          [
+            "in",
+            "the",
+            "kitchen,",
+            "there",
+            "is",
+            "an",
+            "oven."
+          ]
+        ]
       },
       {
         "use": "Put it in order",
@@ -346,7 +392,20 @@
           "the",
           "river."
         ],
-        "orderHint": "The sentence starts with “We”. The article “an” goes directly before “hour-long”, with nothing in between."
+        "orderHint": "The sentence starts with “We”. The article “an” goes directly before “hour-long”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "alts": [
+          [
+            "by",
+            "the",
+            "river,",
+            "we",
+            "went",
+            "for",
+            "an",
+            "hour-long",
+            "walk."
+          ]
+        ]
       },
       {
         "use": "Put it in order",
@@ -375,7 +434,19 @@
           "the",
           "door."
         ],
-        "orderHint": "The sentence starts with “Please”. The article “an” goes directly before “ID”, with nothing in between."
+        "orderHint": "The sentence starts with “Please”. The article “an” goes directly before “ID”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "alts": [
+          [
+            "at",
+            "the",
+            "door,",
+            "please",
+            "show",
+            "an",
+            "ID",
+            "card."
+          ]
+        ]
       },
       {
         "use": "Put it in order",
@@ -464,7 +535,18 @@
           "the",
           "test."
         ],
-        "orderHint": "The sentence starts with “I”. The article “a” goes directly before “pen”, with nothing in between."
+        "orderHint": "The sentence starts with “I”. The article “a” goes directly before “pen”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "alts": [
+          [
+            "for",
+            "the",
+            "test,",
+            "I",
+            "need",
+            "a",
+            "pen."
+          ]
+        ]
       },
       {
         "use": "Put it in order",
@@ -1023,16 +1105,17 @@
         "tokens": [
           "My",
           "uncle",
-          "lives",
-          "near",
+          "had",
           "a",
-          "RAF",
-          "base."
+          "MRI",
+          "scan",
+          "last",
+          "week."
         ],
-        "errorIndex": 4,
+        "errorIndex": 3,
         "correction": "an",
         "type": "‘A’ before a letter said with a vowel sound",
-        "message": "‘RAF’ is said letter by letter, and “ar” is a vowel sound, so we need ‘an’. Correct phrase: “an RAF”."
+        "message": "‘MRI’ is said letter by letter, and “em” starts with a vowel sound, so we need ‘an’. Correct phrase: “an MRI”."
       },
       {
         "tokens": [
