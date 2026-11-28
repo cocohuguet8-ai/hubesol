@@ -4,163 +4,143 @@
   "level": "A1",
   "items": [
     {
-      "question": "I'd like ___ apple, please.",
+      "question": "Which sentence about a family member is correct?",
       "options": [
-        "a",
-        "—",
-        "the",
-        "an"
-      ],
-      "answer": 3,
-      "explanations": [
-        "'Apple' starts with a vowel sound, so use 'an'.",
-        "A singular countable noun needs an article here.",
-        "'The' would mean a specific apple already known.",
-        "Correct! 'An apple' — vowel sound."
-      ]
-    },
-    {
-      "question": "She studies at ___ university.",
-      "options": [
-        "an",
-        "a",
-        "the",
-        "—"
+        "My uncle is a engineer.",
+        "My uncle is an engineer.",
+        "My uncle is an dentist."
       ],
       "answer": 1,
       "explanations": [
-        "'University' starts with a 'you' sound, not a vowel sound.",
-        "Correct! 'A university' — the 'you' sound is a consonant sound.",
-        "'The university' would mean one specific university.",
-        "A singular countable noun needs an article here."
+        "‘A engineer’ is wrong. ‘Engineer’ starts with a vowel sound, so we need ‘an’ before it.",
+        "Correct! ‘Engineer’ starts with a vowel sound, so it takes ‘an’.",
+        "‘An dentist’ is wrong. ‘Dentist’ starts with a consonant sound, so ‘a’ is the right article."
       ]
     },
     {
-      "question": "We waited for ___ hour.",
+      "question": "Which sentence about a picnic is correct?",
       "options": [
-        "an",
-        "a",
-        "the",
-        "—"
+        "We sat under a eucalyptus tree.",
+        "We sat under an eucalyptus tree.",
+        "We sat under a old tree."
       ],
       "answer": 0,
       "explanations": [
-        "Correct! 'An hour' — silent h means a vowel sound.",
-        "The 'h' in 'hour' is silent, so it starts with a vowel sound.",
-        "'The hour' would refer to a specific hour.",
-        "A singular countable noun needs an article here."
+        "Correct! ‘Eucalyptus’ starts with the sound “you”, which is a consonant sound. We use ‘a’.",
+        "‘An eucalyptus tree’ is wrong. ‘Eucalyptus’ is spelt with a vowel letter but starts with the consonant sound “you”.",
+        "‘A old tree’ is wrong. The article goes with ‘old’, which starts with a vowel sound. The noun after it does not decide."
       ]
     },
     {
-      "question": "He's ___ honest man.",
+      "question": "Which sentence about a mistake is correct?",
       "options": [
-        "a",
-        "the",
-        "an",
-        "—"
+        "That was a honest mistake.",
+        "That was an happy ending.",
+        "That was an honest mistake."
       ],
       "answer": 2,
       "explanations": [
-        "The 'h' in 'honest' is silent → vowel sound.",
-        "'The honest man' would point to a specific one.",
-        "Correct! 'An honest man' — silent h.",
-        "A singular countable noun needs an article here."
+        "‘A honest mistake’ is wrong. The h in ‘honest’ is silent, so the word starts with a vowel sound and needs ‘an’.",
+        "‘An happy ending’ is wrong. The h in ‘happy’ is pronounced, so the word starts with a consonant sound.",
+        "Correct! The h in ‘honest’ is silent, so the word starts with a vowel sound. We use ‘an’."
       ]
     },
     {
-      "question": "That's ___ useful idea.",
+      "question": "Which sentence about a student is correct?",
       "options": [
-        "an",
-        "—",
-        "the",
-        "a"
+        "My sister is a MBA student.",
+        "My sister is an MBA student.",
+        "My sister is an TV presenter."
       ],
-      "answer": 3,
+      "answer": 1,
       "explanations": [
-        "'Useful' starts with a 'you' sound, not a vowel sound.",
-        "A singular countable noun needs an article here.",
-        "'The useful idea' would point to a specific one.",
-        "Correct! 'A useful idea' — the 'you' sound is a consonant sound."
+        "‘A MBA student’ is wrong. ‘MBA’ is said letter by letter, and “em” is a vowel sound, so we need ‘an’.",
+        "Correct! We say ‘MBA’ letter by letter, and “em” starts with a vowel sound. We use ‘an’.",
+        "‘An TV presenter’ is wrong. ‘TV’ is said letter by letter, and “tee” is a consonant sound, so we need ‘a’."
       ]
     },
     {
-      "question": "My uncle is ___ MP.",
+      "question": "Which sentence about shopping is correct?",
       "options": [
-        "an",
-        "a",
-        "the",
-        "—"
+        "I bought a one-day pass.",
+        "I bought an one-day pass.",
+        "I bought a anorak."
       ],
       "answer": 0,
       "explanations": [
-        "Correct! 'An MP' — the letter M sounds like 'em'.",
-        "'MP' is said 'em-pee', starting with a vowel sound.",
-        "'The MP' would point to a specific one.",
-        "A singular countable noun needs an article here."
+        "Correct! ‘One-day’ starts with “one”, said “wun”, so it begins with a consonant sound. We use ‘a’.",
+        "‘An one-day pass’ is wrong. ‘One-day’ starts with “one”, said “wun”, which is a consonant sound.",
+        "‘A anorak’ is wrong. ‘Anorak’ starts with a vowel sound, so we need ‘an’ before it."
       ]
     },
     {
-      "question": "They live in ___ European city.",
+      "question": "Which sentence about a home is correct?",
       "options": [
-        "an",
-        "the",
-        "a",
-        "—"
+        "They live in a untidy flat.",
+        "They live in an quiet street.",
+        "They live in an untidy flat."
       ],
       "answer": 2,
       "explanations": [
-        "'European' starts with a 'you' sound, not a vowel sound.",
-        "'The European city' would point to a specific one.",
-        "Correct! 'A European city' — the 'you' sound.",
-        "A singular countable noun needs an article here."
+        "‘A untidy flat’ is wrong. The article goes with ‘untidy’, which starts with a vowel sound. The noun after it does not decide.",
+        "‘An quiet street’ is wrong. The article goes with ‘quiet’, which starts with a consonant sound, even if the noun after it does not.",
+        "Correct! The word right after the article is ‘untidy’, and it starts with a vowel sound. We use ‘an’."
       ]
     },
     {
-      "question": "Choose the correct version of: 'She had an one-hour meeting.'",
+      "question": "Which sentence about cooking is correct?",
       "options": [
-        "She had an one-hour meeting.",
-        "She had a one-hour meeting.",
-        "She had one-hour meeting.",
-        "She had the one-hour meeting."
+        "Mum made an small omelette.",
+        "Mum made a small omelette.",
+        "Mum made a omelette."
       ],
       "answer": 1,
       "explanations": [
-        "'An one-hour' is wrong — 'one' sounds like 'wun'.",
-        "Correct! 'One' starts with a 'wun' sound (a consonant sound) → 'a'.",
-        "A singular countable noun needs an article.",
-        "'The' would point to a specific meeting, changing the meaning."
+        "‘An small omelette’ is wrong. The article goes with ‘small’, which starts with a consonant sound, even if the noun after it does not.",
+        "Correct! The word right after the article is ‘small’, and it starts with a consonant sound. We use ‘a’.",
+        "‘A omelette’ is wrong. ‘Omelette’ starts with a vowel sound, so we need ‘an’ before it."
       ]
     },
     {
-      "question": "There's ___ umbrella by the door.",
+      "question": "Which sentence about a holiday is correct?",
       "options": [
-        "a",
-        "an",
-        "the",
-        "—"
-      ],
-      "answer": 1,
-      "explanations": [
-        "'Umbrella' starts with an 'uh' vowel sound.",
-        "Correct! 'An umbrella' — vowel sound.",
-        "'The umbrella' would mean a specific known one.",
-        "A singular countable noun needs an article here."
-      ]
-    },
-    {
-      "question": "Which pair is correct?",
-      "options": [
-        "an university, a hour",
-        "a hour, an university",
-        "an hour, a university",
-        "a hour, a university"
+        "We stayed in an hut.",
+        "We stayed in a apartment.",
+        "We stayed in a hut."
       ],
       "answer": 2,
       "explanations": [
-        "Both are wrong here.",
-        "Both are reversed here.",
-        "Correct! 'An hour' (silent h) and 'a university' ('you' sound).",
-        "'A hour' is wrong — 'hour' has a silent h."
+        "‘An hut’ is wrong. The h in ‘hut’ is pronounced, so the word starts with a consonant sound.",
+        "‘A apartment’ is wrong. ‘Apartment’ starts with a vowel sound, so we need ‘an’ before it.",
+        "Correct! The h in ‘hut’ is pronounced, so the word starts with a consonant sound. We use ‘a’."
+      ]
+    },
+    {
+      "question": "Which sentence about a job is correct?",
+      "options": [
+        "She is a DJ.",
+        "She is an DJ.",
+        "She is a NHS nurse."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correct! We say ‘DJ’ letter by letter, and “dee” starts with a consonant sound. We use ‘a’.",
+        "‘An DJ’ is wrong. ‘DJ’ is said letter by letter, and “dee” is a consonant sound, so we need ‘a’.",
+        "‘A NHS nurse’ is wrong. ‘NHS’ is said letter by letter, and “en” is a vowel sound, so we need ‘an’."
+      ]
+    },
+    {
+      "question": "Which sentence about ordering food is correct?",
+      "options": [
+        "I’d like a ice cream, please.",
+        "I’d like an ice cream, please.",
+        "I’d like an coffee, please."
+      ],
+      "answer": 1,
+      "explanations": [
+        "‘A ice cream’ is wrong. ‘Ice’ starts with a vowel sound, so we need ‘an’ before it.",
+        "Correct! ‘Ice’ starts with a vowel sound, so it takes ‘an’.",
+        "‘An coffee’ is wrong. ‘Coffee’ starts with a consonant sound, so ‘a’ is the right article."
       ]
     }
   ]

@@ -78,6 +78,8 @@ Some words start with **h** but the h is silent, so the first sound is a vowel.
 
 > ⚠️ Typical error: ~~a hour~~ → The *h* is silent: *an hour.*
 
+Words built from these keep the silent *h*: *hourly*, *honourable*, *honorary*.
+
 ### 3. Letters and abbreviations
 
 Say the letter's name: if it starts with a vowel sound, use *an*.
