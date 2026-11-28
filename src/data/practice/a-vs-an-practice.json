@@ -514,15 +514,28 @@
       {
         "use": "Put it in order",
         "tokens": [
-          "Put",
+          "The",
+          "boy",
+          "wore",
           "a",
           "hat",
-          "on,",
-          "it",
-          "is",
-          "cold."
+          "on",
+          "the",
+          "bus."
         ],
-        "orderHint": "The sentence starts with “Put”. The article “a” goes directly before “hat”, with nothing in between."
+        "orderHint": "The sentence starts with “The”. The article “a” goes directly before “hat”, with nothing in between. The place phrase can also open the sentence, with a comma.",
+        "alts": [
+          [
+            "on",
+            "the",
+            "bus,",
+            "the",
+            "boy",
+            "wore",
+            "a",
+            "hat."
+          ]
+        ]
       },
       {
         "use": "Put it in order",
@@ -599,83 +612,103 @@
     "pairs": [
       {
         "left": "___ ankle",
-        "right": "an"
+        "right": "an",
+        "reason": "‘Ankle’ starts with a vowel sound, so we say ‘an’."
       },
       {
         "left": "___ album",
-        "right": "an"
+        "right": "an",
+        "reason": "‘Album’ begins with the vowel sound “a”, so it takes ‘an’."
       },
       {
         "left": "___ elbow",
-        "right": "an"
+        "right": "an",
+        "reason": "‘Elbow’ begins with a vowel sound, so ‘an’."
       },
       {
         "left": "___ inch",
-        "right": "an"
+        "right": "an",
+        "reason": "‘Inch’ begins with a vowel sound, so ‘an’ goes before it."
       },
       {
         "left": "___ ostrich",
-        "right": "an"
+        "right": "an",
+        "reason": "‘Ostrich’ begins with a vowel sound, so we use ‘an’."
       },
       {
         "left": "___ octopus",
-        "right": "an"
+        "right": "an",
+        "reason": "‘Octopus’ begins with a vowel sound, so it needs ‘an’."
       },
       {
         "left": "___ upstairs room",
-        "right": "an"
+        "right": "an",
+        "reason": "‘Upstairs’ starts with the vowel sound “u” (as in “up”), so ‘an’."
       },
       {
         "left": "___ honorary degree",
-        "right": "an"
+        "right": "an",
+        "reason": "‘Honorary’ has a silent h, so it starts with a vowel sound: ‘an’."
       },
       {
         "left": "___ NHS nurse",
-        "right": "an"
+        "right": "an",
+        "reason": "‘NHS’ is said “en-aitch-ess”, which starts with a vowel sound: ‘an’."
       },
       {
         "left": "___ interesting book",
-        "right": "an"
+        "right": "an",
+        "reason": "‘Interesting’ starts with a vowel sound, so the article is ‘an’."
       },
       {
         "left": "___ angry dog",
-        "right": "an"
+        "right": "an",
+        "reason": "‘Angry’ starts with a vowel sound, so the article is ‘an’."
       },
       {
         "left": "___ unicycle",
-        "right": "a"
+        "right": "a",
+        "reason": "‘Unicycle’ starts with the consonant sound “yoo”, so ‘a’."
       },
       {
         "left": "___ useful map",
-        "right": "a"
+        "right": "a",
+        "reason": "‘Useful’ starts with the consonant sound “yoo”, so ‘a’."
       },
       {
         "left": "___ one-hour film",
-        "right": "a"
+        "right": "a",
+        "reason": "‘One’ is said “wun”, a consonant sound, so ‘a’."
       },
       {
         "left": "___ helicopter",
-        "right": "a"
+        "right": "a",
+        "reason": "The h in ‘helicopter’ is pronounced, so it starts with a consonant sound: ‘a’."
       },
       {
         "left": "___ spoon",
-        "right": "a"
+        "right": "a",
+        "reason": "‘Spoon’ starts with a consonant sound, so ‘a’."
       },
       {
         "left": "___ tractor",
-        "right": "a"
+        "right": "a",
+        "reason": "‘Tractor’ starts with the consonant sound “t”, so ‘a’."
       },
       {
         "left": "___ UK passport",
-        "right": "a"
+        "right": "a",
+        "reason": "‘UK’ is said “yoo-kay”, which starts with a consonant sound: ‘a’."
       },
       {
         "left": "___ DVD player",
-        "right": "a"
+        "right": "a",
+        "reason": "‘DVD’ is said “dee-vee-dee”, which starts with a consonant sound: ‘a’."
       },
       {
         "left": "___ yellow envelope",
-        "right": "a"
+        "right": "a",
+        "reason": "The word right after the article is ‘yellow’, which starts with the consonant sound “y”: ‘a’."
       }
     ]
   },
@@ -697,7 +730,7 @@
           "",
           "Not ‘a’: ‘airport’ starts with a vowel sound, so we need ‘an’ before it."
         ],
-        "explain": "Correct. ‘Airport’ starts with a vowel sound, so it takes ‘an’."
+        "explain": "‘Airport’ starts with a vowel sound, so it takes ‘an’."
       },
       {
         "use": "Choose the answer",
@@ -711,7 +744,7 @@
           "Not ‘a’: ‘engine’ starts with a vowel sound, so we need ‘an’ before it.",
           ""
         ],
-        "explain": "Correct. ‘Engine’ starts with a vowel sound, so it takes ‘an’."
+        "explain": "‘Engine’ starts with a vowel sound, so it takes ‘an’."
       },
       {
         "use": "Choose the answer",
@@ -725,7 +758,7 @@
           "Not ‘a’: ‘exam’ starts with a vowel sound, so we need ‘an’ before it.",
           ""
         ],
-        "explain": "Correct. ‘Exam’ starts with a vowel sound, so it takes ‘an’."
+        "explain": "‘Exam’ starts with a vowel sound, so it takes ‘an’."
       },
       {
         "use": "Choose the answer",
@@ -739,7 +772,7 @@
           "",
           "Not ‘a’: ‘ink’ starts with a vowel sound, so we need ‘an’ before it."
         ],
-        "explain": "Correct. ‘Ink’ starts with a vowel sound, so it takes ‘an’."
+        "explain": "‘Ink’ starts with a vowel sound, so it takes ‘an’."
       },
       {
         "use": "Choose the answer",
@@ -753,7 +786,7 @@
           "Not ‘a’: ‘instrument’ starts with a vowel sound, so we need ‘an’ before it.",
           ""
         ],
-        "explain": "Correct. ‘Instrument’ starts with a vowel sound, so it takes ‘an’."
+        "explain": "‘Instrument’ starts with a vowel sound, so it takes ‘an’."
       },
       {
         "use": "Choose the answer",
@@ -767,7 +800,7 @@
           "",
           "Not ‘a’: ‘olive’ starts with a vowel sound, so we need ‘an’ before it."
         ],
-        "explain": "Correct. ‘Olive’ starts with a vowel sound, so it takes ‘an’."
+        "explain": "‘Olive’ starts with a vowel sound, so it takes ‘an’."
       },
       {
         "use": "Choose the answer",
@@ -781,7 +814,7 @@
           "",
           "Not ‘a’: ‘underground’ starts with a vowel sound, so we need ‘an’ before it."
         ],
-        "explain": "Correct. ‘Underground’ starts with a vowel sound, so it takes ‘an’."
+        "explain": "‘Underground’ starts with a vowel sound, so it takes ‘an’."
       },
       {
         "use": "Choose the answer",
@@ -795,7 +828,7 @@
           "Not ‘a’: the h in ‘honourable’ is silent, so the word starts with a vowel sound and needs ‘an’.",
           ""
         ],
-        "explain": "Correct. The h in ‘honourable’ is silent, so the word starts with a vowel sound. We use ‘an’."
+        "explain": "The h in ‘honourable’ is silent, so the word starts with a vowel sound. We use ‘an’."
       },
       {
         "use": "Choose the answer",
@@ -809,7 +842,7 @@
           "",
           "Not ‘a’: ‘LED’ is said letter by letter, and “el” is a vowel sound, so we need ‘an’."
         ],
-        "explain": "Correct. We say ‘LED’ letter by letter, and “el” starts with a vowel sound. We use ‘an’."
+        "explain": "We say ‘LED’ letter by letter, and “el” starts with a vowel sound. We use ‘an’."
       },
       {
         "use": "Choose the answer",
@@ -823,7 +856,7 @@
           "Not ‘a’: the article goes with ‘awful’, which starts with a vowel sound. The noun after it does not decide.",
           ""
         ],
-        "explain": "Correct. The word right after the article is ‘awful’, and it starts with a vowel sound. We use ‘an’."
+        "explain": "The word right after the article is ‘awful’, and it starts with a vowel sound. We use ‘an’."
       },
       {
         "use": "Choose the answer",
@@ -837,7 +870,7 @@
           "Not ‘an’: ‘euro’ is spelt with a vowel letter but starts with the consonant sound “you”.",
           ""
         ],
-        "explain": "Correct. ‘Euro’ starts with the sound “you”, which is a consonant sound. We use ‘a’."
+        "explain": "‘Euro’ starts with the sound “you”, which is a consonant sound. We use ‘a’."
       },
       {
         "use": "Choose the answer",
@@ -851,7 +884,7 @@
           "",
           "Not ‘an’: ‘one-pound’ starts with “one”, said “wun”, which is a consonant sound."
         ],
-        "explain": "Correct. ‘One-pound’ starts with “one”, said “wun”, so it begins with a consonant sound. We use ‘a’."
+        "explain": "‘One-pound’ starts with “one”, said “wun”, so it begins with a consonant sound. We use ‘a’."
       },
       {
         "use": "Choose the answer",
@@ -865,7 +898,7 @@
           "",
           "Not ‘an’: ‘one-bedroom’ starts with “one”, said “wun”, which is a consonant sound."
         ],
-        "explain": "Correct. ‘One-bedroom’ starts with “one”, said “wun”, so it begins with a consonant sound. We use ‘a’."
+        "explain": "‘One-bedroom’ starts with “one”, said “wun”, so it begins with a consonant sound. We use ‘a’."
       },
       {
         "use": "Choose the answer",
@@ -879,7 +912,7 @@
           "Not ‘an’: the h in ‘hamster’ is pronounced, so the word starts with a consonant sound.",
           ""
         ],
-        "explain": "Correct. The h in ‘hamster’ is pronounced, so the word starts with a consonant sound. We use ‘a’."
+        "explain": "The h in ‘hamster’ is pronounced, so the word starts with a consonant sound. We use ‘a’."
       },
       {
         "use": "Choose the answer",
@@ -893,7 +926,7 @@
           "",
           "Not ‘an’: the h in ‘hostel’ is pronounced, so the word starts with a consonant sound."
         ],
-        "explain": "Correct. The h in ‘hostel’ is pronounced, so the word starts with a consonant sound. We use ‘a’."
+        "explain": "The h in ‘hostel’ is pronounced, so the word starts with a consonant sound. We use ‘a’."
       },
       {
         "use": "Choose the answer",
@@ -907,7 +940,7 @@
           "Not ‘an’: ‘guitar’ starts with a consonant sound, so ‘a’ is the right article.",
           ""
         ],
-        "explain": "Correct. ‘Guitar’ starts with a consonant sound, so it takes ‘a’."
+        "explain": "‘Guitar’ starts with a consonant sound, so it takes ‘a’."
       },
       {
         "use": "Choose the answer",
@@ -921,7 +954,7 @@
           "Not ‘an’: ‘menu’ starts with a consonant sound, so ‘a’ is the right article.",
           ""
         ],
-        "explain": "Correct. ‘Menu’ starts with a consonant sound, so it takes ‘a’."
+        "explain": "‘Menu’ starts with a consonant sound, so it takes ‘a’."
       },
       {
         "use": "Choose the answer",
@@ -935,7 +968,7 @@
           "",
           "Not ‘an’: ‘PE’ is said letter by letter, and “pee” is a consonant sound, so we need ‘a’."
         ],
-        "explain": "Correct. We say ‘PE’ letter by letter, and “pee” starts with a consonant sound. We use ‘a’."
+        "explain": "We say ‘PE’ letter by letter, and “pee” starts with a consonant sound. We use ‘a’."
       },
       {
         "use": "Choose the answer",
@@ -949,7 +982,7 @@
           "Not ‘an’: the article goes with ‘cold’, which starts with a consonant sound, even if the noun after it does not.",
           ""
         ],
-        "explain": "Correct. The word right after the article is ‘cold’, and it starts with a consonant sound. We use ‘a’."
+        "explain": "The word right after the article is ‘cold’, and it starts with a consonant sound. We use ‘a’."
       },
       {
         "use": "Choose the answer",
@@ -963,7 +996,7 @@
           "",
           "Not ‘an’: the article goes with ‘green’, which starts with a consonant sound, even if the noun after it does not."
         ],
-        "explain": "Correct. The word right after the article is ‘green’, and it starts with a consonant sound. We use ‘a’."
+        "explain": "The word right after the article is ‘green’, and it starts with a consonant sound. We use ‘a’."
       }
     ]
   },
@@ -985,6 +1018,20 @@
         "correction": "an",
         "type": "‘A’ before a vowel sound",
         "message": "‘Artist’ starts with a vowel sound, so we need ‘an’ before it. Correct phrase: “an artist”."
+      },
+      {
+        "tokens": [
+          "He",
+          "joined",
+          "an",
+          "union",
+          "last",
+          "year."
+        ],
+        "errorIndex": 2,
+        "correction": "a",
+        "type": "‘An’ before the sound “you”",
+        "message": "‘Union’ is spelt with a vowel letter but starts with the consonant sound “you”. Correct phrase: “a union”."
       },
       {
         "tokens": [
@@ -1015,6 +1062,21 @@
       },
       {
         "tokens": [
+          "The",
+          "book",
+          "has",
+          "an",
+          "unit",
+          "about",
+          "food."
+        ],
+        "errorIndex": 3,
+        "correction": "a",
+        "type": "‘An’ before the sound “you”",
+        "message": "‘Unit’ is spelt with a vowel letter but starts with the consonant sound “you”. Correct phrase: “a unit”."
+      },
+      {
+        "tokens": [
           "He",
           "lost",
           "a",
@@ -1027,6 +1089,20 @@
         "correction": "an",
         "type": "‘A’ before a vowel sound",
         "message": "‘Earring’ starts with a vowel sound, so we need ‘an’ before it. Correct phrase: “an earring”."
+      },
+      {
+        "tokens": [
+          "They",
+          "offered",
+          "me",
+          "an",
+          "one-year",
+          "contract."
+        ],
+        "errorIndex": 3,
+        "correction": "a",
+        "type": "‘An’ before the sound “wun”",
+        "message": "‘One-year’ starts with “one”, said “wun”, which is a consonant sound. Correct phrase: “a one-year”."
       },
       {
         "tokens": [
@@ -1046,6 +1122,32 @@
       },
       {
         "tokens": [
+          "My",
+          "dad",
+          "bought",
+          "an",
+          "hammer."
+        ],
+        "errorIndex": 3,
+        "correction": "a",
+        "type": "‘An’ before a pronounced h",
+        "message": "The h in ‘hammer’ is pronounced, so the word starts with a consonant sound. Correct phrase: “a hammer”."
+      },
+      {
+        "tokens": [
+          "I",
+          "bought",
+          "an",
+          "jacket",
+          "yesterday."
+        ],
+        "errorIndex": 2,
+        "correction": "a",
+        "type": "‘An’ before a consonant sound",
+        "message": "‘Jacket’ starts with a consonant sound, so ‘a’ is the right article. Correct phrase: “a jacket”."
+      },
+      {
+        "tokens": [
           "We",
           "saw",
           "a",
@@ -1058,6 +1160,20 @@
         "correction": "an",
         "type": "‘A’ before a vowel sound",
         "message": "‘Iguana’ starts with a vowel sound, so we need ‘an’ before it. Correct phrase: “an iguana”."
+      },
+      {
+        "tokens": [
+          "She",
+          "is",
+          "an",
+          "farmer",
+          "near",
+          "Figueres."
+        ],
+        "errorIndex": 2,
+        "correction": "a",
+        "type": "‘An’ before a consonant sound",
+        "message": "‘Farmer’ starts with a consonant sound, so ‘a’ is the right article. Correct phrase: “a farmer”."
       },
       {
         "tokens": [
@@ -1089,6 +1205,21 @@
       },
       {
         "tokens": [
+          "My",
+          "aunt",
+          "is",
+          "an",
+          "GP",
+          "in",
+          "Banyoles."
+        ],
+        "errorIndex": 3,
+        "correction": "a",
+        "type": "‘An’ before a letter said with a consonant sound",
+        "message": "‘GP’ is said letter by letter, and “gee” is a consonant sound, so we need ‘a’. Correct phrase: “a GP”."
+      },
+      {
+        "tokens": [
           "He",
           "works",
           "for",
@@ -1100,6 +1231,21 @@
         "correction": "an",
         "type": "‘A’ before a letter said with a vowel sound",
         "message": "‘NBA’ is said letter by letter, and “en” is a vowel sound, so we need ‘an’. Correct phrase: “an NBA”."
+      },
+      {
+        "tokens": [
+          "Eli",
+          "has",
+          "an",
+          "big",
+          "egg",
+          "for",
+          "lunch."
+        ],
+        "errorIndex": 2,
+        "correction": "a",
+        "type": "‘An’ before a consonant-sound adjective",
+        "message": "The article goes with ‘big’, which starts with a consonant sound, even if the noun after it does not. Correct phrase: “a big egg”."
       },
       {
         "tokens": [
@@ -1119,132 +1265,6 @@
       },
       {
         "tokens": [
-          "That",
-          "was",
-          "a",
-          "excellent",
-          "film."
-        ],
-        "errorIndex": 2,
-        "correction": "an",
-        "type": "‘A’ before a vowel-sound adjective",
-        "message": "The article goes with ‘excellent’, which starts with a vowel sound. The noun after it does not decide. Correct phrase: “an excellent film”."
-      },
-      {
-        "tokens": [
-          "He",
-          "joined",
-          "an",
-          "union",
-          "last",
-          "year."
-        ],
-        "errorIndex": 2,
-        "correction": "a",
-        "type": "‘An’ before the sound “you”",
-        "message": "‘Union’ is spelt with a vowel letter but starts with the consonant sound “you”. Correct phrase: “a union”."
-      },
-      {
-        "tokens": [
-          "The",
-          "book",
-          "has",
-          "an",
-          "unit",
-          "about",
-          "food."
-        ],
-        "errorIndex": 3,
-        "correction": "a",
-        "type": "‘An’ before the sound “you”",
-        "message": "‘Unit’ is spelt with a vowel letter but starts with the consonant sound “you”. Correct phrase: “a unit”."
-      },
-      {
-        "tokens": [
-          "They",
-          "offered",
-          "me",
-          "an",
-          "one-year",
-          "contract."
-        ],
-        "errorIndex": 3,
-        "correction": "a",
-        "type": "‘An’ before the sound “wun”",
-        "message": "‘One-year’ starts with “one”, said “wun”, which is a consonant sound. Correct phrase: “a one-year”."
-      },
-      {
-        "tokens": [
-          "My",
-          "dad",
-          "bought",
-          "an",
-          "hammer."
-        ],
-        "errorIndex": 3,
-        "correction": "a",
-        "type": "‘An’ before a pronounced h",
-        "message": "The h in ‘hammer’ is pronounced, so the word starts with a consonant sound. Correct phrase: “a hammer”."
-      },
-      {
-        "tokens": [
-          "I",
-          "bought",
-          "an",
-          "jacket",
-          "yesterday."
-        ],
-        "errorIndex": 2,
-        "correction": "a",
-        "type": "‘An’ before a consonant sound",
-        "message": "‘Jacket’ starts with a consonant sound, so ‘a’ is the right article. Correct phrase: “a jacket”."
-      },
-      {
-        "tokens": [
-          "She",
-          "is",
-          "an",
-          "farmer",
-          "near",
-          "Figueres."
-        ],
-        "errorIndex": 2,
-        "correction": "a",
-        "type": "‘An’ before a consonant sound",
-        "message": "‘Farmer’ starts with a consonant sound, so ‘a’ is the right article. Correct phrase: “a farmer”."
-      },
-      {
-        "tokens": [
-          "My",
-          "aunt",
-          "is",
-          "an",
-          "GP",
-          "in",
-          "Banyoles."
-        ],
-        "errorIndex": 3,
-        "correction": "a",
-        "type": "‘An’ before a letter said with a consonant sound",
-        "message": "‘GP’ is said letter by letter, and “gee” is a consonant sound, so we need ‘a’. Correct phrase: “a GP”."
-      },
-      {
-        "tokens": [
-          "Eli",
-          "has",
-          "an",
-          "big",
-          "egg",
-          "for",
-          "lunch."
-        ],
-        "errorIndex": 2,
-        "correction": "a",
-        "type": "‘An’ before a consonant-sound adjective",
-        "message": "The article goes with ‘big’, which starts with a consonant sound, even if the noun after it does not. Correct phrase: “a big egg”."
-      },
-      {
-        "tokens": [
           "We",
           "watched",
           "an",
@@ -1257,6 +1277,19 @@
         "correction": "a",
         "type": "‘An’ before a consonant-sound adjective",
         "message": "The article goes with ‘short’, which starts with a consonant sound, even if the noun after it does not. Correct phrase: “a short interview”."
+      },
+      {
+        "tokens": [
+          "That",
+          "was",
+          "a",
+          "excellent",
+          "film."
+        ],
+        "errorIndex": 2,
+        "correction": "an",
+        "type": "‘A’ before a vowel-sound adjective",
+        "message": "The article goes with ‘excellent’, which starts with a vowel sound. The noun after it does not decide. Correct phrase: “an excellent film”."
       }
     ]
   },
@@ -1425,10 +1458,10 @@
         "use": "Choose the answer",
         "text": "Why do we say ‘a one-day trip’?",
         "choices": [
-          "‘One’ starts with the consonant sound “wun”.",
-          "‘Day’ starts with a vowel sound.",
-          "‘Trip’ starts with a vowel sound.",
-          "‘One’ is a plural word."
+          "‘One’ starts with the consonant sound “wun”",
+          "‘Day’ starts with a vowel sound",
+          "‘Trip’ starts with a vowel sound",
+          "‘One’ is a plural word"
         ],
         "correct": 0,
         "wrongReasons": [
@@ -1444,10 +1477,10 @@
         "use": "Choose the answer",
         "text": "Why do we say ‘an empty box’ but ‘a small box’?",
         "choices": [
-          "The noun ‘box’ changes its first sound.",
-          "The next word decides: ‘empty’ starts with a vowel sound, ‘small’ with a consonant sound.",
-          "‘Empty’ is a plural word.",
-          "‘Small’ is longer than ‘empty’."
+          "The noun ‘box’ changes its first sound",
+          "The next word decides: ‘empty’ starts with a vowel sound, ‘small’ with a consonant sound",
+          "‘Empty’ is a plural word",
+          "‘Small’ is longer than ‘empty’"
         ],
         "correct": 1,
         "wrongReasons": [

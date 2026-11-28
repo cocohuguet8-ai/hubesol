@@ -185,3 +185,15 @@ Closed items checked: HQ-145 neutral labels (use labels are Fill the gap / Put i
 | Quiz 3 | La tercera opció passa a «That was a unusual mistake.» | L’opció anterior parlava d’un altre nom («happy ending»), no d’un error. |
 
 Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → exit 0. `npm run lint`, `npm run build` i `audit_semantic.py` en verd. L’e2e no s’ha tornat a passar en aquesta ronda.
+
+## v6 (28/11/2026): troballes #629–#633 del review final
+
+| Issue | Canvi |
+|---|---|
+| #629 | Level check Q11 i Q12: les opcions ja no acaben en punt, així que el feedback «The answer was …» només en té un. |
+| #630 | Beat the clock: s’ha tret «Correct.» del text de les 20 explicacions (el component ja l’afegeix). |
+| #631 | Matching: cada parella té un camp `reason` amb el perquè del so; el component (`Matching.astro`) el mostra al feedback correcte i a l’incorrecte. Comprovat amb Chrome: «“___ NHS nurse” → “an”. ‘NHS’ is said “en-aitch-ess”, which starts with a vowel sound: ‘an’.» |
+| #632 | Find the mistake: les dues direccions (a→an i an→a) barrejades al llarg dels 20 ítems; frames i «Why no context» renumerats. |
+| #633 | Put it in order 16: «The boy wore a hat on the bus.» (una sola oració, amb l’alternativa del lloc al començament). |
+
+Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → exit 0. `npm run lint`, `npm run build` i `audit_semantic.py` en verd. L’e2e complet no s’ha tornat a passar.

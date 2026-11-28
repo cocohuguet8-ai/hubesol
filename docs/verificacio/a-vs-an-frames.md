@@ -39,7 +39,7 @@ One row per item (quiz + every practice section). `frame` = sentence with the ar
 | Put it in order | 13 | — | <ART> + noun | a + “you” sound | Ana has <ART> <JU> in her room. |
 | Put it in order | 14 | — | <ART> + noun | a + one- (“wun”) | We booked <ART> <W> stay in Paris. |
 | Put it in order | 15 | — | <ART> + noun | a + one- (“wun”) | Everyone needs <ART> <W> break. |
-| Put it in order | 16 | — | <ART> + noun | a + pronounced h | Put <ART> <H> on, it is cold. |
+| Put it in order | 16 | — | <ART> + noun | a + pronounced h | The boy wore <ART> <H> on the bus. |
 | Put it in order | 17 | — | <ART> + noun | a + consonant letter | I need <ART> <C> for the test. |
 | Put it in order | 18 | — | <ART> + noun | a + consonant letter | Tom is reading <ART> <C> about space. |
 | Put it in order | 19 | — | <ART> + abbreviation | a + abbreviation (consonant letter name) | Is there <ART> <AC> in the library? |
@@ -85,25 +85,25 @@ One row per item (quiz + every practice section). `frame` = sentence with the ar
 | Beat the clock | 19 | in January | <ART> + adjective + noun | a + consonant-sound adjective | It was <ART> <ADJC> evening in January. |
 | Beat the clock | 20 | — | <ART> + adjective + noun | a + consonant-sound adjective | He wore <ART> <ADJC> anorak in the rain. |
 | Find the mistake | 1 | — | <ART> + noun | an + a- word | My aunt is <ART> <A> in Girona. |
-| Find the mistake | 2 | — | <ART> + noun | an + a- word | She ate <ART> <A> for breakfast. |
-| Find the mistake | 3 | — | <ART> + noun | an + e- word | My father is <ART> <E> |
-| Find the mistake | 4 | — | <ART> + noun | an + e- word | He lost <ART> <E> at the beach. |
-| Find the mistake | 5 | — | <ART> + noun | an + u- (uh) word | My cousin is <ART> <U> at the theatre. |
-| Find the mistake | 6 | — | <ART> + noun | an + i- word | We saw <ART> <I> at the zoo. |
-| Find the mistake | 7 | — | <ART> + noun | an + o- word | My mum owns <ART> <O> shop. |
-| Find the mistake | 8 | — | <ART> + noun | an + silent h | She turned <ART> <SH> upside down. |
-| Find the mistake | 9 | — | <ART> + abbreviation | an + abbreviation (vowel letter name) | He works for <ART> <AV> team. |
-| Find the mistake | 10 | — | <ART> + abbreviation | an + abbreviation (vowel letter name) | My uncle had <ART> <AV> scan last week. |
-| Find the mistake | 11 | — | <ART> + adjective + noun | an + vowel-sound adjective | That was <ART> <ADJV> film. |
-| Find the mistake | 12 | last year | <ART> + noun | a + “you” sound | He joined <ART> <JU> last year. |
-| Find the mistake | 13 | — | <ART> + noun | a + “you” sound | The book has <ART> <JU> about food. |
-| Find the mistake | 14 | — | <ART> + noun | a + one- (“wun”) | They offered me <ART> <W> contract. |
-| Find the mistake | 15 | — | <ART> + noun | a + pronounced h | My dad bought <ART> <H> |
-| Find the mistake | 16 | yesterday | <ART> + noun | a + consonant letter | I bought <ART> <C> yesterday. |
-| Find the mistake | 17 | — | <ART> + noun | a + consonant letter | She is <ART> <C> near Figueres. |
-| Find the mistake | 18 | — | <ART> + abbreviation | a + abbreviation (consonant letter name) | My aunt is <ART> <AC> in Banyoles. |
-| Find the mistake | 19 | — | <ART> + adjective + noun | a + consonant-sound adjective | Eli has <ART> <ADJC> egg for lunch. |
-| Find the mistake | 20 | — | <ART> + adjective + noun | a + consonant-sound adjective | We watched <ART> <ADJC> interview on TV. |
+| Find the mistake | 2 | last year | <ART> + noun | a + “you” sound | He joined <ART> <JU> last year. |
+| Find the mistake | 3 | — | <ART> + noun | an + a- word | She ate <ART> <A> for breakfast. |
+| Find the mistake | 4 | — | <ART> + noun | an + e- word | My father is <ART> <E> |
+| Find the mistake | 5 | — | <ART> + noun | a + “you” sound | The book has <ART> <JU> about food. |
+| Find the mistake | 6 | — | <ART> + noun | an + e- word | He lost <ART> <E> at the beach. |
+| Find the mistake | 7 | — | <ART> + noun | a + one- (“wun”) | They offered me <ART> <W> contract. |
+| Find the mistake | 8 | — | <ART> + noun | an + u- (uh) word | My cousin is <ART> <U> at the theatre. |
+| Find the mistake | 9 | — | <ART> + noun | a + pronounced h | My dad bought <ART> <H> |
+| Find the mistake | 10 | yesterday | <ART> + noun | a + consonant letter | I bought <ART> <C> yesterday. |
+| Find the mistake | 11 | — | <ART> + noun | an + i- word | We saw <ART> <I> at the zoo. |
+| Find the mistake | 12 | — | <ART> + noun | a + consonant letter | She is <ART> <C> near Figueres. |
+| Find the mistake | 13 | — | <ART> + noun | an + o- word | My mum owns <ART> <O> shop. |
+| Find the mistake | 14 | — | <ART> + noun | an + silent h | She turned <ART> <SH> upside down. |
+| Find the mistake | 15 | — | <ART> + abbreviation | a + abbreviation (consonant letter name) | My aunt is <ART> <AC> in Banyoles. |
+| Find the mistake | 16 | — | <ART> + abbreviation | an + abbreviation (vowel letter name) | He works for <ART> <AV> team. |
+| Find the mistake | 17 | — | <ART> + adjective + noun | a + consonant-sound adjective | Eli has <ART> <ADJC> egg for lunch. |
+| Find the mistake | 18 | — | <ART> + abbreviation | an + abbreviation (vowel letter name) | My uncle had <ART> <AV> scan last week. |
+| Find the mistake | 19 | — | <ART> + adjective + noun | a + consonant-sound adjective | We watched <ART> <ADJC> interview on TV. |
+| Find the mistake | 20 | — | <ART> + adjective + noun | an + vowel-sound adjective | That was <ART> <ADJV> film. |
 | Level check | 1 | — | <ART> + adjective + noun | an + vowel-sound adjective | It was <ART> <ADJV> day at school. |
 | Level check | 2 | — | <ART> + noun | a + one- (“wun”) | She wants <ART> <W> flat in the city. |
 | Level check | 3 | — | <ART> + noun | a + pronounced h | Chess is <ART> <H> for many people. |
@@ -138,25 +138,25 @@ One row per item (quiz + every practice section). `frame` = sentence with the ar
 ## Why no context makes this correct
 
 - Find the mistake 1: Why no context makes this correct: “a artist” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
-- Find the mistake 2: Why no context makes this correct: “a apricot” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
-- Find the mistake 3: Why no context makes this correct: “a electrician” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
-- Find the mistake 4: Why no context makes this correct: “a earring” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
-- Find the mistake 5: Why no context makes this correct: “a usher” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
-- Find the mistake 6: Why no context makes this correct: “a iguana” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
-- Find the mistake 7: Why no context makes this correct: “a online” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
-- Find the mistake 8: Why no context makes this correct: “a hourglass” is impossible: ‘hourglass’ always has a silent h, so it starts with a vowel sound and cannot follow ‘a’.
-- Find the mistake 9: Why no context makes this correct: “a NBA” is impossible: the first letter name (“en”) is a vowel sound in every accent, so ‘a’ cannot go before it.
-- Find the mistake 10: Why no context makes this correct: “a MRI” is impossible: the first letter name (“em”) starts with a vowel sound in every accent, so ‘a’ cannot go before it.
-- Find the mistake 11: Why no context makes this correct: “a excellent” is impossible: ‘excellent’ starts with a vowel sound, and the article agrees with the next word, whatever the noun is.
-- Find the mistake 12: Why no context makes this correct: “an union” is impossible: ‘union’ starts with the consonant sound “you” in every accent, so ‘an’ cannot go before it.
-- Find the mistake 13: Why no context makes this correct: “an unit” is impossible: ‘unit’ starts with the consonant sound “you” in every accent, so ‘an’ cannot go before it.
-- Find the mistake 14: Why no context makes this correct: “an one-year” is impossible: ‘one-year’ always starts with the consonant sound “wun”, so ‘an’ cannot go before it.
-- Find the mistake 15: Why no context makes this correct: “an hammer” is impossible: the h in ‘hammer’ is always pronounced, so the word starts with a consonant sound and cannot follow ‘an’.
-- Find the mistake 16: Why no context makes this correct: “an jacket” is impossible: ‘jacket’ starts with a consonant sound, so ‘an’ cannot go before it.
-- Find the mistake 17: Why no context makes this correct: “an farmer” is impossible: ‘farmer’ starts with a consonant sound, so ‘an’ cannot go before it.
-- Find the mistake 18: Why no context makes this correct: “an GP” is impossible: the first letter name (“gee”) is a consonant sound in every accent, so ‘an’ cannot go before it.
-- Find the mistake 19: Why no context makes this correct: “an big” is impossible: ‘big’ starts with a consonant sound, and the article agrees with that word, not with the noun.
-- Find the mistake 20: Why no context makes this correct: “an short” is impossible: ‘short’ starts with a consonant sound, and the article agrees with that word, not with the noun.
+- Find the mistake 2: Why no context makes this correct: “an union” is impossible: ‘union’ starts with the consonant sound “you” in every accent, so ‘an’ cannot go before it.
+- Find the mistake 3: Why no context makes this correct: “a apricot” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
+- Find the mistake 4: Why no context makes this correct: “a electrician” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
+- Find the mistake 5: Why no context makes this correct: “an unit” is impossible: ‘unit’ starts with the consonant sound “you” in every accent, so ‘an’ cannot go before it.
+- Find the mistake 6: Why no context makes this correct: “a earring” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
+- Find the mistake 7: Why no context makes this correct: “an one-year” is impossible: ‘one-year’ always starts with the consonant sound “wun”, so ‘an’ cannot go before it.
+- Find the mistake 8: Why no context makes this correct: “a usher” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
+- Find the mistake 9: Why no context makes this correct: “an hammer” is impossible: the h in ‘hammer’ is always pronounced, so the word starts with a consonant sound and cannot follow ‘an’.
+- Find the mistake 10: Why no context makes this correct: “an jacket” is impossible: ‘jacket’ starts with a consonant sound, so ‘an’ cannot go before it.
+- Find the mistake 11: Why no context makes this correct: “a iguana” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
+- Find the mistake 12: Why no context makes this correct: “an farmer” is impossible: ‘farmer’ starts with a consonant sound, so ‘an’ cannot go before it.
+- Find the mistake 13: Why no context makes this correct: “a online” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
+- Find the mistake 14: Why no context makes this correct: “a hourglass” is impossible: ‘hourglass’ always has a silent h, so it starts with a vowel sound and cannot follow ‘a’.
+- Find the mistake 15: Why no context makes this correct: “an GP” is impossible: the first letter name (“gee”) is a consonant sound in every accent, so ‘an’ cannot go before it.
+- Find the mistake 16: Why no context makes this correct: “a NBA” is impossible: the first letter name (“en”) is a vowel sound in every accent, so ‘a’ cannot go before it.
+- Find the mistake 17: Why no context makes this correct: “an big” is impossible: ‘big’ starts with a consonant sound, and the article agrees with that word, not with the noun.
+- Find the mistake 18: Why no context makes this correct: “a MRI” is impossible: the first letter name (“em”) starts with a vowel sound in every accent, so ‘a’ cannot go before it.
+- Find the mistake 19: Why no context makes this correct: “an short” is impossible: ‘short’ starts with a consonant sound, and the article agrees with that word, not with the noun.
+- Find the mistake 20: Why no context makes this correct: “a excellent” is impossible: ‘excellent’ starts with a vowel sound, and the article agrees with the next word, whatever the noun is.
 - Level check 17: Why no context makes this correct: “a oval” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
 - Level check 18: Why no context makes this correct: “a unusual” is impossible: the word starts with a vowel sound, and English never puts ‘a’ before a vowel sound.
 - Level check 19: Why no context makes this correct: “a hour” is impossible: ‘hour’ always has a silent h, so it starts with a vowel sound and cannot follow ‘a’.
