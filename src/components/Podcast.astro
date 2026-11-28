@@ -1,0 +1,22 @@
+---
+// Lesson podcast player. Renders nothing unless the lesson declares `podcast:` in its frontmatter
+// ({ src, duration, transcript }, see src/content/config.ts).
+const { podcast, title } = Astro.props;
+const paragraphs = podcast ? podcast.transcript.split(/\n\s*\n/).map((p) => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean) : [];
+---
+{podcast && (
+  <section class="podcast" id="podcast" aria-labelledby="podcast-title">
+    <span class="label">Podcast · {podcast.duration} min</span>
+    <h2 id="podcast-title">Listen to this lesson</h2>
+    <audio controls preload="none" src={podcast.src} aria-label={`Podcast: ${title}`}>
+      Your browser does not support audio. <a href={podcast.src}>Download the podcast (MP3)</a>.
+    </audio>
+    <p class="podcast-actions">
+      <a class="dl" href={podcast.src} download>⬇︎ Download the podcast (MP3)</a>
+    </p>
+    <details class="podcast-transcript">
+      <summary>Show transcript</summary>
+      {paragraphs.map((p) => <p>{p}</p>)}
+    </details>
+  </section>
+)}

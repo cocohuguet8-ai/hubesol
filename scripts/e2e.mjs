@@ -14,7 +14,8 @@ import path from 'node:path';
 const ROOT = path.resolve('dist');
 const PRACTICE = path.resolve('src/data/practice');
 const QUIZ = path.resolve('src/data/quizzes');
-const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.pdf': 'application/pdf' };
+const LESSONS = path.resolve('src/content/lessons');
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.pdf': 'application/pdf', '.mp3': 'audio/mpeg' };
 
 const server = http.createServer((req, res) => {
   let p = decodeURIComponent(req.url.split('?')[0]);
@@ -244,6 +245,55 @@ for (const slug of slugs) {
   }
 
   ok(errs.length === 0, 'Console', `${errs.length} error(s): ${[...new Set(errs)].slice(0, 3).join(' | ')}`);
+  await page.close();
+}
+
+// ---------- Podcasts section (/podcasts/) + lesson player (only rendered when a lesson declares `podcast:`)
+{
+  const A = 'Podcasts';
+  const page = await browser.newPage({ viewport: { width: 1000, height: 800 } });
+  const errs = [];
+  page.on('pageerror', (e) => errs.push(String(e)));
+  page.on('console', (m) => { if (m.type() === 'error' && !/fonts\.g|ERR_TUNNEL|ERR_NAME|ERR_INTERNET|Failed to load resource/.test(m.text())) errs.push(m.text()); });
+  const fail = (msg) => failures.push(`${A}: ${msg}`);
+  const ok = (cond, msg) => { checks++; if (!cond) fail(msg); return cond; };
+  try {
+    // lessons that declare a podcast (frontmatter `podcast:`), published only
+    const withPodcast = [];
+    const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach((e) => {
+      const p = path.join(d, e.name);
+      if (e.isDirectory()) return walk(p);
+      if (!e.name.endsWith('.md')) return;
+      const fm = fs.readFileSync(p, 'utf8').split('\n---\n')[0];
+      if (/^podcast:\s*$/m.test(fm) && !/^draft:\s*true/m.test(fm)) withPodcast.push(path.relative(LESSONS, p).replace(/\.md$/, ''));
+    });
+    walk(LESSONS);
+
+    await page.goto(`${BASE}/podcasts/`);
+    await page.waitForLoadState('networkidle');
+    ok((await page.locator('h1').innerText()).trim() === 'Podcasts', '/podcasts/ has no "Podcasts" h1');
+    ok(await page.locator('nav.main a[href="/podcasts/"]').count() === 1, 'main nav has no Podcasts link');
+    if (withPodcast.length === 0) {
+      ok(await page.locator('#podcasts-empty').isVisible(), 'no podcasts yet but the friendly empty state is not shown');
+      ok(await page.locator('.level-lesson-card').count() === 0, 'empty state shown together with lesson cards');
+    } else {
+      ok(await page.locator('#podcasts-empty').count() === 0, 'podcasts exist but the empty state is shown');
+      ok(await page.locator('.level-lesson-card').count() === withPodcast.length, `expected ${withPodcast.length} podcast card(s), found ${await page.locator('.level-lesson-card').count()}`);
+      for (const slug of withPodcast) {
+        ok(await page.locator(`.level-lesson-card[href="/grammar/${slug}/#podcast"]`).count() === 1, `no card links to ${slug}`);
+        await page.goto(`${BASE}/grammar/${slug}/`);
+        ok(await page.locator('section.podcast audio[controls]').count() === 1, `${slug}: no audio player`);
+        ok(await page.locator('section.podcast a[download]').count() === 1, `${slug}: no download link`);
+        const t = page.locator('section.podcast details.podcast-transcript');
+        ok(await t.count() === 1 && !(await t.evaluate((d) => d.open)), `${slug}: transcript missing or not collapsed`);
+        await page.goto(`${BASE}/podcasts/`);
+      }
+    }
+    // a lesson without a podcast must not render the player
+    await page.goto(`${BASE}/grammar/verb-tenses/past-simple/`);
+    if (!withPodcast.includes('verb-tenses/past-simple')) ok(await page.locator('section.podcast').count() === 0, 'lesson without podcast renders a player');
+    ok(errs.length === 0, `${errs.length} console error(s): ${[...new Set(errs)].slice(0, 3).join(' | ')}`);
+  } catch (e) { fail('crashed: ' + e.message.split('\n')[0]); }
   await page.close();
 }
 

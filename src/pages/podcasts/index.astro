@@ -1,0 +1,68 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const LEVEL_DESCRIPTIONS = {
+  A1: 'Absolute beginner.',
+  A2: 'Elementary.',
+  B1: 'Intermediate.',
+  B2: 'Upper-intermediate.',
+  C1: 'Advanced.',
+  C2: 'Proficiency.',
+};
+
+const lessons = await getCollection('lessons', ({ data }) => !data.draft && !!data.podcast);
+const byLevel = LEVELS.map((level) => ({
+  level,
+  items: lessons.filter((l) => l.data.level === level).sort((a, b) => a.data.title.localeCompare(b.data.title)),
+})).filter((g) => g.items.length > 0);
+const total = lessons.length;
+
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Podcasts', item: 'https://hubesol.com/podcasts/' },
+  ] },
+];
+---
+<Base
+  title="English grammar podcasts — listen to the lessons | HubESOL"
+  description="Free English grammar podcasts: listen to HubESOL lessons by level (A1–C2), with a downloadable MP3 and a full transcript for each episode."
+  jsonld={jsonld}
+>
+  <p class="crumbs">Podcasts</p>
+  <h1>Podcasts</h1>
+  <p class="meta">
+    Listen to HubESOL grammar lessons on the go. Every episode has a downloadable MP3 and a full
+    transcript, and links back to its lesson and exercises.
+  </p>
+
+  {total === 0 ? (
+    <div class="podcast-empty" id="podcasts-empty">
+      <h2>Our first podcasts are coming soon</h2>
+      <p>
+        We are recording short audio versions of our grammar lessons. Check back soon, and
+        in the meantime <a href="/grammar/">browse the grammar lessons</a> or
+        <a href="/#newsletter"> join the newsletter</a> to hear about new episodes first.
+      </p>
+    </div>
+  ) : (
+    <div class="practice-wrap">
+      {byLevel.map(({ level, items }) => (
+        <section id={`level-${level.toLowerCase()}`}>
+          <h3>{level} podcasts</h3>
+          <p class="practice-sub">{LEVEL_DESCRIPTIONS[level]} {items.length} episode{items.length === 1 ? '' : 's'}.</p>
+          <div class="level-lesson-grid">
+            {items.map((l) => (
+              <a class="practice-card level-lesson-card" href={`/grammar/${l.slug}/#podcast`}>
+                <span class="practice-use-tag">{l.data.hub} · {l.data.podcast.duration} min</span>
+                <h4>{l.data.title}</h4>
+                <p>{l.data.description}</p>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  )}
+</Base>
