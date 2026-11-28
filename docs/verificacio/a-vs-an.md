@@ -197,3 +197,12 @@ Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → exit
 | #633 | Put it in order 16: «The boy wore a hat on the bus.» (una sola oració, amb l’alternativa del lloc al començament). |
 
 Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → exit 0. `npm run lint`, `npm run build` i `audit_semantic.py` en verd. L’e2e complet no s’ha tornat a passar.
+
+## v7 (28/11/2026): troballes #637 i #638 del repàs
+
+| Issue | Canvi |
+|---|---|
+| #637 | Put it in order 16 i els altres 7 ítems amb ordenació alternativa: el feedback ja no diu «with a comma» (no hi ha fitxa de coma). |
+| #638 | Level check Q12: les opcions comencen amb una paraula entre cometes, com a Q11, així que «The answer was ‘Empty’ starts with…» no porta majúscula solta. Revisades totes les opcions de Level check i Beat the clock: cap altra no comença amb majúscula sense cometes. |
+
+Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → exit 0; lint, build i `audit_semantic.py` en verd.

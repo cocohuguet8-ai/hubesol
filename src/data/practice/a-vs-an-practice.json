@@ -266,7 +266,7 @@
           "last",
           "page."
         ],
-        "orderHint": "The sentence starts with “I”. The article “an” goes directly before “error”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "orderHint": "The sentence starts with “I”. The article “an” goes directly before “error”, with nothing in between. The place or time phrase can also open the sentence.",
         "alts": [
           [
             "on",
@@ -291,7 +291,7 @@
           "the",
           "bed."
         ],
-        "orderHint": "The sentence starts with “He”. The article “an” goes directly before “insect”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "orderHint": "The sentence starts with “He”. The article “an” goes directly before “insect”, with nothing in between. The place or time phrase can also open the sentence.",
         "alts": [
           [
             "under",
@@ -316,7 +316,7 @@
           "the",
           "snow."
         ],
-        "orderHint": "The sentence starts with “The”. The article “an” goes directly before “igloo”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "orderHint": "The sentence starts with “The”. The article “an” goes directly before “igloo”, with nothing in between. The place or time phrase can also open the sentence.",
         "alts": [
           [
             "in",
@@ -341,7 +341,7 @@
           "the",
           "kitchen."
         ],
-        "orderHint": "The sentence starts with “There”. The article “an” goes directly before “oven”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "orderHint": "The sentence starts with “There”. The article “an” goes directly before “oven”, with nothing in between. The place or time phrase can also open the sentence.",
         "alts": [
           [
             "in",
@@ -392,7 +392,7 @@
           "the",
           "river."
         ],
-        "orderHint": "The sentence starts with “We”. The article “an” goes directly before “hour-long”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "orderHint": "The sentence starts with “We”. The article “an” goes directly before “hour-long”, with nothing in between. The place or time phrase can also open the sentence.",
         "alts": [
           [
             "by",
@@ -434,7 +434,7 @@
           "the",
           "door."
         ],
-        "orderHint": "The sentence starts with “Please”. The article “an” goes directly before “ID”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "orderHint": "The sentence starts with “Please”. The article “an” goes directly before “ID”, with nothing in between. The place or time phrase can also open the sentence.",
         "alts": [
           [
             "at",
@@ -523,7 +523,7 @@
           "the",
           "bus."
         ],
-        "orderHint": "The sentence starts with “The”. The article “a” goes directly before “hat”, with nothing in between. The place phrase can also open the sentence, with a comma.",
+        "orderHint": "The sentence starts with “The”. The article “a” goes directly before “hat”, with nothing in between. The place phrase can also open the sentence.",
         "alts": [
           [
             "on",
@@ -548,7 +548,7 @@
           "the",
           "test."
         ],
-        "orderHint": "The sentence starts with “I”. The article “a” goes directly before “pen”, with nothing in between. The place or time phrase can also open the sentence, with a comma.",
+        "orderHint": "The sentence starts with “I”. The article “a” goes directly before “pen”, with nothing in between. The place or time phrase can also open the sentence.",
         "alts": [
           [
             "for",
@@ -1477,10 +1477,10 @@
         "use": "Choose the answer",
         "text": "Why do we say ‘an empty box’ but ‘a small box’?",
         "choices": [
-          "The noun ‘box’ changes its first sound",
-          "The next word decides: ‘empty’ starts with a vowel sound, ‘small’ with a consonant sound",
-          "‘Empty’ is a plural word",
-          "‘Small’ is longer than ‘empty’"
+          "‘Box’ changes its first sound.",
+          "‘Empty’ starts with a vowel sound and ‘small’ with a consonant sound, so the next word decides.",
+          "‘Empty’ is a plural word.",
+          "‘Small’ is longer than ‘empty’."
         ],
         "correct": 1,
         "wrongReasons": [
