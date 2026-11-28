@@ -923,6 +923,32 @@
       },
       {
         "tokens": [
+          "He",
+          "has",
+          "an",
+          "big",
+          "dog."
+        ],
+        "errorIndex": 2,
+        "correction": "a",
+        "type": "An for consonant sound",
+        "message": "‘Big’ starts with a consonant sound: ‘a big dog’."
+      },
+      {
+        "tokens": [
+          "They",
+          "bought",
+          "an",
+          "new",
+          "car."
+        ],
+        "errorIndex": 2,
+        "correction": "a",
+        "type": "An for consonant sound",
+        "message": "‘New’ starts with a consonant sound: ‘a new car’."
+      },
+      {
+        "tokens": [
           "She’s",
           "a",
           "artist."
@@ -931,6 +957,19 @@
         "correction": "an",
         "type": "A for vowel sound",
         "message": "‘Artist’ starts with a vowel sound: ‘an artist’."
+      },
+      {
+        "tokens": [
+          "She",
+          "studies",
+          "at",
+          "an",
+          "university."
+        ],
+        "errorIndex": 3,
+        "correction": "a",
+        "type": "An for /j/ sound",
+        "message": "‘University’ starts with the sound “you”: ‘a university’."
       },
       {
         "tokens": [
@@ -960,45 +999,6 @@
       },
       {
         "tokens": [
-          "He",
-          "has",
-          "an",
-          "big",
-          "dog."
-        ],
-        "errorIndex": 2,
-        "correction": "a",
-        "type": "An for consonant sound",
-        "message": "‘Big’ starts with a consonant sound: ‘a big dog’."
-      },
-      {
-        "tokens": [
-          "They",
-          "bought",
-          "an",
-          "new",
-          "car."
-        ],
-        "errorIndex": 2,
-        "correction": "a",
-        "type": "An for consonant sound",
-        "message": "‘New’ starts with a consonant sound: ‘a new car’."
-      },
-      {
-        "tokens": [
-          "She",
-          "studies",
-          "at",
-          "an",
-          "university."
-        ],
-        "errorIndex": 3,
-        "correction": "a",
-        "type": "An for /j/ sound",
-        "message": "‘University’ starts with the sound “you”: ‘a university’."
-      },
-      {
-        "tokens": [
           "We",
           "wear",
           "an",
@@ -1008,19 +1008,6 @@
         "correction": "a",
         "type": "An for /j/ sound",
         "message": "‘Uniform’ starts with the sound “you”: ‘a uniform’."
-      },
-      {
-        "tokens": [
-          "Rome",
-          "is",
-          "an",
-          "European",
-          "city."
-        ],
-        "errorIndex": 2,
-        "correction": "a",
-        "type": "An for /j/ sound",
-        "message": "‘European’ starts with “you”: ‘a European city’."
       },
       {
         "tokens": [
@@ -1037,15 +1024,16 @@
       },
       {
         "tokens": [
-          "She’s",
-          "a",
-          "honest",
-          "girl."
+          "Rome",
+          "is",
+          "an",
+          "European",
+          "city."
         ],
-        "errorIndex": 1,
-        "correction": "an",
-        "type": "Silent h",
-        "message": "Silent h: ‘an honest girl’."
+        "errorIndex": 2,
+        "correction": "a",
+        "type": "An for /j/ sound",
+        "message": "‘European’ starts with “you”: ‘a European city’."
       },
       {
         "tokens": [
@@ -1062,28 +1050,15 @@
       },
       {
         "tokens": [
-          "It",
-          "was",
-          "an",
-          "happy",
-          "day."
-        ],
-        "errorIndex": 2,
-        "correction": "a",
-        "type": "Pronounced h",
-        "message": "Pronounced h: ‘a happy day’."
-      },
-      {
-        "tokens": [
-          "It’s",
-          "an",
-          "small",
-          "apple."
+          "She’s",
+          "a",
+          "honest",
+          "girl."
         ],
         "errorIndex": 1,
-        "correction": "a",
-        "type": "Adjective",
-        "message": "The article goes with ‘small’: ‘a small apple’."
+        "correction": "an",
+        "type": "Silent h",
+        "message": "Silent h: ‘an honest girl’."
       },
       {
         "tokens": [
@@ -1101,6 +1076,19 @@
       },
       {
         "tokens": [
+          "It",
+          "was",
+          "an",
+          "happy",
+          "day."
+        ],
+        "errorIndex": 2,
+        "correction": "a",
+        "type": "Pronounced h",
+        "message": "Pronounced h: ‘a happy day’."
+      },
+      {
+        "tokens": [
           "I",
           "need",
           "a",
@@ -1110,6 +1098,18 @@
         "correction": "an",
         "type": "Letter",
         "message": "‘X’ is said “ex”: ‘an X-ray’."
+      },
+      {
+        "tokens": [
+          "It’s",
+          "an",
+          "small",
+          "apple."
+        ],
+        "errorIndex": 1,
+        "correction": "a",
+        "type": "Adjective",
+        "message": "The article goes with ‘small’: ‘a small apple’."
       },
       {
         "tokens": [
@@ -1125,18 +1125,6 @@
       },
       {
         "tokens": [
-          "Buy",
-          "an",
-          "one-way",
-          "ticket."
-        ],
-        "errorIndex": 1,
-        "correction": "a",
-        "type": "One",
-        "message": "‘One’ sounds like “won”: ‘a one-way ticket’."
-      },
-      {
-        "tokens": [
           "My",
           "mum",
           "is",
@@ -1147,6 +1135,18 @@
         "correction": "an",
         "type": "Job",
         "message": "‘Engineer’ starts with a vowel sound: ‘an engineer’."
+      },
+      {
+        "tokens": [
+          "Buy",
+          "an",
+          "one-way",
+          "ticket."
+        ],
+        "errorIndex": 1,
+        "correction": "a",
+        "type": "One",
+        "message": "‘One’ sounds like “won”: ‘a one-way ticket’."
       },
       {
         "tokens": [
