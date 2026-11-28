@@ -560,7 +560,7 @@ const uid = 'lc';
         const mentionsForm = !!specific && new RegExp('[\'"‘’“”]' + escForm + '[\'"‘’“”]').test(String(specific).toLowerCase());
         feedback.innerHTML = (mentionsForm ? '<b>Not quite.</b> ' : '<b>Not quite — the correct form is “' + it.display + '”.</b> ') + (specific || '') + (it.wrongNote ? ' ' + it.wrongNote : '');
       }
-      results.push({ category: 'fill', correct: isCorrect, yours: raw.trim(), detail: it.sentText.replace('{{blank}}', it.display) });
+      results.push({ category: 'fill', correct: isCorrect, why: isCorrect ? '' : feedback.innerHTML, yours: raw.trim(), detail: it.sentText.replace('{{blank}}', it.display) });
       scoreText.textContent = 'Score: ' + totalScore();
       actionsRow.innerHTML = '';
       appendNext();
@@ -716,7 +716,7 @@ const uid = 'lc';
       const ref = matchedRef(builtWords, it);
       let yoursOut = yoursSentence.charAt(0).toUpperCase() + yoursSentence.slice(1) + endPunct;
       if (ref) { let r = ref.join(' '); if (!/[.?!]$/.test(r)) r += endPunct || '.'; yoursOut = r.charAt(0).toUpperCase() + r.slice(1); }
-      results.push({ category: 'order', correct: isCorrect, yours: yoursOut, detail: it.tokens.join(' ') });
+      results.push({ category: 'order', correct: isCorrect, why: isCorrect ? '' : feedback.innerHTML, yours: yoursOut, detail: it.tokens.join(' ') });
       scoreText.textContent = 'Score: ' + totalScore();
       document.getElementById(`${uid}-orderClear`).disabled = true;
       document.getElementById(`${uid}-orderCheck`).style.display = 'none';
@@ -767,7 +767,7 @@ const uid = 'lc';
         const reason = it.wrongReasons[chosenIndex] || '';
         feedback.innerHTML = '<b>Not quite.</b> ' + reason + ' The answer was <b>' + it.choices[it.correct] + '</b>.';
       }
-      results.push({ category: it.type, correct: isCorrect, yours: it.choices[chosenIndex], detail: (() => { const fill = String(it.choices[it.correct]).split('→').pop().trim(); const t = it.text || it.sentText || ''; return /^[’']/.test(fill) ? t.replace(/\s*\{\{blank\}\}/, fill) : t.replace('{{blank}}', fill); })() });
+      results.push({ category: it.type, correct: isCorrect, why: isCorrect ? '' : (it.wrongReasons[chosenIndex] || ''), yours: it.choices[chosenIndex], detail: (() => { const fill = String(it.choices[it.correct]).split('→').pop().trim(); const t = it.text || it.sentText || ''; return /^[’']/.test(fill) ? t.replace(/\s*\{\{blank\}\}/, fill) : t.replace('{{blank}}', fill); })() });
       scoreText.textContent = 'Score: ' + totalScore();
       appendNext();
     }
@@ -808,7 +808,7 @@ const uid = 'lc';
         const corrected = correctedSentence(it);
         feedback.className = 'practice-feedback show revealed';
         feedback.innerHTML = '<b>' + (it.use || 'The mistake') + '.</b> ' + it.message + '<div class="errorcorrection-corrected">' + corrected + '</div>';
-        results.push({ category: 'error', correct: false, detail: corrected });
+        results.push({ category: 'error', correct: false, why: it.message, detail: corrected });
         scoreText.textContent = 'Score: ' + totalScore();
         appendNext();
       });
@@ -842,7 +842,7 @@ const uid = 'lc';
         const corrected = correctedSentence(it);
         feedback.className = 'practice-feedback show ' + (clean ? 'ok' : 'revealed');
         feedback.innerHTML = '<b>' + (clean ? 'Found it.' : 'Found it, but not on the first tap.') + '</b> ' + it.message + '<div class="errorcorrection-corrected">' + corrected + '</div>';
-        results.push({ category: 'error', correct: clean, detail: corrected, yours: errTaps.map((w) => '“' + w + '”').join(', '), yoursLabel: 'You tapped: ' });
+        results.push({ category: 'error', correct: clean, why: clean ? '' : it.message, detail: corrected, yours: errTaps.map((w) => '“' + w + '”').join(', '), yoursLabel: 'You tapped: ' });
         scoreText.textContent = 'Score: ' + totalScore();
         appendNext();
       } else {
@@ -917,6 +917,7 @@ const uid = 'lc';
         sent.textContent = (n + 1) + '. ' + r.detail;
         if (r.yours !== undefined && r.category !== 'error') { const y = document.createElement('div'); y.className = 'ryours' + (r.correct ? ' ok' : ''); y.textContent = (r.yoursLabel || 'You wrote: ') + (r.yours || '(no answer)'); sent.appendChild(y); }
         else if (!r.correct && r.yours) { const y = document.createElement('div'); y.className = 'ryours'; y.textContent = (r.yoursLabel || 'You wrote: ') + r.yours; sent.appendChild(y); }
+        if (!r.correct && r.why) { const w = document.createElement('div'); w.className = 'ryours'; const tmp = document.createElement('div'); tmp.innerHTML = r.why; w.textContent = 'Why: ' + (tmp.textContent || '').replace(/\s+/g, ' ').trim(); sent.appendChild(w); }
         const mark = document.createElement('span');
         mark.className = 'rmark ' + (r.correct ? 'self' : 'revealed');
         mark.textContent = r.correct ? '✓' : '✗';
