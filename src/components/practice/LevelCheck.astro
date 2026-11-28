@@ -765,7 +765,7 @@ const uid = 'lc';
       } else {
         feedback.className = 'practice-feedback show bad';
         const reason = it.wrongReasons[chosenIndex] || '';
-        feedback.innerHTML = '<b>Not quite.</b> ' + reason + ' The answer was <b>' + String(it.choices[it.correct]).replace(/\.+$/, '') + '</b>.';
+        feedback.innerHTML = '<b>Not quite.</b> ' + reason + ' ' + (() => { const ans = String(it.choices[it.correct]).replace(/\.+$/, ''); return /\s/.test(ans) ? 'The answer was: <b>' + ans.replace(/^([A-Z])(?=[a-z]+\s)/, (c) => c.toLowerCase()) + '</b>.' : 'The answer was <b>' + ans + '</b>.'; })();
       }
       results.push({ category: it.type, correct: isCorrect, why: isCorrect ? '' : (it.wrongReasons[chosenIndex] || ''), yours: it.choices[chosenIndex], detail: (() => { const fill = String(it.choices[it.correct]).split('→').pop().trim(); const t = it.text || it.sentText || ''; return /^[’']/.test(fill) ? t.replace(/\s*\{\{blank\}\}/, fill) : t.replace('{{blank}}', fill); })() });
       scoreText.textContent = 'Score: ' + totalScore();
