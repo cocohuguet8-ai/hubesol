@@ -243,7 +243,7 @@ const uid = 'tm';
           feedback.innerHTML = '<b>Time’s up.</b> The answer was <b>' + q.choices[q.correct] + '</b>. ' + q.explain;
         } else {
           const reason = q.wrongReasons[index] || '';
-          feedback.innerHTML = '<b>Not quite.</b> ' + reason + ' The answer was <b>' + q.choices[q.correct] + '</b>.';
+          feedback.innerHTML = '<b>Not quite.</b> ' + reason + ' The answer was <b>' + String(q.choices[q.correct]).replace(/\.+$/, '') + '</b>.';
         }
       }
 
