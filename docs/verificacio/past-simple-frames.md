@@ -26,13 +26,13 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Gap-fill | 10 | every weekend | past habit | regular past habit: play | We <regular past> <sport> every weekend when we were kids. |
 | Gap-fill | 11 | when she was young | past habit | regular past habit: collect | She <regular past> <NP> when she was young. |
 | Gap-fill | 12 | until he died in <year> | past state | regular past state: live | My grandfather <regular past> in <place> his whole life, until he died in <year>. |
-| Gap-fill | 13 | when I was a teenager | past habit | -y → -ied spelling: study | When I was a teenager, I <-ied past> hard for every test. |
+| Gap-fill | 13 | when I was a teenager | past habit | -y → -ied spelling: study | When I was a teenager, I <-ied past> hard for every test at school. |
 | Gap-fill | 14 | yesterday | negative | base verb after didn’t: eat | <Name> <didn’t + base> <NP> at school yesterday. |
 | Gap-fill | 15 | last night | negative | base verb after didn’t: go | They <didn’t + base> to <NP> last night. |
 | Gap-fill | 16 | yesterday | negative | base verb after didn’t: finish | Yesterday he <didn’t + base> <NP> before dinner. |
 | Gap-fill | 17 | on Monday | negative | base verb after didn’t: catch | We <didn’t + base> <NP> on Monday, so we walked. |
 | Gap-fill | 18 | on Sunday | question | Did + base: call | Did you <base> her on Sunday? |
-| Gap-fill | 19 | last week | question with be | Were with a plural noun | Were <NP, plural> <adjective> last week? |
+| Gap-fill | 19 | last summer | wh-question | did + subject + base verb: stay | Where <did + subject + base verb> on holiday last summer? |
 | Gap-fill | 20 | last week | question | Did + base: pass | Did he <base> <NP> last week? |
 | Put it in order | 1 | on Friday | affirmative | subject + verb + object + time: watch | I <past> <NP> on Friday. |
 | Put it in order | 2 | from <place> | affirmative, two objects | indirect object: send | She <past> me <NP> from <place>. |
@@ -105,14 +105,14 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Find the mistake | 9 | sequence | sequence of three | base verb in the middle of a sequence | We <past> <NP>, <base verb> <NP> and <past> home. |
 | Find the mistake | 10 | last summer | affirmative | participle instead of past: been | Last summer we <been> to <country>. |
 | Find the mistake | 11 | in <year> | affirmative | wrong preposition with a year | My sister <past> <participle> <at> <year>. |
-| Find the mistake | 12 | last night | question with be | were with a singular noun | <Were> <NP, singular> <adjective> last night? |
+| Find the mistake | 12 | on Friday | question | past form after Did: went | Did <NP> <past form> to the party on Friday? |
 | Find the mistake | 13 | after the match | affirmative | participle instead of past: eaten | We <participle> <NP> after <NP>. |
 | Find the mistake | 14 | an hour ago | affirmative | present verb with ago | He <present verb> <NP> an hour ago. |
 | Find the mistake | 15 | yesterday | negative | past form after didn’t: stopped | Yesterday he didn’t <past form> at <NP>. |
 | Find the mistake | 16 | sequence | sequence of three | base verb at the end of a sequence | He <past>, <past> it and then <base verb> <NP>. |
-| Find the mistake | 17 | after <event> | question with be | did with an adjective | <Did> you <adjective> after <NP>? |
+| Find the mistake | 17 | yesterday | affirmative | say with a person: said me | He <said> me the truth yesterday. |
 | Find the mistake | 18 | none | be born | is born | <NP> <is> born in <place>. |
-| Find the mistake | 19 | yesterday | affirmative with be | were with I | After <NP> yesterday I <were> very <adjective>. |
+| Find the mistake | 19 | last year | affirmative | present modal for a finished time: can | Last year I <can> swim <number> metres. |
 | Find the mistake | 20 | yesterday | affirmative | base verb for finished time: catch | Yesterday we <base verb> <NP> home. |
 | Level check | 1 | last week | affirmative, regular | -e + -d: bake | I <regular past> <NP> for <NP> last week. |
 | Level check | 2 | because-clause | negative | didn’t + base: bring | She <didn’t + base> <NP>, so she couldn’t <base>. |
@@ -133,7 +133,7 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Level check | 17 | because-clause | affirmative | base verb after because: lose | She cried because she <base verb> <NP>. |
 | Level check | 18 | at nine | affirmative | participle instead of past: gone | <NP, plural> <participle> to <NP> at <time>. |
 | Level check | 19 | so-clause | sequence | present verb after so | We <past> <place> late, so we <present verb> <NP>. |
-| Level check | 20 | two weeks ago | affirmative with be | present be with ago | <NP> <are> <adjective> <number> weeks ago. |
+| Level check | 20 | none | negative, because-clause | past form after didn’t: went | We didn’t <past form> to the beach because it rained. |
 
 ## Why no context makes this correct
 
@@ -148,16 +148,16 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 - Find the mistake 9: Why no context makes this correct: The first and last actions are past («paid», «went»), so the middle verb «leave» cannot stay in the base form in the same list.
 - Find the mistake 10: Why no context makes this correct: «Been» is a participle: it needs «have/has/had», and «Last summer we been» has none.
 - Find the mistake 11: Why no context makes this correct: Years take «in», not «at»; «at 2021» is not grammatical.
-- Find the mistake 12: Why no context makes this correct: «The pizza» is singular, so «Were the pizza good?» is not grammatical.
+- Find the mistake 12: Why no context makes this correct: «Did» already carries the past, so «went» after it is impossible in any context: the main verb must be «go».
 - Find the mistake 13: Why no context makes this correct: «Eaten» is a past participle and needs «have/had» or «is/was» before it; with «We» alone it can only be «ate».
 - Find the mistake 14: Why no context makes this correct: «An hour ago» marks a finished time, and «calls» is present simple; the two cannot go together.
 - Find the mistake 15: Why no context makes this correct: «Didn’t» must be followed by the base verb, so «didn’t stopped» is impossible in any context.
 - Find the mistake 16: Why no context makes this correct: «Opened» and «read» are past in the same list, so «then call» cannot be a base form; it would have to be an imperative, which does not fit.
-- Find the mistake 17: Why no context makes this correct: «Did» needs a base verb after the subject; «tired» is an adjective, so «Did you tired» is impossible.
+- Find the mistake 17: Why no context makes this correct: «Say» cannot take a person right after it («said me»); only «tell» does, so no context makes «said me the truth» correct.
 - Find the mistake 18: Why no context makes this correct: «Born» describes the past, and «is born» (present) is not used for a person who was born earlier.
-- Find the mistake 19: Why no context makes this correct: «I» takes «was» in the past; «I were» only appears in conditional «if I were…» sentences, and this is not one.
+- Find the mistake 19: Why no context makes this correct: «Last year» fixes a finished past time, so the present «can» cannot be the verb of the clause; it has to be «could».
 - Find the mistake 20: Why no context makes this correct: «Yesterday» fixes a finished past time, so the present base form «catch» cannot be the verb of the clause.
 - Level check 17: Why no context makes this correct: «Because she lose her phone» has a base form after a third-person subject and cannot be a past or a present clause.
 - Level check 18: Why no context makes this correct: «Gone» is a participle and needs «have/has/had»; «The children gone to bed at nine» is not standard past simple.
 - Level check 19: Why no context makes this correct: «Got» puts the story in the past, so «so we miss the start» cannot be a present verb in the same sentence.
-- Level check 20: Why no context makes this correct: «Two weeks ago» marks a finished time, and «are» is present; the two cannot go together.
+- Level check 20: Why no context makes this correct: «Didn’t» must be followed by the base verb, so «didn’t went» is impossible in any context.

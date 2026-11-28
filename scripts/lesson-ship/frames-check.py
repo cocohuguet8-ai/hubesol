@@ -138,6 +138,58 @@ def error_sentences(practice: dict) -> list[tuple[str, int, str]]:
     return out
 
 
+def _strip_html(t: str) -> str:
+    return re.sub(r"<[^>]+>", " ", t or "").replace("&nbsp;", " ")
+
+
+def _norm_s(t: str) -> str:
+    t = _strip_html(t).translate(str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"'}))
+    t = re.sub(r"\s+", " ", t).strip().casefold()
+    return re.sub(r"[.!?]+$", "", t).strip()
+
+
+def real_sentences(practice: dict, quiz: dict) -> dict[tuple[str, int], list[str]]:
+    """The learner-visible sentence(s) for every item, keyed by (section, item). Used to check the frame table."""
+    out: dict[tuple[str, int], list[str]] = {}
+    for i, it in enumerate((quiz or {}).get("items") or [], 1):
+        opts, ans = it.get("options") or [], it.get("answer")
+        correct = opts[ans] if isinstance(ans, int) and 0 <= ans < len(opts) else ""
+        q = it.get("question") or ""
+        out[("quiz", i)] = [q.replace("___", correct)] if "___" in q else [correct]
+    p = practice or {}
+    for i, q in enumerate((p.get("gapFill") or {}).get("questions") or [], 1):
+        out[("gapFill", i)] = [f"{q.get('before', '')} {q.get('display') or (q.get('answers') or [''])[0]} {q.get('after', '')}"]
+    for i, s in enumerate((p.get("wordOrder") or {}).get("sentences") or [], 1):
+        out[("wordOrder", i)] = [" ".join(s.get("tokens") or [])]
+    for i, m in enumerate((p.get("matching") or {}).get("pairs") or [], 1):
+        out[("matching", i)] = [f"{m.get('left', '')} {m.get('right', '')}", m.get("left", "")]
+    for i, q in enumerate((p.get("timedMC") or {}).get("questions") or [], 1):
+        ch, c = q.get("choices") or [], q.get("correct")
+        out[("timedMC", i)] = [_strip_html(q.get("text", "")).replace("  ", " ").replace("   ", " ") if not ch else re.sub(r"\s{2,}", " ", re.sub(r'<span class="blank">.*?</span>', ch[c] if isinstance(c, int) and 0 <= c < len(ch) else "", q.get("text", "")))]
+    for i, it in enumerate((p.get("errorCorrection") or {}).get("items") or [], 1):
+        out[("errorCorrection", i)] = [" ".join(it.get("tokens") or [])]
+    for i, it in enumerate((p.get("levelCheck") or {}).get("items") or [], 1):
+        if it.get("tokens"):
+            out[("levelCheck", i)] = [" ".join(it["tokens"])]
+        elif "sentText" in it:
+            out[("levelCheck", i)] = [it["sentText"].replace("{{blank}}", it.get("display") or (it.get("answers") or [""])[0])]
+        else:
+            ch, c, t = it.get("choices") or [], it.get("correct"), it.get("text", "")
+            out[("levelCheck", i)] = [t.replace("{{blank}}", ch[c]) if "{{blank}}" in t and isinstance(c, int) and 0 <= c < len(ch) else t]
+    return out
+
+
+def frame_matches(frame: str, sentences: list[str]) -> bool:
+    """A frame matches when its fixed words equal the sentence's words; every <slot> stands for one or more words."""
+    parts = re.split(r"(<[^>]*>)", frame.replace("→", " "))
+    rx = "".join(".+?" if x.startswith("<") and x.endswith(">") else re.escape(_norm_s(x)).replace("\\ ", r"\s+") for x in parts)
+    rx = re.sub(r"\s+", r"\\s*", rx) if False else rx
+    for sent in sentences:
+        if re.fullmatch(rx.strip(), _norm_s(sent)):
+            return True
+    return False
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("slug")
@@ -240,6 +292,24 @@ def main(argv: list[str] | None = None) -> int:
             findings.append(
                 "[why-no-context] file has no «## Why no context makes this correct» section"
             )
+
+    if practice is not None and quiz is not None:
+        real = real_sentences(practice, quiz)
+        for r in rows:
+            sec = section_key(r.get("section") or "")
+            try:
+                num = int(re.sub(r"\D", "", r.get("item") or "") or 0)
+            except ValueError:
+                num = 0
+            sents = real.get((sec, num))
+            if sents is None:
+                continue
+            frame = r.get("frame") or ""
+            if frame and not frame_matches(frame, sents):
+                findings.append(
+                    f"[frame-vs-data] {r.get('section')} {num}: frame «{frame}» does not describe the real item «{sents[0].strip()}» "
+                    "(the table is out of sync with the data files)"
+                )
 
     if findings:
         print(f"FINDINGS ({len(findings)}):")
