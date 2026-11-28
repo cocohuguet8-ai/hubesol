@@ -112,10 +112,10 @@ One row per item (quiz + every practice section). `frame` = sentence with the ar
 | Level check | 6 | — | <ART> + abbreviation | a + abbreviation (consonant letter name) | Is your sister <ART> <AC> now? |
 | Level check | 7 | — | <ART> + adjective + noun | a + consonant-sound adjective | It was <ART> <ADJC> adventure for us. |
 | Level check | 8 | — | <ART> + abbreviation | an + abbreviation (vowel letter name) | I got <ART> <AV> from my sister. |
-| Level check | 9 | — | question about the sound rule | a + “you” sound | Which word takes ‘a’? <JU choices> |
-| Level check | 10 | — | question about the sound rule | an + silent h | Which word takes ‘an’? <SH choices> |
-| Level check | 11 | — | question about the sound rule | a + one- (“wun”) | Why do we say ‘a <W phrase>’? <explanation> |
-| Level check | 12 | — | question about the sound rule | an + vowel-sound adjective | Why ‘an <ADJV> box’ but ‘a <ADJC> box’? <explanation> |
+| Level check | 9 | — | question about the sound rule | a + “you” sound | Which word takes ‘a’? |
+| Level check | 10 | — | question about the sound rule | an + silent h | Which word takes ‘an’? |
+| Level check | 11 | — | question about the sound rule | a + one- (“wun”) | Why do we say ‘a <W phrase>’? |
+| Level check | 12 | — | question about the sound rule | an + vowel-sound adjective | Why do we say ‘an <ADJV> box’ but ‘a <ADJC> box’? |
 | Level check | 13 | — | <ART> + noun | an + e- word | There is <ART> <E> at the back. |
 | Level check | 14 | — | <ART> + noun | a + consonant letter | Dad cooked <ART> <C> for dinner. |
 | Level check | 15 | tomorrow | <ART> + noun | an + i- word | He has <ART> <I> tomorrow. |
