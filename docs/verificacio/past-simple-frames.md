@@ -16,7 +16,7 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Quiz | 10 | when-clause | sequence | past continuous vs simple in a sequence | When <NP> rang, I <regular past> it immediately. |
 | Gap-fill | 1 | last Saturday | affirmative, irregular | irregular past: go | I <irregular past> to <place> last <weekday>. |
 | Gap-fill | 2 | yesterday morning | affirmative, irregular | irregular past: lose | She <irregular past> <NP> yesterday morning. |
-| Gap-fill | 3 | in March | affirmative, irregular | irregular past: buy | My parents <irregular past> <NP> in March. |
+| Gap-fill | 3 | last March | affirmative, irregular | irregular past: buy | My parents <irregular past> <NP> last March. |
 | Gap-fill | 4 | yesterday | affirmative, irregular | irregular past: leave | I <irregular past> <NP> on <NP> yesterday. |
 | Gap-fill | 5 | last Friday | affirmative, regular | British/American spelling: cancel | They <regular past> <NP> at the last minute last Friday. |
 | Gap-fill | 6 | after-clause | sequence | regular past in a sequence: walk | After <clause>, we <regular past> home. |
@@ -26,13 +26,13 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Gap-fill | 10 | every weekend | past habit | regular past habit: play | We <regular past> <sport> every weekend when we were kids. |
 | Gap-fill | 11 | when she was young | past habit | regular past habit: collect | She <regular past> <NP> when she was young. |
 | Gap-fill | 12 | until he died in <year> | past state | regular past state: live | My grandfather <regular past> in <place> his whole life, until he died in <year>. |
-| Gap-fill | 13 | when I was a teenager | past habit | -y → -ied spelling: study | When I was a teenager, I <-ied past> hard for every test. |
+| Gap-fill | 13 | when I was a teenager | past habit | -y → -ied spelling: study | When I was a teenager, I <-ied past> hard for every test at school. |
 | Gap-fill | 14 | yesterday | negative | base verb after didn’t: eat | <Name> <didn’t + base> <NP> at school yesterday. |
 | Gap-fill | 15 | last night | negative | base verb after didn’t: go | They <didn’t + base> to <NP> last night. |
 | Gap-fill | 16 | yesterday | negative | base verb after didn’t: finish | Yesterday he <didn’t + base> <NP> before dinner. |
 | Gap-fill | 17 | on Monday | negative | base verb after didn’t: catch | We <didn’t + base> <NP> on Monday, so we walked. |
-| Gap-fill | 18 | on Sunday | question | Did + base: call | Did you <base> her on Sunday? |
-| Gap-fill | 19 | last week | question with be | Were with a plural noun | Were <NP, plural> <adjective> last week? |
+| Gap-fill | 18 | last Sunday | question | Did + base: call | Did you <base> her last Sunday? |
+| Gap-fill | 19 | last summer | wh-question | did + subject + base verb: stay | Where <did + subject + base verb> on holiday last summer? |
 | Gap-fill | 20 | last week | question | Did + base: pass | Did he <base> <NP> last week? |
 | Put it in order | 1 | on Friday | affirmative | subject + verb + object + time: watch | I <past> <NP> on Friday. |
 | Put it in order | 2 | from <place> | affirmative, two objects | indirect object: send | She <past> me <NP> from <place>. |
@@ -88,7 +88,7 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Beat the clock | 12 | yesterday | negative | didn’t + base: hear | I <didn’t + base> <NP> at all yesterday. |
 | Beat the clock | 13 | last week | negative | didn’t + base: meet | They <didn’t + base> <NP> last week. |
 | Beat the clock | 14 | yesterday | negative | didn’t + base: have | We <didn’t + base> <NP> to finish the test yesterday. |
-| Beat the clock | 15 | on Saturday night | question | Did + base: enjoy | Did you <base> <NP> on <time>? |
+| Beat the clock | 15 | last Saturday night | question | Did + base: enjoy | Did you <base> <NP> <time>? |
 | Beat the clock | 16 | yesterday | wh-question | wh-word + did: leave | Why <did + subject + base> <NP> so late yesterday? |
 | Beat the clock | 17 | when they arrived | question | Did + base: find | Did they <base> <NP> easily when they arrived? |
 | Beat the clock | 18 | last summer | affirmative, regular | doubled consonant: plan | Last summer we <regular past, doubled consonant> <NP> in advance. |
@@ -103,17 +103,17 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Find the mistake | 7 | Monday morning | affirmative | wrong preposition with a weekday | <S> <past> <in> <weekday> morning. |
 | Find the mistake | 8 | yesterday | negative | doesn’t instead of didn’t | Yesterday it <doesn’t + base> <NP> at all. |
 | Find the mistake | 9 | sequence | sequence of three | base verb in the middle of a sequence | We <past> <NP>, <base verb> <NP> and <past> home. |
-| Find the mistake | 10 | last summer | affirmative | participle instead of past: been | Last summer we <been> to <country>. |
+| Find the mistake | 10 | last night | affirmative | base verb for finished time: write | Last night she <base verb> a <NP> to <NP>. |
 | Find the mistake | 11 | in <year> | affirmative | wrong preposition with a year | My sister <past> <participle> <at> <year>. |
-| Find the mistake | 12 | last night | question with be | were with a singular noun | <Were> <NP, singular> <adjective> last night? |
-| Find the mistake | 13 | yesterday | negative with be | didn’t with an adjective | We <didn’t> <adjective> for <NP> yesterday. |
+| Find the mistake | 12 | on Friday | question | past form after Did: went | Did <NP> <past form> to the party on Friday? |
+| Find the mistake | 13 | after the match | affirmative | participle instead of past: eaten | We <participle> <NP> after <NP>. |
 | Find the mistake | 14 | an hour ago | affirmative | present verb with ago | He <present verb> <NP> an hour ago. |
-| Find the mistake | 15 | when-clause | state | present be in a past state | When we were little, <NP> <is> <adjective> of <NP>. |
+| Find the mistake | 15 | yesterday | negative | past form after didn’t: stopped | Yesterday he didn’t <past form> at <NP>. |
 | Find the mistake | 16 | sequence | sequence of three | base verb at the end of a sequence | He <past>, <past> it and then <base verb> <NP>. |
-| Find the mistake | 17 | after <event> | question with be | did with an adjective | <Did> you <adjective> after <NP>? |
-| Find the mistake | 18 | none | be born | is born | <NP> <is> born in <place>. |
-| Find the mistake | 19 | yesterday | affirmative with be | were with I | After <NP> yesterday I <were> very <adjective>. |
-| Find the mistake | 20 | in <year> | be born | born without was | <NP> <born> in <place> in <year>, but <NP> lives in <place> now. |
+| Find the mistake | 17 | when we were students | past habit | present for a past habit: work | When we were <NP>, we <base verb> in a <place> at weekends. |
+| Find the mistake | 18 | then | affirmative, sequence | present verb after a past one: go | We had <NP> at <time> and then we <base verb> for <NP>. |
+| Find the mistake | 19 | last Monday | affirmative | base verb for finished time: start | My <NP> <base verb> their <NP> <time>. |
+| Find the mistake | 20 | yesterday | affirmative | base verb for finished time: catch | Yesterday we <base verb> <NP> home. |
 | Level check | 1 | last week | affirmative, regular | -e + -d: bake | I <regular past> <NP> for <NP> last week. |
 | Level check | 2 | because-clause | negative | didn’t + base: bring | She <didn’t + base> <NP>, so she couldn’t <base>. |
 | Level check | 3 | years ago | past state | regular past state: own | Years ago, <NP> <regular past> <NP> near <NP>. |
@@ -130,10 +130,10 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Level check | 14 | last night | affirmative, irregular | irregular past: eat | We <irregular past> <NP> last night. |
 | Level check | 15 | before yesterday’s deadline | negative | didn’t + base: send | He <didn’t + base> <NP> before <NP>. |
 | Level check | 16 | when she was little | past state | was with she | When she was little, she <was> <adjective> of <NP>. |
-| Level check | 17 | on Sunday afternoon | affirmative with be | was with a plural subject (shops) | <NP, plural> <was> <adjective> on <time>. |
+| Level check | 17 | because-clause | affirmative | base verb after because: lose | She cried because she <base verb> <NP>. |
 | Level check | 18 | at nine | affirmative | participle instead of past: gone | <NP, plural> <participle> to <NP> at <time>. |
 | Level check | 19 | so-clause | sequence | present verb after so | We <past> <place> late, so we <present verb> <NP>. |
-| Level check | 20 | two weeks ago | affirmative with be | present be with ago | <NP> <are> <adjective> <number> weeks ago. |
+| Level check | 20 | none | negative, because-clause | past form after didn’t: went | We didn’t <past form> to the beach because it rained. |
 
 ## Why no context makes this correct
 
@@ -146,18 +146,18 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 - Find the mistake 7: Why no context makes this correct: days of the week take «on»; «in Monday morning» is not grammatical in any variety.
 - Find the mistake 8: Why no context makes this correct: «Yesterday» is finished, so a present auxiliary («doesn’t») cannot go with it.
 - Find the mistake 9: Why no context makes this correct: The first and last actions are past («paid», «went»), so the middle verb «leave» cannot stay in the base form in the same list.
-- Find the mistake 10: Why no context makes this correct: «Been» is a participle: it needs «have/has/had», and «Last summer we been» has none.
+- Find the mistake 10: Why no context makes this correct: «Last night» fixes a finished time and «write» is a base form; no reading makes «she write» correct with that time marker.
 - Find the mistake 11: Why no context makes this correct: Years take «in», not «at»; «at 2021» is not grammatical.
-- Find the mistake 12: Why no context makes this correct: «The pizza» is singular, so «Were the pizza good?» is not grammatical.
-- Find the mistake 13: Why no context makes this correct: «Didn’t» needs a base verb after it; «late» is an adjective, so «We didn’t late» is impossible.
+- Find the mistake 12: Why no context makes this correct: «Did» already carries the past, so «went» after it is impossible in any context: the main verb must be «go».
+- Find the mistake 13: Why no context makes this correct: «Eaten» is a past participle and needs «have/had» or «is/was» before it; with «We» alone it can only be «ate».
 - Find the mistake 14: Why no context makes this correct: «An hour ago» marks a finished time, and «calls» is present simple; the two cannot go together.
-- Find the mistake 15: Why no context makes this correct: «When we were little» sets the past, and «my brother is afraid» is present, so the clause cannot continue in the present.
+- Find the mistake 15: Why no context makes this correct: «Didn’t» must be followed by the base verb, so «didn’t stopped» is impossible in any context.
 - Find the mistake 16: Why no context makes this correct: «Opened» and «read» are past in the same list, so «then call» cannot be a base form; it would have to be an imperative, which does not fit.
-- Find the mistake 17: Why no context makes this correct: «Did» needs a base verb after the subject; «tired» is an adjective, so «Did you tired» is impossible.
-- Find the mistake 18: Why no context makes this correct: «Born» describes the past, and «is born» (present) is not used for a person who was born earlier.
-- Find the mistake 19: Why no context makes this correct: «I» takes «was» in the past; «I were» only appears in conditional «if I were…» sentences, and this is not one.
-- Find the mistake 20: Why no context makes this correct: «Born» in a main clause needs «was/were» before it; without it the sentence is a fragment, even with «but he lives in Girona now».
-- Level check 17: Why no context makes this correct: «The shops» is plural, so «was» cannot agree with it in the past.
+- Find the mistake 17: Why no context makes this correct: «When we were students» fixes a finished past time; «we work» is present simple and cannot describe that finished habit.
+- Find the mistake 18: Why no context makes this correct: «Had» puts the story in the past, so «and then we go» cannot continue it in the base form; the verb must be «went».
+- Find the mistake 19: Why no context makes this correct: «Last Monday» is finished and «start» is a base form; it cannot be the verb of the clause.
+- Find the mistake 20: Why no context makes this correct: «Yesterday» fixes a finished past time, so the present base form «catch» cannot be the verb of the clause.
+- Level check 17: Why no context makes this correct: «Because she lose her phone» has a base form after a third-person subject and cannot be a past or a present clause.
 - Level check 18: Why no context makes this correct: «Gone» is a participle and needs «have/has/had»; «The children gone to bed at nine» is not standard past simple.
 - Level check 19: Why no context makes this correct: «Got» puts the story in the past, so «so we miss the start» cannot be a present verb in the same sentence.
-- Level check 20: Why no context makes this correct: «Two weeks ago» marks a finished time, and «are» is present; the two cannot go together.
+- Level check 20: Why no context makes this correct: «Didn’t» must be followed by the base verb, so «didn’t went» is impossible in any context.

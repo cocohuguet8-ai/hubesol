@@ -40,7 +40,7 @@
       {
         "use": "Fill the gap",
         "before": "My parents",
-        "after": "a new sofa in March.",
+        "after": "a new sofa last March.",
         "hint": "(buy)",
         "answers": [
           "bought"
@@ -218,7 +218,7 @@
       {
         "use": "Fill the gap",
         "before": "",
-        "after": "her on Sunday?",
+        "after": "her last Sunday?",
         "hint": "(you / call)",
         "answers": [
           "did you call"
@@ -228,14 +228,14 @@
       },
       {
         "use": "Fill the gap",
-        "before": "",
-        "after": "the tickets expensive last week?",
-        "hint": "(be)",
+        "before": "Where",
+        "after": "on holiday last summer?",
+        "hint": "(they / stay)",
         "answers": [
-          "were"
+          "did they stay"
         ],
-        "display": "Were",
-        "explain": "‘The tickets’ is plural, and questions with be don’t use ‘did’: Were the tickets…?"
+        "display": "did they stay",
+        "explain": "A question about a finished time needs ‘did’ + the base verb: Where did they stay…?"
       },
       {
         "use": "Fill the gap",
@@ -287,18 +287,7 @@
           "from",
           "Lisbon."
         ],
-        "alts": [
-          [
-            "from",
-            "Lisbon,",
-            "she",
-            "sent",
-            "me",
-            "a",
-            "postcard."
-          ]
-        ],
-        "orderHint": "The subject “She” comes first, then the verb “sent”, then who got it (“me”) and what (“a postcard”). “From Lisbon” goes last, or first with a comma."
+        "orderHint": "The subject “She” comes first, then the verb “sent”, then who got it (“me”) and what (“a postcard”). “From Lisbon” closes the sentence."
       },
       {
         "use": "Put it in order",
@@ -483,16 +472,6 @@
           "a",
           "factory."
         ],
-        "alts": [
-          [
-            "in",
-            "a",
-            "factory,",
-            "my",
-            "father",
-            "worked."
-          ]
-        ],
         "orderHint": "The subject “My father” comes first, then the verb “worked”, then the place “in a factory”."
       },
       {
@@ -517,7 +496,18 @@
           "until",
           "noon."
         ],
-        "orderHint": "“Didn’t” goes straight after “They”, followed by the base verb “answer” and then “the phone”. “Until noon” closes the sentence."
+        "orderHint": "“Didn’t” goes straight after “They”, followed by the base verb “answer” and then “the phone”. “Until noon” closes the sentence, or opens it with a comma.",
+        "alts": [
+          [
+            "until",
+            "noon,",
+            "they",
+            "didn’t",
+            "answer",
+            "the",
+            "phone."
+          ]
+        ]
       },
       {
         "use": "Put it in order",
@@ -761,14 +751,14 @@
         "choices": [
           "arrives",
           "has arrived",
-          "will arrive",
+          "had arrived",
           "arrived"
         ],
         "correct": 3,
         "wrongReasons": [
           "Wrong tense: ‘yesterday’ is finished, so not the present ‘arrives’.",
           "‘Has arrived’ says the train is here now, but ‘yesterday’ closes the time: use ‘arrived’.",
-          "Wrong tense: ‘will arrive’ is future, but ‘yesterday’ is past.",
+          "‘Had arrived’ is past perfect: it needs an earlier past moment to compare with. ‘Yesterday’ alone needs ‘arrived’.",
           ""
         ],
         "explain": "‘Yesterday’ is a finished time — past simple ‘arrived’."
@@ -834,14 +824,14 @@
           "pay",
           "paid",
           "have paid",
-          "will pay"
+          "had paid"
         ],
         "correct": 1,
         "wrongReasons": [
           "Wrong tense: ‘ate’ is past, so the present ‘pay’ doesn’t fit.",
           "",
           "‘Have paid’ doesn’t fit after ‘ate’: the sequence is finished, so use ‘paid’.",
-          "Wrong tense: ‘will pay’ is future, but ‘First we ate’ is past."
+          "‘Had paid’ is past perfect. ‘First we ate, then we…’ is a simple sequence, so use ‘paid’."
         ],
         "explain": "‘First we ate, then we…’ is a past sequence — past simple. ‘Pay’ is irregular: paid."
       },
@@ -906,14 +896,14 @@
           "don’t hear",
           "didn’t hear",
           "haven’t heard",
-          "won’t hear"
+          "didn’t heard"
         ],
         "correct": 1,
         "wrongReasons": [
           "Wrong tense: ‘yesterday’ is finished, so not the present ‘don’t hear’.",
           "",
           "‘Haven’t heard’ is present perfect, but ‘yesterday’ is finished: use ‘didn’t hear’.",
-          "‘Won’t hear’ is future, but ‘yesterday’ is past."
+          "After ‘didn’t’ the verb stays in the base form: ‘didn’t hear’, not ‘didn’t heard’."
         ],
         "explain": "Negatives use didn’t + base verb: didn’t hear."
       },
@@ -924,14 +914,14 @@
           "don’t meet",
           "haven’t met",
           "didn’t meet",
-          "won’t meet"
+          "didn’t met"
         ],
         "correct": 2,
         "wrongReasons": [
           "Wrong tense: ‘last week’ is finished, so not the present ‘don’t meet’.",
           "The present perfect can’t go with ‘last week’.",
           "",
-          "‘Won’t meet’ is future, but ‘last week’ is past."
+          "After ‘didn’t’ the verb stays in the base form: ‘didn’t meet’, not ‘didn’t met’."
         ],
         "explain": "Negatives use didn’t + base verb: didn’t meet."
       },
@@ -942,20 +932,20 @@
           "didn’t have",
           "don’t have",
           "haven’t had",
-          "won’t have"
+          "didn’t had"
         ],
         "correct": 0,
         "wrongReasons": [
           "",
           "Wrong tense: ‘yesterday’ is finished, so not the present ‘don’t have’.",
           "‘Haven’t had’ is present perfect, and a test ‘yesterday’ needs ‘didn’t have’.",
-          "‘Won’t have’ is future, but ‘yesterday’ is past."
+          "After ‘didn’t’ the verb stays in the base form: ‘didn’t have’, not ‘didn’t had’."
         ],
         "explain": "Negatives use didn’t + base verb: didn’t have."
       },
       {
         "use": "Choose the answer",
-        "text": "<span class=\"blank\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> the show on Saturday night?",
+        "text": "<span class=\"blank\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> the show last Saturday night?",
         "choices": [
           "Do you enjoy",
           "Have you enjoyed",
@@ -964,8 +954,8 @@
         ],
         "correct": 2,
         "wrongReasons": [
-          "Wrong tense: ‘on Saturday night’ is finished, so not the present ‘Do you enjoy’.",
-          "Wrong tense: the present perfect can’t go with ‘on Saturday night’.",
+          "Wrong tense: ‘last Saturday night’ is finished, so not the present ‘Do you enjoy’.",
+          "Wrong tense: the present perfect can’t go with ‘last Saturday night’.",
           "",
           "Wrong tense: ‘Are you enjoying’ is present continuous, but the show is over."
         ],
@@ -978,14 +968,14 @@
           "did she leave",
           "does she leave",
           "has she left",
-          "will she leave"
+          "did she left"
         ],
         "correct": 0,
         "wrongReasons": [
           "",
           "Wrong tense: ‘yesterday’ is finished, so not the present ‘does she leave’.",
           "‘Has she left’ is present perfect, but ‘yesterday’ closes the time: the question needs ‘did she leave’.",
-          "Wrong tense: ‘will she leave’ is future, but ‘yesterday’ is past."
+          "After ‘did’ the verb stays in the base form: ‘did she leave’, not ‘did she left’."
         ],
         "explain": "Past questions use Did + subject + base verb, also after a question word."
       },
@@ -1208,16 +1198,20 @@
       {
         "tokens": [
           "Last",
-          "summer",
-          "we",
-          "been",
+          "night",
+          "she",
+          "write",
+          "a",
+          "long",
+          "email",
           "to",
-          "Italy."
+          "her",
+          "boss."
         ],
         "errorIndex": 3,
-        "correction": "went",
-        "type": "‘Been’ instead of ‘went’",
-        "message": "‘Been’ is a past participle and needs ‘have’. With a finished time like ‘last summer’, the past simple of ‘go’ is ‘went’: We went to Italy."
+        "correction": "wrote",
+        "type": "Base form instead of past",
+        "message": "‘Last night’ is finished, so the verb needs the past form of ‘write’: she wrote a long email to her boss."
       },
       {
         "tokens": [
@@ -1235,31 +1229,33 @@
       },
       {
         "tokens": [
-          "Were",
+          "Did",
+          "she",
+          "went",
+          "to",
           "the",
-          "pizza",
-          "good",
-          "last",
-          "night?"
+          "party",
+          "on",
+          "Friday?"
         ],
-        "errorIndex": 0,
-        "correction": "Was",
-        "type": "Past of be",
-        "message": "‘The pizza’ is singular, so the question starts with ‘Was’."
+        "errorIndex": 2,
+        "correction": "go",
+        "type": "Past form after ‘did’",
+        "message": "‘Did’ already shows the past, so the main verb goes back to the base form: Did she go to the party?"
       },
       {
         "tokens": [
           "We",
-          "didn’t",
-          "late",
-          "for",
-          "school",
-          "yesterday."
+          "eaten",
+          "pizza",
+          "after",
+          "the",
+          "match."
         ],
         "errorIndex": 1,
-        "correction": "weren’t",
-        "type": "‘Didn’t’ with an adjective",
-        "message": "‘Late’ is not a verb, so ‘didn’t’ can’t go in front of it. The negative of ‘be’ is ‘weren’t’: We weren’t late."
+        "correction": "ate",
+        "type": "Participle instead of past simple",
+        "message": "‘Eaten’ is the past participle. Without ‘have’, a finished action needs the past simple: We ate pizza after the match."
       },
       {
         "tokens": [
@@ -1278,21 +1274,19 @@
       },
       {
         "tokens": [
-          "When",
-          "we",
-          "were",
-          "little,",
-          "my",
-          "brother",
-          "is",
-          "afraid",
-          "of",
-          "dogs."
+          "Yesterday",
+          "he",
+          "didn’t",
+          "stopped",
+          "at",
+          "the",
+          "red",
+          "light."
         ],
-        "errorIndex": 6,
-        "correction": "was",
-        "type": "Present ‘be’ in a past state",
-        "message": "‘When we were little’ is a finished time, so ‘is’ must be the past form ‘was’."
+        "errorIndex": 3,
+        "correction": "stop",
+        "type": "Past form after ‘didn’t’",
+        "message": "‘Didn’t’ already shows the past, so the verb stays in the base form: he didn’t stop at the red light."
       },
       {
         "tokens": [
@@ -1315,68 +1309,73 @@
       },
       {
         "tokens": [
-          "Did",
-          "you",
-          "tired",
-          "after",
-          "the",
-          "trip?"
-        ],
-        "errorIndex": 0,
-        "correction": "Were",
-        "type": "‘Did’ with an adjective",
-        "message": "‘Tired’ is an adjective, so the question uses ‘be’, not ‘did’: Were you tired after the trip?"
-      },
-      {
-        "tokens": [
-          "My",
-          "mother",
-          "is",
-          "born",
-          "in",
-          "Lleida."
-        ],
-        "errorIndex": 2,
-        "correction": "was",
-        "type": "be born",
-        "message": "‘Born’ describes something that happened in the past, so we say ‘was born’: My mother was born in Lleida."
-      },
-      {
-        "tokens": [
-          "After",
-          "the",
-          "match",
-          "yesterday",
-          "I",
+          "When",
+          "we",
           "were",
-          "very",
-          "hungry."
+          "students,",
+          "we",
+          "work",
+          "in",
+          "a",
+          "café",
+          "at",
+          "weekends."
         ],
         "errorIndex": 5,
-        "correction": "was",
-        "type": "‘Were’ with ‘I’",
-        "message": "With ‘I’ the past of ‘be’ is ‘was’, not ‘were’: I was very hungry."
+        "correction": "worked",
+        "type": "Present simple in a past habit",
+        "message": "‘When we were students’ is about the past, so the habit needs the past form: we worked in a café at weekends."
+      },
+      {
+        "tokens": [
+          "We",
+          "had",
+          "lunch",
+          "at",
+          "one",
+          "and",
+          "then",
+          "we",
+          "go",
+          "for",
+          "a",
+          "walk."
+        ],
+        "errorIndex": 8,
+        "correction": "went",
+        "type": "Present simple in a sequence",
+        "message": "‘Had’ puts the story in the past, so the next action must be past too: and then we went for a walk."
       },
       {
         "tokens": [
           "My",
-          "cousin",
-          "born",
-          "in",
-          "Reus",
-          "in",
-          "2010,",
-          "but",
-          "he",
-          "lives",
-          "in",
-          "Girona",
-          "now."
+          "cousins",
+          "start",
+          "their",
+          "new",
+          "jobs",
+          "last",
+          "Monday."
         ],
         "errorIndex": 2,
-        "correction": "was born",
-        "type": "Missing ‘was’ with ‘born’",
-        "message": "‘Born’ needs ‘was’ before it when we talk about the past: My cousin was born in Reus in 2010."
+        "correction": "started",
+        "type": "Base form instead of past",
+        "message": "‘Last Monday’ is finished, so the verb needs the past form: my cousins started their new jobs."
+      },
+      {
+        "tokens": [
+          "Yesterday",
+          "we",
+          "catch",
+          "the",
+          "last",
+          "train",
+          "home."
+        ],
+        "errorIndex": 2,
+        "correction": "caught",
+        "type": "Base form instead of past",
+        "message": "‘Yesterday’ is finished, so the verb needs the past form: we caught the last train home."
       }
     ]
   },
@@ -1646,14 +1645,14 @@
         "choices": [
           "doesn’t send",
           "hasn’t sent",
-          "won’t send",
+          "didn’t sent",
           "didn’t send"
         ],
         "correct": 3,
         "wrongReasons": [
           "Wrong tense: ‘yesterday’ is finished, so not the present ‘doesn’t send’.",
           "The present perfect can’t go with ‘yesterday’s deadline’.",
-          "‘Won’t send’ is future, but the deadline was yesterday.",
+          "After ‘didn’t’ the verb stays in the base form: ‘didn’t send’, not ‘didn’t sent’.",
           ""
         ],
         "explain": "Negatives use didn’t + base verb: didn’t send."
@@ -1681,17 +1680,17 @@
         "type": "error",
         "use": "Find the mistake",
         "tokens": [
-          "The",
-          "shops",
-          "was",
-          "closed",
-          "on",
-          "Sunday",
-          "afternoon."
+          "She",
+          "cried",
+          "because",
+          "she",
+          "lose",
+          "her",
+          "phone."
         ],
-        "errorIndex": 2,
-        "correction": "were",
-        "message": "‘The shops’ is plural, so the past of ‘be’ is ‘were’, not ‘was’."
+        "errorIndex": 4,
+        "correction": "lost",
+        "message": "‘Because’ gives the reason for something that already happened, so the verb needs the past form: she lost her phone."
       },
       {
         "type": "error",
@@ -1736,18 +1735,19 @@
         "type": "error",
         "use": "Find the mistake",
         "tokens": [
-          "Our",
-          "neighbours",
-          "are",
-          "on",
-          "holiday",
-          "two",
-          "weeks",
-          "ago."
+          "We",
+          "didn’t",
+          "went",
+          "to",
+          "the",
+          "beach",
+          "because",
+          "it",
+          "rained."
         ],
         "errorIndex": 2,
-        "correction": "were",
-        "message": "‘Two weeks ago’ is finished, so ‘are’ must be the past form ‘were’."
+        "correction": "go",
+        "message": "After ‘didn’t’ the verb goes back to the base form: We didn’t go to the beach."
       }
     ]
   }
