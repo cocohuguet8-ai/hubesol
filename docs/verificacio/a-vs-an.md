@@ -206,3 +206,14 @@ Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → exit
 | #638 | Level check Q12: les opcions comencen amb una paraula entre cometes, com a Q11, així que «The answer was ‘Empty’ starts with…» no porta majúscula solta. Revisades totes les opcions de Level check i Beat the clock: cap altra no comença amb majúscula sense cometes. |
 
 Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → exit 0; lint, build i `audit_semantic.py` en verd.
+
+## v8 (28/11/2026): #638 (repàs 512b438)
+
+| Canvi | Detall |
+|---|---|
+| Doble punt «..» | El Level check Q12 tornava a tenir opcions amb punt final (error meu a v7). La plantilla «The answer was …» ja no afegeix un segon punt. |
+| Resposta de frase sencera | Si l’opció té 4 paraules o més, el component la mostra entre cometes després de dos punts: «The answer was: “‘Empty’ starts with a vowel sound and ‘small’ with a consonant sound, so the next word decides”.». Les respostes curtes («an», «didn’t hear») queden igual. |
+| Abast | `LevelCheck.astro` i `TimedMultipleChoice.astro` (components compartits): el canvi també arregla el «..» i la majúscula solta a altres lliçons amb opcions de frase sencera. |
+| Level check Q11 | «“wun”» passa a «‘wun’» perquè no quedin cometes dobles niades. |
+
+Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → exit 0; lint, build i `audit_semantic.py` en verd.
