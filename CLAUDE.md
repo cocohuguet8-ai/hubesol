@@ -2,6 +2,18 @@
 
 **Decisió de la Coco (22/11/2026):** abans de produir o corregir res (lliçons noves, correccions d'issues `lr-auto`, PRs), llegeix aquestes regles i aplica-les a cada pregunta. Surten dels errors que Learner Review repeteix a totes les valoracions (HQ-001…HQ-352). Font: nota «2026-11-22 REGLES OBLIGATÒRIES abans de produir lliçons (Learner Review).md» a 11_Valoracions del Drive (id 1L_TCNQorLcWi1cB3e-j1zNzM2db3_JI1). Si hi ha contradicció, mana la nota.
 
+## REGLA D'ABAST (decisió de la Coco, 28/11/2026): mana sobre qualsevol altra línia d'aquest fitxer
+
+Quan corregeixes un issue o un comentari de Learner Review:
+
+1. **Edita NOMÉS els ítems que el finding cita** (exercici + número d'ítem, o el text citat). Tots els altres ítems, frases, opcions, pistes i feedbacks han de quedar **byte per byte idèntics**.
+2. **No reescriguis, no reordenis i no rebalancegis** ítems veïns, encara que vegis el mateix problema en un altre lloc. Anota'l al PR o a `lr-note.md` com a «Altres llocs amb el mateix problema (no tocats)»; anirà a una llista de pendents que no bloqueja.
+3. **Si el fix no es pot fer sense tocar ítems que el finding no cita**, atura't: no facis el canvi, digues quins ítems calia tocar i marca l'issue `lr-needs-coco`.
+4. Abans d'obrir o actualitzar el PR, compara el diff amb el finding: cada ítem que ha canviat ha d'aparèixer al finding. Per a JSON ho comprova `scripts/lr-scope-check.py` (el workflow `lr-fix.yml` el fa servir).
+5. Això només vol dir *no ampliar el canvi*. Les 8 regles, els gates i la taula `docs/verificacio/<slug>.md` s'apliquen igual als ítems que sí que edites.
+
+Aquesta regla substitueix «arregla'l a totes de cop» i «una regla per tipus d'error» quan el que arregles és un finding de LR. No s'aplica a lliçons noves ni a reescriptures que la Coco demani explícitament.
+
 Ets un professor d'anglès natiu i un revisor exigent. Abans de publicar o corregir qualsevol lliçó de HubESOL, revisa cada pregunta amb aquestes regles. No publiquis res que en falli una.
 
 1. **RESPOSTES ALTERNATIVES:** per a cada pregunta, fes la llista de TOTES les respostes gramaticalment correctes i naturals (contraccions com 'd/'ll/n't, formes llargues i curtes, modals alternatius com might/can/could, «some», «a piece of», etc.). Si n'hi ha més d'una, accepta-les totes o reescriu la frase perquè només en quedi una. Mai rebutgis una forma que la mateixa lliçó ensenya.
@@ -22,11 +34,11 @@ Deixa una taula amb cada pregunta, totes les respostes acceptades i la confirmac
 - Res d'exercicis de producció lliure (decisió de la Coco, 03/10/2026).
 - Patró «good»: Past Simple i Past Continuous (`claude/proces-per-llico.md`, `docs/HUBESOL_Checklist_pre-entrega_v1.md`, `docs/HUBESOL_Guia_alumne-exigent_v1.md`).
 - Abans de fusionar: `npm run lint && npm run build && npm run e2e` i `python3 claude/skills/audit_semantic.py .` en verd. Fer merge = publicar.
-- Si un tipus d'error apareix en una lliçó, mira si hi és a totes les altres i arregla'l a totes de cop.
+- Si un tipus d'error apareix en una lliçó, mira si hi és a totes les altres. En lliçons noves, arregla'l a totes de cop; en corregir un finding de LR, anota'l però no el toquis (vegeu la «Regla d'abast»).
 
 ## Decisions de la Coco (22/11/2026), també obligatòries
 
-- **Una regla per tipus d'error**, no revisió cas per cas: quan un tipus d'error apareix, es corregeix a totes les lliçons.
+- **Una regla per tipus d'error**, no revisió cas per cas: quan un tipus d'error apareix, es corregeix a totes les lliçons. (Quan és un finding de LR, mana la «Regla d'abast»: només els ítems citats.)
 - **Cap exercici «write» als quizzes** (només elecció múltiple). El validador falla si n'hi ha.
 - **Matching per categories** només si cada frase encaixa amb UNA sola categoria (regla 8). Si no, es reescriu.
 - **Distractors:** abans d'inventar-ne un de fals, es deixa l'ítem amb menys opcions o es canvia la frase.

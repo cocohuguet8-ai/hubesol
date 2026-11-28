@@ -104,6 +104,7 @@ jobs:
                 src/components/** (.astro/.js/.mjs/.ts/.css only; shared pieces such as the quiz)
               Never touch .github/, package.json, lockfiles, astro.config.mjs, tsconfig.json, scripts/, claude/, public/, docs/ or anything else.
               Do not create new files there and do not delete files.
+            - SCOPE RULE (Coco, 28/11/2026): edit ONLY the items the issue names (exercise + item number, or a quoted text). Every other item, sentence, option, hint and feedback text must stay BYTE-IDENTICAL, even if you see a similar problem elsewhere (do not "fix it everywhere", do not rewrite or reorder neighbours, do not re-balance the exercise). Mention such other problems in `lr-note.md` instead; they go to a backlog. If the fix cannot be done without touching an item the issue does not name, make NO code changes and write `STATUS: cannot-fix` saying which extra items would need to change. A script (scripts/lr-scope-check.py) compares the JSON item by item after you finish; an unnamed changed item = the fix is thrown away and the issue goes to Coco.
             - At most ${{ env.MAX_FILES }} files. Make the smallest change that fixes exactly what the issue describes. No refactors, no unrelated improvements.
             - Keep the existing JSON schemas and the conventions of the other lessons. Use typographic apostrophes (’) as the existing content does.
             - Before finishing run, and make pass: `npm run validate`, `npm run lint`, `npm run build`,
@@ -117,6 +118,10 @@ jobs:
       - name: Guard - collect and check the changed files
         if: steps.pre.outputs.skip == ''
         id: guard
+        env:
+          ISSUE_TITLE_TXT: ${{ github.event.issue.title }}
+          ISSUE_BODY_TXT: ${{ github.event.issue.body }}
+          BASE_SHA: ${{ steps.base.outputs.sha }}
         run: |
           set -u
           R="$RUNNER_TEMP/lr"; : > "$R/reason"
@@ -141,6 +146,18 @@ jobs:
             echo "$path" | grep -Eq "$ok" || { echo "Fitxer fora de les rutes permeses: $path" > "$R/reason"; exit 0; }
           done < "$R/status.txt"
           cut -f2 "$R/status.txt" > "$R/files.txt"
+          # Scope rule (Coco 28/11/2026): only items named by the issue may change (practice/quiz JSON, item by item).
+          printf '%s\n\n%s\n' "$ISSUE_TITLE_TXT" "$ISSUE_BODY_TXT" > "$R/issue.txt"
+          if ! python3 scripts/lr-scope-check.py --base "$BASE_SHA" --issue-file "$R/issue.txt" --files "$R/files.txt" > "$R/scope.txt" 2>&1; then
+            cat "$R/scope.txt"
+            {
+              echo "Fora d'abast: el canvi toca ítems que l'encàrrec no esmenta, i la regla és editar només els ítems citats."
+              grep '^  - ' "$R/scope.txt" | head -8
+              echo "Cal que la Coco ho decideixi, o un encàrrec nou que citi aquests ítems."
+            } > "$R/reason"
+            exit 0
+          fi
+          cat "$R/scope.txt"
           echo "ok=true" >> "$GITHUB_OUTPUT"
 
       - name: Checks - validate, lint, build, semantic audit, broken links, e2e

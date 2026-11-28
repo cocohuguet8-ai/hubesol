@@ -19,6 +19,15 @@ Bucle automàtic per a correccions concretes que troba Learner Review. Aprovat p
 
 Per què les proves es fan dins `lr-fix` i no al PR: els PR i pushes fets amb `GITHUB_TOKEN` no disparen altres workflows (`validate.yml` no correria). `workflow_run` sí que es dispara quan acaba `lr-fix`, i per això el gate hi penja.
 
+## Regla d'abast (Coco, 28/11/2026)
+
+Claude només edita els ítems que l'issue cita; la resta ha de quedar idèntica. Si no pot arreglar-ho sense tocar-ne d'altres, s'atura i l'issue passa a `lr-needs-coco`.
+
+- Al prompt de `lr-fix.yml` hi ha la regla escrita (i a `CLAUDE.md`, que Claude llegeix sempre).
+- Comprovació mecànica: `scripts/lr-scope-check.py` compara, ítem per ítem, el JSON de `src/data/practice/` i `src/data/quizzes/` amb el de `main`. Un ítem canviat s'accepta si l'issue el cita (secció + número, o un text citat). Si no, es llença el canvi i l'issue va a `lr-needs-coco` amb la llista d'ítems que sobren. Les lliçons `.md` i els components només tenen la regla del prompt.
+- Prova feta: amb els 57 PRs de LR ja fusionats, 55 passen i 2 s'haurien aturat (tots dos tocaven ítems no citats).
+- Els «altres llocs amb el mateix problema» queden anotats a `lr-note.md`/PR com a pendents que no bloquegen.
+
 ## Etiquetes
 
 | Etiqueta | Vol dir |
