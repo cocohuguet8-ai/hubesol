@@ -228,14 +228,14 @@
       },
       {
         "use": "Fill the gap",
-        "before": "",
-        "after": "the tickets expensive last week?",
-        "hint": "(be)",
+        "before": "Where",
+        "after": "on holiday last summer?",
+        "hint": "(they / stay)",
         "answers": [
-          "were"
+          "did they stay"
         ],
-        "display": "Were",
-        "explain": "‘The tickets’ is plural, and questions with be don’t use ‘did’: Were the tickets…?"
+        "display": "did they stay",
+        "explain": "A question about a finished time needs ‘did’ + the base verb: Where did they stay…?"
       },
       {
         "use": "Fill the gap",
@@ -1235,31 +1235,33 @@
       },
       {
         "tokens": [
-          "Were",
+          "Did",
+          "she",
+          "went",
+          "to",
           "the",
-          "pizza",
-          "good",
-          "last",
-          "night?"
+          "party",
+          "on",
+          "Friday?"
         ],
-        "errorIndex": 0,
-        "correction": "Was",
-        "type": "Past of be",
-        "message": "‘The pizza’ is singular, so the question starts with ‘Was’."
+        "errorIndex": 2,
+        "correction": "go",
+        "type": "Past form after ‘did’",
+        "message": "‘Did’ already shows the past, so the main verb goes back to the base form: Did she go to the party?"
       },
       {
         "tokens": [
           "We",
-          "didn’t",
-          "late",
-          "for",
-          "school",
-          "yesterday."
+          "eated",
+          "pizza",
+          "after",
+          "the",
+          "match."
         ],
         "errorIndex": 1,
-        "correction": "weren’t",
-        "type": "‘Didn’t’ with an adjective",
-        "message": "‘Late’ is not a verb, so ‘didn’t’ can’t go in front of it. The negative of ‘be’ is ‘weren’t’: We weren’t late."
+        "correction": "ate",
+        "type": "Irregular verb",
+        "message": "‘Eat’ is irregular. The past simple is ‘ate’, not ‘eated’: We ate pizza after the match."
       },
       {
         "tokens": [
@@ -1278,21 +1280,18 @@
       },
       {
         "tokens": [
-          "When",
-          "we",
-          "were",
-          "little,",
-          "my",
-          "brother",
-          "is",
-          "afraid",
-          "of",
-          "dogs."
+          "Yesterday",
+          "he",
+          "stoped",
+          "at",
+          "the",
+          "red",
+          "light."
         ],
-        "errorIndex": 6,
-        "correction": "was",
-        "type": "Present ‘be’ in a past state",
-        "message": "‘When we were little’ is a finished time, so ‘is’ must be the past form ‘was’."
+        "errorIndex": 2,
+        "correction": "stopped",
+        "type": "Spelling of -ed",
+        "message": "A short verb that ends in vowel + consonant doubles the consonant before -ed: stop → stopped."
       },
       {
         "tokens": [
@@ -1315,17 +1314,17 @@
       },
       {
         "tokens": [
-          "Did",
-          "you",
-          "tired",
-          "after",
+          "He",
+          "said",
+          "me",
           "the",
-          "trip?"
+          "truth",
+          "yesterday."
         ],
-        "errorIndex": 0,
-        "correction": "Were",
-        "type": "‘Did’ with an adjective",
-        "message": "‘Tired’ is an adjective, so the question uses ‘be’, not ‘did’: Were you tired after the trip?"
+        "errorIndex": 1,
+        "correction": "told",
+        "type": "Two similar verbs",
+        "message": "‘Tell’ takes a person straight after it (told me). ‘Say’ doesn’t: He told me the truth, or He said the truth to me."
       },
       {
         "tokens": [
@@ -1343,40 +1342,32 @@
       },
       {
         "tokens": [
-          "After",
-          "the",
-          "match",
-          "yesterday",
+          "Last",
+          "year",
           "I",
-          "were",
-          "very",
-          "hungry."
+          "can",
+          "swim",
+          "fifty",
+          "metres."
         ],
-        "errorIndex": 5,
-        "correction": "was",
-        "type": "‘Were’ with ‘I’",
-        "message": "With ‘I’ the past of ‘be’ is ‘was’, not ‘were’: I was very hungry."
+        "errorIndex": 3,
+        "correction": "could",
+        "type": "Past of ‘can’",
+        "message": "‘Last year’ is finished, so the past of ‘can’ is ‘could’: Last year I could swim fifty metres."
       },
       {
         "tokens": [
-          "My",
-          "cousin",
-          "born",
-          "in",
-          "Reus",
-          "in",
-          "2010,",
-          "but",
-          "he",
-          "lives",
-          "in",
-          "Girona",
-          "now."
+          "We",
+          "catched",
+          "the",
+          "last",
+          "train",
+          "home."
         ],
-        "errorIndex": 2,
-        "correction": "was born",
-        "type": "Missing ‘was’ with ‘born’",
-        "message": "‘Born’ needs ‘was’ before it when we talk about the past: My cousin was born in Reus in 2010."
+        "errorIndex": 1,
+        "correction": "caught",
+        "type": "Irregular verb",
+        "message": "‘Catch’ is irregular. The past simple is ‘caught’, not ‘catched’: We caught the last train home."
       }
     ]
   },
@@ -1681,17 +1672,17 @@
         "type": "error",
         "use": "Find the mistake",
         "tokens": [
-          "The",
-          "shops",
-          "was",
-          "closed",
-          "on",
-          "Sunday",
-          "afternoon."
+          "She",
+          "cried",
+          "because",
+          "she",
+          "losed",
+          "her",
+          "phone."
         ],
-        "errorIndex": 2,
-        "correction": "were",
-        "message": "‘The shops’ is plural, so the past of ‘be’ is ‘were’, not ‘was’."
+        "errorIndex": 4,
+        "correction": "lost",
+        "message": "‘Lose’ is irregular. The past simple is ‘lost’, not ‘losed’: She lost her phone."
       },
       {
         "type": "error",
@@ -1736,18 +1727,19 @@
         "type": "error",
         "use": "Find the mistake",
         "tokens": [
-          "Our",
-          "neighbours",
-          "are",
-          "on",
-          "holiday",
-          "two",
-          "weeks",
-          "ago."
+          "We",
+          "didn’t",
+          "went",
+          "to",
+          "the",
+          "beach",
+          "because",
+          "it",
+          "rained."
         ],
         "errorIndex": 2,
-        "correction": "were",
-        "message": "‘Two weeks ago’ is finished, so ‘are’ must be the past form ‘were’."
+        "correction": "go",
+        "message": "After ‘didn’t’ the verb goes back to the base form: We didn’t go to the beach."
       }
     ]
   }
