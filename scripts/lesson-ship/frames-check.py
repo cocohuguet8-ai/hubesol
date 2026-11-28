@@ -164,8 +164,10 @@ def real_sentences(practice: dict, quiz: dict) -> dict[tuple[str, int], list[str
     for i, m in enumerate((p.get("matching") or {}).get("pairs") or [], 1):
         out[("matching", i)] = [f"{m.get('left', '')} {m.get('right', '')}", m.get("left", "")]
     for i, q in enumerate((p.get("timedMC") or {}).get("questions") or [], 1):
-        ch, c = q.get("choices") or [], q.get("correct")
-        out[("timedMC", i)] = [_strip_html(q.get("text", "")).replace("  ", " ").replace("   ", " ") if not ch else re.sub(r"\s{2,}", " ", re.sub(r'<span class="blank">.*?</span>', ch[c] if isinstance(c, int) and 0 <= c < len(ch) else "", q.get("text", "")))]
+        ch, c, txt = q.get("choices") or [], q.get("correct"), q.get("text", "")
+        if isinstance(c, int) and 0 <= c < len(ch):
+            txt = re.sub(r'<span class="blank">.*?</span>', ch[c], txt)
+        out[("timedMC", i)] = [re.sub(r"\s{2,}", " ", _strip_html(txt))]
     for i, it in enumerate((p.get("errorCorrection") or {}).get("items") or [], 1):
         out[("errorCorrection", i)] = [" ".join(it.get("tokens") or [])]
     for i, it in enumerate((p.get("levelCheck") or {}).get("items") or [], 1):
@@ -183,7 +185,6 @@ def frame_matches(frame: str, sentences: list[str]) -> bool:
     """A frame matches when its fixed words equal the sentence's words; every <slot> stands for one or more words."""
     parts = re.split(r"(<[^>]*>)", frame.replace("→", " "))
     rx = "".join(".+?" if x.startswith("<") and x.endswith(">") else re.escape(_norm_s(x)).replace("\\ ", r"\s+") for x in parts)
-    rx = re.sub(r"\s+", r"\\s*", rx) if False else rx
     for sent in sentences:
         if re.fullmatch(rx.strip(), _norm_s(sent)):
             return True
