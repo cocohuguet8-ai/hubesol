@@ -106,14 +106,14 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Find the mistake | 10 | last summer | affirmative | participle instead of past: been | Last summer we <been> to <country>. |
 | Find the mistake | 11 | in <year> | affirmative | wrong preposition with a year | My sister <past> <participle> <at> <year>. |
 | Find the mistake | 12 | last night | question with be | were with a singular noun | <Were> <NP, singular> <adjective> last night? |
-| Find the mistake | 13 | yesterday | negative with be | didn’t with an adjective | We <didn’t> <adjective> for <NP> yesterday. |
+| Find the mistake | 13 | after the match | affirmative | participle instead of past: eaten | We <participle> <NP> after <NP>. |
 | Find the mistake | 14 | an hour ago | affirmative | present verb with ago | He <present verb> <NP> an hour ago. |
-| Find the mistake | 15 | when-clause | state | present be in a past state | When we were little, <NP> <is> <adjective> of <NP>. |
+| Find the mistake | 15 | yesterday | negative | past form after didn’t: stopped | Yesterday he didn’t <past form> at <NP>. |
 | Find the mistake | 16 | sequence | sequence of three | base verb at the end of a sequence | He <past>, <past> it and then <base verb> <NP>. |
 | Find the mistake | 17 | after <event> | question with be | did with an adjective | <Did> you <adjective> after <NP>? |
 | Find the mistake | 18 | none | be born | is born | <NP> <is> born in <place>. |
 | Find the mistake | 19 | yesterday | affirmative with be | were with I | After <NP> yesterday I <were> very <adjective>. |
-| Find the mistake | 20 | in <year> | be born | born without was | <NP> <born> in <place> in <year>, but <NP> lives in <place> now. |
+| Find the mistake | 20 | yesterday | affirmative | base verb for finished time: catch | Yesterday we <base verb> <NP> home. |
 | Level check | 1 | last week | affirmative, regular | -e + -d: bake | I <regular past> <NP> for <NP> last week. |
 | Level check | 2 | because-clause | negative | didn’t + base: bring | She <didn’t + base> <NP>, so she couldn’t <base>. |
 | Level check | 3 | years ago | past state | regular past state: own | Years ago, <NP> <regular past> <NP> near <NP>. |
@@ -130,7 +130,7 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Level check | 14 | last night | affirmative, irregular | irregular past: eat | We <irregular past> <NP> last night. |
 | Level check | 15 | before yesterday’s deadline | negative | didn’t + base: send | He <didn’t + base> <NP> before <NP>. |
 | Level check | 16 | when she was little | past state | was with she | When she was little, she <was> <adjective> of <NP>. |
-| Level check | 17 | on Sunday afternoon | affirmative with be | was with a plural subject (shops) | <NP, plural> <was> <adjective> on <time>. |
+| Level check | 17 | because-clause | affirmative | base verb after because: lose | She cried because she <base verb> <NP>. |
 | Level check | 18 | at nine | affirmative | participle instead of past: gone | <NP, plural> <participle> to <NP> at <time>. |
 | Level check | 19 | so-clause | sequence | present verb after so | We <past> <place> late, so we <present verb> <NP>. |
 | Level check | 20 | two weeks ago | affirmative with be | present be with ago | <NP> <are> <adjective> <number> weeks ago. |
@@ -149,15 +149,15 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 - Find the mistake 10: Why no context makes this correct: «Been» is a participle: it needs «have/has/had», and «Last summer we been» has none.
 - Find the mistake 11: Why no context makes this correct: Years take «in», not «at»; «at 2021» is not grammatical.
 - Find the mistake 12: Why no context makes this correct: «The pizza» is singular, so «Were the pizza good?» is not grammatical.
-- Find the mistake 13: Why no context makes this correct: «Didn’t» needs a base verb after it; «late» is an adjective, so «We didn’t late» is impossible.
+- Find the mistake 13: Why no context makes this correct: «Eaten» is a past participle and needs «have/had» or «is/was» before it; with «We» alone it can only be «ate».
 - Find the mistake 14: Why no context makes this correct: «An hour ago» marks a finished time, and «calls» is present simple; the two cannot go together.
-- Find the mistake 15: Why no context makes this correct: «When we were little» sets the past, and «my brother is afraid» is present, so the clause cannot continue in the present.
+- Find the mistake 15: Why no context makes this correct: «Didn’t» must be followed by the base verb, so «didn’t stopped» is impossible in any context.
 - Find the mistake 16: Why no context makes this correct: «Opened» and «read» are past in the same list, so «then call» cannot be a base form; it would have to be an imperative, which does not fit.
 - Find the mistake 17: Why no context makes this correct: «Did» needs a base verb after the subject; «tired» is an adjective, so «Did you tired» is impossible.
 - Find the mistake 18: Why no context makes this correct: «Born» describes the past, and «is born» (present) is not used for a person who was born earlier.
 - Find the mistake 19: Why no context makes this correct: «I» takes «was» in the past; «I were» only appears in conditional «if I were…» sentences, and this is not one.
-- Find the mistake 20: Why no context makes this correct: «Born» in a main clause needs «was/were» before it; without it the sentence is a fragment, even with «but he lives in Girona now».
-- Level check 17: Why no context makes this correct: «The shops» is plural, so «was» cannot agree with it in the past.
+- Find the mistake 20: Why no context makes this correct: «Yesterday» fixes a finished past time, so the present base form «catch» cannot be the verb of the clause.
+- Level check 17: Why no context makes this correct: «Because she lose her phone» has a base form after a third-person subject and cannot be a past or a present clause.
 - Level check 18: Why no context makes this correct: «Gone» is a participle and needs «have/has/had»; «The children gone to bed at nine» is not standard past simple.
 - Level check 19: Why no context makes this correct: «Got» puts the story in the past, so «so we miss the start» cannot be a present verb in the same sentence.
 - Level check 20: Why no context makes this correct: «Two weeks ago» marks a finished time, and «are» is present; the two cannot go together.

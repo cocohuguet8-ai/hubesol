@@ -1252,7 +1252,7 @@
       {
         "tokens": [
           "We",
-          "eated",
+          "eaten",
           "pizza",
           "after",
           "the",
@@ -1260,8 +1260,8 @@
         ],
         "errorIndex": 1,
         "correction": "ate",
-        "type": "Irregular verb",
-        "message": "‘Eat’ is irregular. The past simple is ‘ate’, not ‘eated’: We ate pizza after the match."
+        "type": "Participle instead of past simple",
+        "message": "‘Eaten’ is the past participle. Without ‘have’, a finished action needs the past simple: We ate pizza after the match."
       },
       {
         "tokens": [
@@ -1282,16 +1282,17 @@
         "tokens": [
           "Yesterday",
           "he",
-          "stoped",
+          "didn’t",
+          "stopped",
           "at",
           "the",
           "red",
           "light."
         ],
-        "errorIndex": 2,
-        "correction": "stopped",
-        "type": "Spelling of -ed",
-        "message": "A short verb that ends in vowel + consonant doubles the consonant before -ed: stop → stopped."
+        "errorIndex": 3,
+        "correction": "stop",
+        "type": "Past form after ‘didn’t’",
+        "message": "‘Didn’t’ already shows the past, so the verb stays in the base form: he didn’t stop at the red light."
       },
       {
         "tokens": [
@@ -1324,7 +1325,7 @@
         "errorIndex": 1,
         "correction": "told",
         "type": "Two similar verbs",
-        "message": "‘Tell’ takes a person straight after it (told me). ‘Say’ doesn’t: He told me the truth, or He said the truth to me."
+        "message": "‘Say’ is not used with a person straight after it. Use ‘told’ here: He told me the truth yesterday."
       },
       {
         "tokens": [
@@ -1357,17 +1358,18 @@
       },
       {
         "tokens": [
-          "We",
-          "catched",
+          "Yesterday",
+          "we",
+          "catch",
           "the",
           "last",
           "train",
           "home."
         ],
-        "errorIndex": 1,
+        "errorIndex": 2,
         "correction": "caught",
-        "type": "Irregular verb",
-        "message": "‘Catch’ is irregular. The past simple is ‘caught’, not ‘catched’: We caught the last train home."
+        "type": "Base form instead of past",
+        "message": "‘Yesterday’ is finished, so the verb needs the past form: we caught the last train home."
       }
     ]
   },
@@ -1676,13 +1678,13 @@
           "cried",
           "because",
           "she",
-          "losed",
+          "lose",
           "her",
           "phone."
         ],
         "errorIndex": 4,
         "correction": "lost",
-        "message": "‘Lose’ is irregular. The past simple is ‘lost’, not ‘losed’: She lost her phone."
+        "message": "‘Because’ gives the reason for something that already happened, so the verb needs the past form: she lost her phone."
       },
       {
         "type": "error",
