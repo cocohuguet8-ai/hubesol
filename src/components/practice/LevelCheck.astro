@@ -368,6 +368,12 @@ const uid = 'lc';
       return "The first " + (i === 1 ? "word is" : i + " words are") + " right (“" + correctWords.slice(0, i).join(' ') + "”). Check what comes next.";
     }
 
+    // Wrong-answer line: a full-sentence answer goes in quotes after a colon, and never gets a second full stop.
+    function answerLine(choice) {
+      const s = String(choice);
+      if (s.trim().split(/\s+/).length >= 4) return 'The answer was: “<b>' + s.replace(/[.!?]+$/, '') + '</b>”.';
+      return 'The answer was <b>' + s + '</b>' + (/[.!?]$/.test(s) ? '' : '.');
+    }
     // A sentence-specific hint (orderHint) replaces the generic fallback messages.
     function pickOrderFeedback(diag, hint) {
       if (hint) return hint;
@@ -765,7 +771,7 @@ const uid = 'lc';
       } else {
         feedback.className = 'practice-feedback show bad';
         const reason = it.wrongReasons[chosenIndex] || '';
-        feedback.innerHTML = '<b>Not quite.</b> ' + reason + ' ' + (() => { const ans = String(it.choices[it.correct]).replace(/\.+$/, ''); return /\s/.test(ans) ? 'The answer was: <b>' + ans.replace(/^([A-Z])(?=[a-z]+\s)/, (c) => c.toLowerCase()) + '</b>.' : 'The answer was <b>' + ans + '</b>.'; })();
+        feedback.innerHTML = '<b>Not quite.</b> ' + reason + ' ' + answerLine(it.choices[it.correct]);
       }
       results.push({ category: it.type, correct: isCorrect, why: isCorrect ? '' : (it.wrongReasons[chosenIndex] || ''), yours: it.choices[chosenIndex], detail: (() => { const fill = String(it.choices[it.correct]).split('→').pop().trim(); const t = it.text || it.sentText || ''; return /^[’']/.test(fill) ? t.replace(/\s*\{\{blank\}\}/, fill) : t.replace('{{blank}}', fill); })() });
       scoreText.textContent = 'Score: ' + totalScore();

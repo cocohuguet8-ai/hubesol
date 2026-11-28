@@ -91,7 +91,7 @@ const uid = 'mt';
       feedback.textContent = '';
       updateStats();
 
-      const lefts = shuffle(pairs.map((p) => ({ word: p.left, match: p.right, id: p.left })));
+      const lefts = shuffle(pairs.map((p) => ({ word: p.left, match: p.right, id: p.left, reason: p.reason || '' })));
       leftCol.innerHTML = '';
       lefts.forEach((item) => {
         const b = document.createElement('button');
@@ -119,7 +119,7 @@ const uid = 'mt';
         });
         return;
       }
-      const rights = shuffle(pairs.map((p) => ({ word: p.right, match: p.left, id: p.left })));
+      const rights = shuffle(pairs.map((p) => ({ word: p.right, match: p.left, id: p.left, reason: p.reason || '' })));
       rights.forEach((item) => {
         const b = document.createElement('button');
         b.type = 'button';
@@ -157,12 +157,12 @@ const uid = 'mt';
         el.classList.add('matched');
         matchedCount++;
         feedback.className = 'practice-feedback show ok';
-        feedback.innerHTML = '<b>Correct.</b> “' + item.word + '” → “' + cat + '”.' + (payload.reasons && payload.reasons[item.word] ? ' ' + payload.reasons[item.word] : '');
+        feedback.innerHTML = '<b>Correct.</b> “' + item.word + '” → “' + cat + '”.' + (item.reason ? ' ' + item.reason : '');
       } else {
         el.classList.add('wrongflash');
         setTimeout(() => { el.classList.remove('wrongflash'); }, 450);
         feedback.className = 'practice-feedback show bad';
-        feedback.innerHTML = '<b>Not quite.</b> “' + item.word + '” doesn’t take “' + cat + '”.' + (payload.reasons && payload.reasons[item.word] ? ' ' + payload.reasons[item.word] : '') + ' Try again.';
+        feedback.innerHTML = '<b>Not quite.</b> “' + item.word + '” doesn’t take “' + cat + '”.' + (item.reason ? ' ' + item.reason : '') + ' Try again.';
       }
       clearSelection();
       updateStats();

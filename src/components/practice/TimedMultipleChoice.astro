@@ -75,6 +75,12 @@ const uid = 'tm';
     const scoreScreen = document.getElementById(`${uid}-scoreScreen`);
     const restartBtn = document.getElementById(`${uid}-restartBtn`);
 
+    // Wrong-answer line: a full-sentence answer goes in quotes after a colon, and never gets a second full stop.
+    function answerLine(choice) {
+      const s = String(choice);
+      if (s.trim().split(/\s+/).length >= 4) return 'The answer was: “<b>' + s.replace(/[.!?]+$/, '') + '</b>”.';
+      return 'The answer was <b>' + s + '</b>' + (/[.!?]$/.test(s) ? '' : '.');
+    }
     function shuffleQuestion(q) {
       const order = q.choices.map((_, i) => i);
       for (let i = order.length - 1; i > 0; i--) {
@@ -240,10 +246,10 @@ const uid = 'tm';
       } else {
         feedback.className = 'practice-feedback show bad';
         if (index === -1) {
-          feedback.innerHTML = '<b>Time’s up.</b> The answer was <b>' + q.choices[q.correct] + '</b>. ' + q.explain;
+          feedback.innerHTML = '<b>Time’s up.</b> ' + answerLine(q.choices[q.correct]) + ' ' + q.explain;
         } else {
           const reason = q.wrongReasons[index] || '';
-          feedback.innerHTML = '<b>Not quite.</b> ' + reason + ' The answer was <b>' + String(q.choices[q.correct]).replace(/\.+$/, '') + '</b>.';
+          feedback.innerHTML = '<b>Not quite.</b> ' + reason + ' ' + answerLine(q.choices[q.correct]);
         }
       }
 
