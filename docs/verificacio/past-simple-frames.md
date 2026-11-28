@@ -103,16 +103,16 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Find the mistake | 7 | Monday morning | affirmative | wrong preposition with a weekday | <S> <past> <in> <weekday> morning. |
 | Find the mistake | 8 | yesterday | negative | doesn’t instead of didn’t | Yesterday it <doesn’t + base> <NP> at all. |
 | Find the mistake | 9 | sequence | sequence of three | base verb in the middle of a sequence | We <past> <NP>, <base verb> <NP> and <past> home. |
-| Find the mistake | 10 | last summer | affirmative | participle instead of past: been | Last summer we <been> to <country>. |
+| Find the mistake | 10 | last night | affirmative | base verb for finished time: write | Last night she <base verb> a <NP> to <NP>. |
 | Find the mistake | 11 | in <year> | affirmative | wrong preposition with a year | My sister <past> <participle> <at> <year>. |
 | Find the mistake | 12 | on Friday | question | past form after Did: went | Did <NP> <past form> to the party on Friday? |
 | Find the mistake | 13 | after the match | affirmative | participle instead of past: eaten | We <participle> <NP> after <NP>. |
 | Find the mistake | 14 | an hour ago | affirmative | present verb with ago | He <present verb> <NP> an hour ago. |
 | Find the mistake | 15 | yesterday | negative | past form after didn’t: stopped | Yesterday he didn’t <past form> at <NP>. |
 | Find the mistake | 16 | sequence | sequence of three | base verb at the end of a sequence | He <past>, <past> it and then <base verb> <NP>. |
-| Find the mistake | 17 | yesterday | affirmative | say with a person: said me | He <said> me the truth yesterday. |
-| Find the mistake | 18 | none | be born | is born | <NP> <is> born in <place>. |
-| Find the mistake | 19 | last year | affirmative | present modal for a finished time: can | Last year I <can> swim <number> metres. |
+| Find the mistake | 17 | when we were students | past habit | present for a past habit: work | When we were <NP>, we <base verb> in a <place> at weekends. |
+| Find the mistake | 18 | then | affirmative, sequence | present verb after a past one: go | We had <NP> at <time> and then we <base verb> for <NP>. |
+| Find the mistake | 19 | last Monday | affirmative | base verb for finished time: start | My <NP> <base verb> their <NP> <time>. |
 | Find the mistake | 20 | yesterday | affirmative | base verb for finished time: catch | Yesterday we <base verb> <NP> home. |
 | Level check | 1 | last week | affirmative, regular | -e + -d: bake | I <regular past> <NP> for <NP> last week. |
 | Level check | 2 | because-clause | negative | didn’t + base: bring | She <didn’t + base> <NP>, so she couldn’t <base>. |
@@ -146,16 +146,16 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 - Find the mistake 7: Why no context makes this correct: days of the week take «on»; «in Monday morning» is not grammatical in any variety.
 - Find the mistake 8: Why no context makes this correct: «Yesterday» is finished, so a present auxiliary («doesn’t») cannot go with it.
 - Find the mistake 9: Why no context makes this correct: The first and last actions are past («paid», «went»), so the middle verb «leave» cannot stay in the base form in the same list.
-- Find the mistake 10: Why no context makes this correct: «Been» is a participle: it needs «have/has/had», and «Last summer we been» has none.
+- Find the mistake 10: Why no context makes this correct: «Last night» fixes a finished time and «write» is a base form; no reading makes «she write» correct with that time marker.
 - Find the mistake 11: Why no context makes this correct: Years take «in», not «at»; «at 2021» is not grammatical.
 - Find the mistake 12: Why no context makes this correct: «Did» already carries the past, so «went» after it is impossible in any context: the main verb must be «go».
 - Find the mistake 13: Why no context makes this correct: «Eaten» is a past participle and needs «have/had» or «is/was» before it; with «We» alone it can only be «ate».
 - Find the mistake 14: Why no context makes this correct: «An hour ago» marks a finished time, and «calls» is present simple; the two cannot go together.
 - Find the mistake 15: Why no context makes this correct: «Didn’t» must be followed by the base verb, so «didn’t stopped» is impossible in any context.
 - Find the mistake 16: Why no context makes this correct: «Opened» and «read» are past in the same list, so «then call» cannot be a base form; it would have to be an imperative, which does not fit.
-- Find the mistake 17: Why no context makes this correct: «Say» cannot take a person right after it («said me»); only «tell» does, so no context makes «said me the truth» correct.
-- Find the mistake 18: Why no context makes this correct: «Born» describes the past, and «is born» (present) is not used for a person who was born earlier.
-- Find the mistake 19: Why no context makes this correct: «Last year» fixes a finished past time, so the present «can» cannot be the verb of the clause; it has to be «could».
+- Find the mistake 17: Why no context makes this correct: «When we were students» fixes a finished past time; «we work» is present simple and cannot describe that finished habit.
+- Find the mistake 18: Why no context makes this correct: «Had» puts the story in the past, so «and then we go» cannot continue it in the base form; the verb must be «went».
+- Find the mistake 19: Why no context makes this correct: «Last Monday» is finished and «start» is a base form; it cannot be the verb of the clause.
 - Find the mistake 20: Why no context makes this correct: «Yesterday» fixes a finished past time, so the present base form «catch» cannot be the verb of the clause.
 - Level check 17: Why no context makes this correct: «Because she lose her phone» has a base form after a third-person subject and cannot be a past or a present clause.
 - Level check 18: Why no context makes this correct: «Gone» is a participle and needs «have/has/had»; «The children gone to bed at nine» is not standard past simple.

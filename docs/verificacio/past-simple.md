@@ -6,6 +6,8 @@ Comprovacions: llista de paraules (pyspellchecker) sobre totes les opcions i err
 
 > Taula regenerada des de les dades font (`past-simple-practice.json`, `past-simple-quiz-1.json`) el 28/11/2026. Les columnes de dades (frase, respostes, correcció) surten directament del JSON; no es poden desfasar. La columna «Scripts» vol dir només que han passat `nonword-gate`, `frames-check`, `feedback-uniqueness` i `audit_semantic`. **No és una revisió nova de les regles 1, 5 i 6** (alternatives, distractors, anglès natural): aquesta part és la de la revisió v3/v4 i la ha de cobrir el retest.
 
+> Taula regenerada des de les dades font (`past-simple-practice.json`, `past-simple-quiz-1.json`) el 28/11/2026. Les columnes de dades (frase, respostes, correcció) surten directament del JSON; no es poden desfasar. La columna «Scripts» vol dir només que han passat `nonword-gate`, `frames-check`, `feedback-uniqueness` i `audit_semantic`. **No és una revisió nova de les regles 1, 5 i 6** (alternatives, distractors, anglès natural): aquesta part és la de la revisió v3/v4 i la ha de cobrir el retest.
+
 ## Quiz (10)
 
 | # | Frase | Resposta | Scripts |
@@ -51,7 +53,7 @@ Comprovacions: llista de paraules (pyspellchecker) sobre totes les opcions i err
 | # | Frase | Ordres acceptats | Scripts |
 |---|---|---|---|
 | 1 | I watched a documentary on Friday. | 2 | ✓ |
-| 2 | She sent me a postcard from Lisbon. | 2 | ✓ |
+| 2 | She sent me a postcard from Lisbon. | 1 | ✓ |
 | 3 | We visited my grandparents last weekend. | 2 | ✓ |
 | 4 | He lost his wallet in the park. | 2 | ✓ |
 | 5 | They sold their house last year. | 2 | ✓ |
@@ -61,9 +63,9 @@ Comprovacions: llista de paraules (pyspellchecker) sobre totes les opcions i err
 | 9 | We went skiing every winter. | 2 | ✓ |
 | 10 | I hated vegetables as a child. | 2 | ✓ |
 | 11 | She had long hair as a teenager. | 2 | ✓ |
-| 12 | My father worked in a factory. | 2 | ✓ |
+| 12 | My father worked in a factory. | 1 | ✓ |
 | 13 | I didn’t understand the question. | 1 | ✓ |
-| 14 | They didn’t answer the phone until noon. | 1 | ✓ |
+| 14 | They didn’t answer the phone until noon. | 2 | ✓ |
 | 15 | He didn’t sign the report. | 1 | ✓ |
 | 16 | We didn’t need a taxi after the concert. | 2 | ✓ |
 | 17 | Did you sleep well in Rome? | 1 | ✓ |
@@ -103,19 +105,19 @@ Comprovacions: llista de paraules (pyspellchecker) sobre totes les opcions i err
 | 1 | I ______ to Rome last year. | went | am going / go / have gone | ✓ |
 | 2 | She ______ her arm skiing last winter. | broke | breaks / has broken / break | ✓ |
 | 3 | We ______ dinner together two days ago. | had | have / have had / having | ✓ |
-| 4 | The train ______ ten minutes late yesterday. | arrived | arrives / has arrived / will arrive | ✓ |
+| 4 | The train ______ ten minutes late yesterday. | arrived | arrives / has arrived / had arrived | ✓ |
 | 5 | They ______ their house in 2019. | sold | sell / have sold / are selling | ✓ |
 | 6 | She came home, ______ a shower and went to bed. | had | has / has had / have | ✓ |
 | 7 | He opened the letter and ______ the news at once. | read | reads / has read / reading | ✓ |
-| 8 | First we ate, then we ______ the bill. | paid | pay / have paid / will pay | ✓ |
+| 8 | First we ate, then we ______ the bill. | paid | pay / have paid / had paid | ✓ |
 | 9 | As a teenager, I ______ in the sea every morning. | swam | swim / swimming / have swum | ✓ |
 | 10 | My grandparents ______ in a small village in the 1970s. | grew up | grow up / growing up / have grown up | ✓ |
 | 11 | She ______ the piano for years before she stopped. | practised | practises / practise / has practised | ✓ |
-| 12 | I ______ the news at all yesterday. | didn’t hear | don’t hear / haven’t heard / won’t hear | ✓ |
-| 13 | They ______ the deadline last week. | didn’t meet | don’t meet / haven’t met / won’t meet | ✓ |
-| 14 | We ______ enough time to finish the test yesterday. | didn’t have | don’t have / haven’t had / won’t have | ✓ |
+| 12 | I ______ the news at all yesterday. | didn’t hear | don’t hear / haven’t heard / didn’t heard | ✓ |
+| 13 | They ______ the deadline last week. | didn’t meet | don’t meet / haven’t met / didn’t met | ✓ |
+| 14 | We ______ enough time to finish the test yesterday. | didn’t have | don’t have / haven’t had / didn’t had | ✓ |
 | 15 | ______ the show on Saturday night? | Did you enjoy | Do you enjoy / Have you enjoyed / Are you enjoying | ✓ |
-| 16 | Why ______ the office so late yesterday? | did she leave | does she leave / has she left / will she leave | ✓ |
+| 16 | Why ______ the office so late yesterday? | did she leave | does she leave / has she left / did she left | ✓ |
 | 17 | ______ the hotel easily when they arrived? | Did they find | Do they find / Have they found / Are they finding | ✓ |
 | 18 | Last summer we ______ the whole trip in advance. | planned | planning / plan / have planned | ✓ |
 | 19 | Three summers ago we ______ all the way to Lisbon. | drove | drive / driven / have driven | ✓ |
@@ -134,16 +136,16 @@ Comprovacions: llista de paraules (pyspellchecker) sobre totes les opcions i err
 | 7 | We arrived in Monday morning. | in | on | Preposition with a weekday | ✓ |
 | 8 | Yesterday it doesn’t rain at all. | doesn’t | didn’t | Present auxiliary in a negative | ✓ |
 | 9 | We paid the bill, leave a tip and went home. | leave | left | Tense in a sequence | ✓ |
-| 10 | Last summer we been to Italy. | been | went | ‘Been’ instead of ‘went’ | ✓ |
+| 10 | Last night she write a long email to her boss. | write | wrote | Base form instead of past | ✓ |
 | 11 | My sister got married at 2021. | at | in | Time expression | ✓ |
 | 12 | Did she went to the party on Friday? | went | go | Past form after ‘did’ | ✓ |
 | 13 | We eaten pizza after the match. | eaten | ate | Participle instead of past simple | ✓ |
 | 14 | He calls his brother an hour ago. | calls | called | Present simple instead of past | ✓ |
 | 15 | Yesterday he didn’t stopped at the red light. | stopped | stop | Past form after ‘didn’t’ | ✓ |
 | 16 | He opened the letter, read it and then call his mother. | call | called | Base form in a sequence | ✓ |
-| 17 | He said me the truth yesterday. | said | told | Two similar verbs | ✓ |
-| 18 | My mother is born in Lleida. | is | was | be born | ✓ |
-| 19 | Last year I can swim fifty metres. | can | could | Past of ‘can’ | ✓ |
+| 17 | When we were students, we work in a café at weekends. | work | worked | Present simple in a past habit | ✓ |
+| 18 | We had lunch at one and then we go for a walk. | go | went | Present simple in a sequence | ✓ |
+| 19 | My cousins start their new jobs last Monday. | start | started | Base form instead of past | ✓ |
 | 20 | Yesterday we catch the last train home. | catch | caught | Base form instead of past | ✓ |
 
 ## Level check (20)
@@ -192,3 +194,16 @@ Revisat ítem per ítem només el que ha canviat; la resta, sense canvis respect
 | Put it in order / Level check order (#540, #542) | `pickOrderFeedback()` retorna sempre `orderHint`. | `feedback-uniqueness.py`: sense troballes. |
 
 Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → tots tres exit 0. `npm run lint`, `npm run build` i `audit_semantic.py` en verd.
+
+## v5 (28/11/2026): revisió a mà abans del retest
+
+| Ítem | Canvi | Motiu |
+|---|---|---|
+| Find the mistake 10, 17, 18, 19 | Frases noves: write/wrote, work/worked en un hàbit passat, go/went en una seqüència, start/started. | Abans practicaven been/went, said/told, is born i can/could, que la lliçó no explica (regla 3). |
+| Beat the clock Q4, Q8 | «will arrive» i «will pay» canviats per «had arrived» i «had paid». | Cap alumne no escriu will amb un temps passat (regla 5). |
+| Beat the clock Q12, Q13, Q14, Q16 i Level check 15 | «won’t / will» canviats per «didn’t heard», «didn’t met», «didn’t had», «did she left» i «didn’t sent». | Errors reals d’alumne amb paraules reals; cada opció té el seu feedback. |
+| Put it in order 14 | Accepta també «Until noon, they didn’t answer the phone.» | Segona ordenació natural (regla 1). |
+| Put it in order 2 i 12 | S’han tret les ordenacions «From Lisbon, she sent…» i «In a factory, my father worked.». | No són anglès natural (regla 6). |
+
+Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → exit 0.
+
