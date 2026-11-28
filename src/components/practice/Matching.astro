@@ -45,7 +45,7 @@ const uid = 'mt';
       </div>
     </div>
 
-    <script type="application/json" id={`${uid}-data`} set:html={JSON.stringify({ pairs: data.pairs, reviewArrowPrefix: data.reviewArrowPrefix || '', categoriesFirst: !!data.categoriesFirst, leftLabel: data.leftLabel, rightLabel: data.rightLabel })} />
+    <script type="application/json" id={`${uid}-data`} set:html={JSON.stringify({ pairs: data.pairs, reviewArrowPrefix: data.reviewArrowPrefix || '', categoriesFirst: !!data.categoriesFirst, leftLabel: data.leftLabel, rightLabel: data.rightLabel, reasons: data.reasons || {} })} />
   </section>
 )}
 
@@ -157,12 +157,12 @@ const uid = 'mt';
         el.classList.add('matched');
         matchedCount++;
         feedback.className = 'practice-feedback show ok';
-        feedback.innerHTML = '<b>Correct.</b> “' + item.word + '” → “' + cat + '”.';
+        feedback.innerHTML = '<b>Correct.</b> “' + item.word + '” → “' + cat + '”.' + (payload.reasons && payload.reasons[item.word] ? ' ' + payload.reasons[item.word] : '');
       } else {
         el.classList.add('wrongflash');
         setTimeout(() => { el.classList.remove('wrongflash'); }, 450);
         feedback.className = 'practice-feedback show bad';
-        feedback.innerHTML = '<b>Not quite.</b> “' + item.word + '” doesn’t take “' + cat + '” — try again.';
+        feedback.innerHTML = '<b>Not quite.</b> “' + item.word + '” doesn’t take “' + cat + '”.' + (payload.reasons && payload.reasons[item.word] ? ' ' + payload.reasons[item.word] : '') + ' Try again.';
       }
       clearSelection();
       updateStats();
