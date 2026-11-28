@@ -45,7 +45,7 @@ const uid = 'mt';
       </div>
     </div>
 
-    <script type="application/json" id={`${uid}-data`} set:html={JSON.stringify({ pairs: data.pairs, reviewArrowPrefix: data.reviewArrowPrefix || '', categoriesFirst: !!data.categoriesFirst, leftLabel: data.leftLabel, rightLabel: data.rightLabel })} />
+    <script type="application/json" id={`${uid}-data`} set:html={JSON.stringify({ pairs: data.pairs, reviewArrowPrefix: data.reviewArrowPrefix || '', categoriesFirst: !!data.categoriesFirst, leftLabel: data.leftLabel, rightLabel: data.rightLabel, reasons: data.reasons || {} })} />
   </section>
 )}
 
