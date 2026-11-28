@@ -8,6 +8,8 @@ Comprovacions: llista de paraules (pyspellchecker) sobre totes les opcions i err
 
 > Taula regenerada des de les dades font (`past-simple-practice.json`, `past-simple-quiz-1.json`) el 28/11/2026. Les columnes de dades (frase, respostes, correcció) surten directament del JSON; no es poden desfasar. La columna «Scripts» vol dir només que han passat `nonword-gate`, `frames-check`, `feedback-uniqueness` i `audit_semantic`. **No és una revisió nova de les regles 1, 5 i 6** (alternatives, distractors, anglès natural): aquesta part és la de la revisió v3/v4 i la ha de cobrir el retest.
 
+> Taula regenerada des de les dades font (`past-simple-practice.json`, `past-simple-quiz-1.json`) el 28/11/2026. Les columnes de dades (frase, respostes, correcció) surten directament del JSON; no es poden desfasar. La columna «Scripts» vol dir només que han passat `nonword-gate`, `frames-check`, `feedback-uniqueness` i `audit_semantic`. **No és una revisió nova de les regles 1, 5 i 6** (alternatives, distractors, anglès natural): aquesta part és la de la revisió v3/v4 i la ha de cobrir el retest.
+
 ## Quiz (10)
 
 | # | Frase | Resposta | Scripts |
@@ -29,7 +31,7 @@ Comprovacions: llista de paraules (pyspellchecker) sobre totes les opcions i err
 |---|---|---|---|
 | 1 | I ___ to the cinema last Saturday. (go) | went | ✓ |
 | 2 | She ___ her keys yesterday morning. (lose) | lost | ✓ |
-| 3 | My parents ___ a new sofa in March. (buy) | bought | ✓ |
+| 3 | My parents ___ a new sofa last March. (buy) | bought | ✓ |
 | 4 | I ___ my umbrella on the train yesterday. (leave) | left | ✓ |
 | 5 | They ___ the meeting at the last minute last Friday. (cancel) | cancelled / canceled | ✓ |
 | 6 | After the film finished, we ___ home. (walk) | walked | ✓ |
@@ -44,7 +46,7 @@ Comprovacions: llista de paraules (pyspellchecker) sobre totes les opcions i err
 | 15 | They ___ to the party last night. (not / go) | didn't go / did not go / didnt go / didn’t go | ✓ |
 | 16 | Yesterday he ___ his homework before dinner. (not / finish) | didn't finish / did not finish / didnt finish / didn’t finish | ✓ |
 | 17 | We ___ the bus on Monday, so we walked. (not / catch) | didn't catch / did not catch / didnt catch / didn’t catch | ✓ |
-| 18 | ___ her on Sunday? (you / call) | did you call | ✓ |
+| 18 | ___ her last Sunday? (you / call) | did you call | ✓ |
 | 19 | Where ___ on holiday last summer? (they / stay) | did they stay | ✓ |
 | 20 | ___ his driving test last week? (he / pass) | did he pass | ✓ |
 
@@ -116,7 +118,7 @@ Comprovacions: llista de paraules (pyspellchecker) sobre totes les opcions i err
 | 12 | I ______ the news at all yesterday. | didn’t hear | don’t hear / haven’t heard / didn’t heard | ✓ |
 | 13 | They ______ the deadline last week. | didn’t meet | don’t meet / haven’t met / didn’t met | ✓ |
 | 14 | We ______ enough time to finish the test yesterday. | didn’t have | don’t have / haven’t had / didn’t had | ✓ |
-| 15 | ______ the show on Saturday night? | Did you enjoy | Do you enjoy / Have you enjoyed / Are you enjoying | ✓ |
+| 15 | ______ the show last Saturday night? | Did you enjoy | Do you enjoy / Have you enjoyed / Are you enjoying | ✓ |
 | 16 | Why ______ the office so late yesterday? | did she leave | does she leave / has she left / did she left | ✓ |
 | 17 | ______ the hotel easily when they arrived? | Did they find | Do they find / Have they found / Are they finding | ✓ |
 | 18 | Last summer we ______ the whole trip in advance. | planned | planning / plan / have planned | ✓ |
@@ -206,4 +208,3 @@ Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → tots
 | Put it in order 2 i 12 | S’han tret les ordenacions «From Lisbon, she sent…» i «In a factory, my father worked.». | No són anglès natural (regla 6). |
 
 Scripts: `nonword-gate.py`, `frames-check.py`, `feedback-uniqueness.py` → exit 0.
-

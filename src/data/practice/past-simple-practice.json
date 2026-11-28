@@ -40,7 +40,7 @@
       {
         "use": "Fill the gap",
         "before": "My parents",
-        "after": "a new sofa in March.",
+        "after": "a new sofa last March.",
         "hint": "(buy)",
         "answers": [
           "bought"
@@ -218,7 +218,7 @@
       {
         "use": "Fill the gap",
         "before": "",
-        "after": "her on Sunday?",
+        "after": "her last Sunday?",
         "hint": "(you / call)",
         "answers": [
           "did you call"
@@ -945,7 +945,7 @@
       },
       {
         "use": "Choose the answer",
-        "text": "<span class=\"blank\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> the show on Saturday night?",
+        "text": "<span class=\"blank\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> the show last Saturday night?",
         "choices": [
           "Do you enjoy",
           "Have you enjoyed",
@@ -954,8 +954,8 @@
         ],
         "correct": 2,
         "wrongReasons": [
-          "Wrong tense: ‘on Saturday night’ is finished, so not the present ‘Do you enjoy’.",
-          "Wrong tense: the present perfect can’t go with ‘on Saturday night’.",
+          "Wrong tense: ‘last Saturday night’ is finished, so not the present ‘Do you enjoy’.",
+          "Wrong tense: the present perfect can’t go with ‘last Saturday night’.",
           "",
           "Wrong tense: ‘Are you enjoying’ is present continuous, but the show is over."
         ],

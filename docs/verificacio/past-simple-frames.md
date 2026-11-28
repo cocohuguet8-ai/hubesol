@@ -16,7 +16,7 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Quiz | 10 | when-clause | sequence | past continuous vs simple in a sequence | When <NP> rang, I <regular past> it immediately. |
 | Gap-fill | 1 | last Saturday | affirmative, irregular | irregular past: go | I <irregular past> to <place> last <weekday>. |
 | Gap-fill | 2 | yesterday morning | affirmative, irregular | irregular past: lose | She <irregular past> <NP> yesterday morning. |
-| Gap-fill | 3 | in March | affirmative, irregular | irregular past: buy | My parents <irregular past> <NP> in March. |
+| Gap-fill | 3 | last March | affirmative, irregular | irregular past: buy | My parents <irregular past> <NP> last March. |
 | Gap-fill | 4 | yesterday | affirmative, irregular | irregular past: leave | I <irregular past> <NP> on <NP> yesterday. |
 | Gap-fill | 5 | last Friday | affirmative, regular | British/American spelling: cancel | They <regular past> <NP> at the last minute last Friday. |
 | Gap-fill | 6 | after-clause | sequence | regular past in a sequence: walk | After <clause>, we <regular past> home. |
@@ -31,7 +31,7 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Gap-fill | 15 | last night | negative | base verb after didn’t: go | They <didn’t + base> to <NP> last night. |
 | Gap-fill | 16 | yesterday | negative | base verb after didn’t: finish | Yesterday he <didn’t + base> <NP> before dinner. |
 | Gap-fill | 17 | on Monday | negative | base verb after didn’t: catch | We <didn’t + base> <NP> on Monday, so we walked. |
-| Gap-fill | 18 | on Sunday | question | Did + base: call | Did you <base> her on Sunday? |
+| Gap-fill | 18 | last Sunday | question | Did + base: call | Did you <base> her last Sunday? |
 | Gap-fill | 19 | last summer | wh-question | did + subject + base verb: stay | Where <did + subject + base verb> on holiday last summer? |
 | Gap-fill | 20 | last week | question | Did + base: pass | Did he <base> <NP> last week? |
 | Put it in order | 1 | on Friday | affirmative | subject + verb + object + time: watch | I <past> <NP> on Friday. |
@@ -88,7 +88,7 @@ Una fila per ítem de tota la lliçó. «Error type» és el parany o l’error 
 | Beat the clock | 12 | yesterday | negative | didn’t + base: hear | I <didn’t + base> <NP> at all yesterday. |
 | Beat the clock | 13 | last week | negative | didn’t + base: meet | They <didn’t + base> <NP> last week. |
 | Beat the clock | 14 | yesterday | negative | didn’t + base: have | We <didn’t + base> <NP> to finish the test yesterday. |
-| Beat the clock | 15 | on Saturday night | question | Did + base: enjoy | Did you <base> <NP> on <time>? |
+| Beat the clock | 15 | last Saturday night | question | Did + base: enjoy | Did you <base> <NP> <time>? |
 | Beat the clock | 16 | yesterday | wh-question | wh-word + did: leave | Why <did + subject + base> <NP> so late yesterday? |
 | Beat the clock | 17 | when they arrived | question | Did + base: find | Did they <base> <NP> easily when they arrived? |
 | Beat the clock | 18 | last summer | affirmative, regular | doubled consonant: plan | Last summer we <regular past, doubled consonant> <NP> in advance. |
