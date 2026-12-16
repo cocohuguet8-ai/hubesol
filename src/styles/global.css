@@ -621,3 +621,18 @@ footer.site .inner { max-width: var(--max); margin: 0 auto; padding: 1.3rem 1rem
 .gapfill, .wordorder, .errorcorrection, .timedmc, .levelcheck, .matching, .quiz { scroll-margin-top: 5.5rem; }
 .practice-review-item .ryours.ok { color: var(--muted); }
 .practice-review-item .rcorrect { margin-top: 0.15rem; }
+
+/* Lesson podcast player + /podcasts/ page */
+.podcast { background: var(--accent-soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.2rem 1.1rem; margin: 1.4rem 0; }
+.podcast .label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-ink); }
+.podcast h2 { font-size: 1.15rem; margin: 0.2rem 0 0.7rem; }
+.podcast audio { width: 100%; display: block; }
+.podcast-actions { margin: 0.6rem 0 0; }
+.podcast-actions a.dl { font-weight: 600; font-size: 0.9rem; }
+.podcast-transcript { margin-top: 0.8rem; border: 1px solid var(--line); border-radius: var(--radius); padding: 0.6rem 1rem; background: #fff; }
+.podcast-transcript summary { font-weight: 600; cursor: pointer; }
+.podcast-transcript summary:hover { color: var(--accent); }
+.podcast-transcript p { margin: 0.7rem 0 0; }
+.podcast-empty { background: var(--soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem; margin-top: 2rem; }
+.podcast-empty h2 { margin-top: 0; font-size: 1.15rem; }
+.podcast-empty p:last-child { margin-bottom: 0; }

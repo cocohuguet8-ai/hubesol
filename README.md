@@ -20,6 +20,19 @@ Astro static site. Content lives in `src/content/lessons/` (Markdown) and quizze
 2. New quiz JSON in `src/data/quizzes/` and reference its id in the lesson frontmatter (`quiz:`).
 3. Commit + push. Schema (LearningResource, Quiz, FAQPage, Breadcrumbs) is generated automatically.
 
+## Adding a podcast to a lesson
+Audio goes in `public/podcasts/<hubSlug>/<lesson-slug>.mp3`; then add this to the lesson frontmatter (nothing else changes):
+```yaml
+podcast:
+  src: "/podcasts/<hubSlug>/<lesson-slug>.mp3"
+  duration: "4:32"        # m:ss or mm:ss
+  transcript: |           # the script; blank line = new paragraph
+    First paragraph.
+
+    Second paragraph.
+```
+The player (audio, MP3 download, collapsible transcript) then shows on the lesson and the lesson is listed on `/podcasts/` under its level. `npm run validate` checks the path and that the MP3 exists. Lessons without `podcast:` render exactly as before.
+
 ## Pending TODOs
 - Replace newsletter form `action="#"` in `src/pages/index.astro` with your MailerLite/Brevo endpoint.
 - Add analytics snippet (Cloudflare Web Analytics) in `src/layouts/Base.astro` when ready.
