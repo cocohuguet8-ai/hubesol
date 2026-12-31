@@ -1,26 +1,35 @@
 ---
-title: "On time vs In time (and At the end vs In the end)"
-description: "Two classic preposition-phrase confusions — on time vs in time, and at the end vs in the end — with an interactive quiz."
+title: "On time vs In time"
+# Publisher: seoTitle is the proposed final HTML title, without a suffix. The current template does not use it; see the handoff notes.
+seoTitle: "On Time vs In Time: Difference, Examples & Quiz (B1)"
+description: "On time means punctual; in time means early enough. See the difference with clear examples, common phrases and an interactive B1 quiz."
 level: "B1"
 hub: "Prepositions"
 hubSlug: "prepositions"
-answerBox: "'On time' = punctual, at the scheduled time (The train left on time). 'In time' = early enough, before it's too late (We got there in time to catch it; in time for dinner). Similarly, 'at the end' = at the point where something finishes (at the end of the film) — it needs 'of'. 'In the end' = finally, after everything (In the end, we decided to stay). Don't mix them up: on time = punctual; in time = not too late."
-answerLead: "Two easily confused pairs of fixed phrases:"
+answerBox: "'On time' means punctual and not late (The train left on time). 'In time' means early enough to meet a deadline or do something, possibly before the planned time (We arrived early, in time to buy tickets)."
+answerLead: "'On time' and 'in time' both describe timing, but their focus is different."
 answerPoints:
-  - "on time = punctual (The meeting started on time)."
-  - "in time (for/to) = early enough, before it's too late (just in time)."
-  - "at the end (of) = at the finishing point; in the end = finally, in conclusion."
-answerNote: "'At the end' usually needs 'of' (at the end of the street). 'In the end' stands alone and means 'finally'."
+  - "'On time' means punctual: you are not late."
+  - "'In time' means early enough to meet a deadline or do something, which may be before the planned time."
+answerNote: "The train left on time; we arrived early, in time to buy tickets."
 quiz: "on-time-vs-in-time-quiz-1"
 faq:
   - q: "What's the difference between 'on time' and 'in time'?"
-    a: "'On time' means punctual, at the exact scheduled time (The bus was on time). 'In time' means early enough, before a deadline (We arrived in time to see the start)."
+    a: "'On time' means punctual and not late, while 'in time' means early enough for a deadline or another event. For example, the class started on time, and I arrived ten minutes early, in time to find a seat."
+  - q: "Should I say 'finish on time' or 'finish in time'?"
+    a: "Both are correct: 'finish on time' means that you were not late, and 'finish in time' means that you finished before it was too late. The two often overlap with deadlines, but use 'in time to' when you want to show that finishing allowed you to do something else: I finished in time to catch the bus."
+  - q: "What's the difference between 'back on time' and 'back in time'?"
+    a: "'Back on time' means returning by the agreed time, while 'back in time' means returning early enough for something: I'll be back in time for dinner. With verbs such as 'travel', 'back in time' can also mean going to the past: In the story, they travel back in time."
+  - q: "Is it 'on time', 'on-time' or 'ontime'?"
+    a: "Write 'on time' as two words, unless it is an adjective directly before a noun, when you use a hyphen: The flight was on time; an on-time arrival. 'Ontime' is not the standard spelling."
+  - q: "Is 'intime' one word or two?"
+    a: "'In time' is written as two words when it means early enough, for example: We arrived in time for lunch. 'Intime' is not the standard spelling of this expression."
   - q: "How do I use 'in time'?"
-    a: "Often with 'for' + noun or 'to' + verb: in time for the show; just in time to say goodbye."
+    a: "Use 'in time for' before a noun and 'in time to' before a base verb: We arrived in time for dinner and in time to meet our friends. 'Just in time' means only just early enough: We caught the bus just in time."
+  - q: "What does 'on time and in full' mean?"
+    a: "'On time and in full' means paying a bill or debt by the due date and paying the whole amount. 'In full and on time' has the same meaning, for example: The customer paid the invoice on time and in full."
   - q: "At the end or in the end?"
-    a: "'At the end (of)' points to the finishing point (at the end of the year). 'In the end' means finally, after everything (In the end, it worked out)."
-  - q: "Does 'at the end' always need 'of'?"
-    a: "Usually, when it points to a specific thing: at the end of the road. 'In the end' (finally) does not take 'of'."
+    a: "Use 'at the end' for the final point of something and 'in the end' to mean finally. 'At the end' is usually followed by 'of', but it can stand alone when the context is clear: We watched the film, and everyone clapped at the end. 'In the end' is not followed by 'of': We discussed it for hours, but in the end we agreed."
 teacherObjectives:
   - "Can distinguish 'on time' (punctual) from 'in time' (early enough) (CEFR B1)."
   - "Can use 'in time for/to'."
@@ -29,87 +38,87 @@ related:
   - { title: "All about prepositions", href: "/grammar/prepositions/" }
   - { title: "Prepositions of Time: at/on/in", href: "/grammar/prepositions/prepositions-of-time/" }
   - { title: "By vs Until", href: "/grammar/prepositions/by-vs-until/" }
+  - { title: "For, During and While", href: "/grammar/prepositions/for-during-while/" }
+  - { title: "B1 English grammar", href: "/grammar/level/b1/" }
 next: { title: "Dependent Prepositions", href: "/grammar/prepositions/dependent-prepositions/" }
 draft: false
 ---
 
-## Two pairs that look the same
+## What is the difference between *on time* and *in time*?
 
-| Expression | Meaning | Example |
-|---|---|---|
-| **on time** | at the planned time — not late | The train left **on time**. |
-| **in time** | early enough (for something / to do something) | We arrived **in time** to see the start. |
-| **at the end (of)** | at the final point of something | **At the end of** the film, everyone clapped. |
-| **in the end** | finally, after a long time or many changes | **In the end**, we decided to stay at home. |
+In this **CEFR B1** lesson, you compare two time expressions that usually follow a verb. **On time** describes something that happens as planned and is not late. **In time** describes something that happens early enough to meet a deadline or to do another action.
 
-## When to use *on time*
-
-### 1. Punctual, at the scheduled time
-
-- The meeting started **on time**.
-- Please be **on time** for the exam.
-
-> ⚠️ Typical error: ~~The bus was in time.~~ (you mean punctual) → *The bus was on time.*
-
-### 2. Opposite: late / early
-
-| early | **on time** | late |
-|---|---|---|
-| before the planned time | exactly at the planned time | after the planned time |
-
-## When to use *in time*
-
-### 1. Early enough (and so not too late)
-
-- We got to the station **in time** to catch the train.
-- The ambulance arrived **in time**.
-
-### 2. *In time for* + noun / *in time to* + verb
-
-- I got home **in time for** dinner.
-- She arrived **in time to** say goodbye.
-
-> ⚠️ Typical error: ~~We arrived on time for the end of the match~~ (you mean early enough) → *in time for the end of the match.*
-
-### 3. *Just in time*
-
-- We caught the plane **just in time** — the doors were closing!
-
-## When to use *at the end (of)*
-
-The final point of a period, place or event. Usually followed by *of*.
-
-- **At the end of** the lesson, we have a quiz.
-- The toilets are **at the end of** the corridor.
-
-> ⚠️ Typical error: ~~In the end of the film, they get married.~~ → The final point of something: *At the end of the film…*
-
-## When to use *in the end*
-
-Finally, after waiting, discussion or problems. It is **not** followed by *of*.
-
-- We argued for an hour, but **in the end** we agreed.
-- **In the end**, the match was cancelled.
-
-> ⚠️ Typical error: ~~At the end, I decided to buy the blue one~~ (after a long time choosing) → *In the end, I decided…*
-
-## Side by side
+These expressions can follow the same verb, but they change the focus:
 
 | Sentence | Meaning |
 |---|---|
-| I arrived **on time**. | I wasn't late. |
-| I arrived **in time** to see the start. | Early enough for the start. |
-| **At the end of** the book, he dies. | The last pages. |
-| **In the end**, I liked the book. | After all, finally. |
+| I finished my homework **on time**. | I finished it when expected and was not late. |
+| I finished my homework **in time** to watch the film. | I finished early enough to watch the film. |
+| The team completed the project **on time**. | The team met the agreed deadline. |
+| The team completed the project **in time** for Friday's presentation. | The project was ready early enough for the presentation. |
+| We arrived **on time** for the concert. | We weren't late for the concert. |
+| We arrived twenty minutes early, **in time** to find good seats. | We had enough time to find good seats. |
 
-## Common mistakes
+With a deadline, the two expressions often mean almost the same thing. If the report is due on Friday, handing it in on Thursday or on Friday means you handed it in **on time** and **in time**. *On time* does not always mean exactly at the planned moment: finishing a task early can also count as finishing on time.
 
-**1. *In time* for punctuality.** *~~The flight left in time~~* → **on time.**
+Use **by** to give a deadline, as in *Send the report by Friday*. To compare this with **until Friday**, see [by vs until](/grammar/prepositions/by-vs-until/).
 
-**2. *On time* for "early enough".** *~~We got there on time to see her~~* → **in time to see her.**
+## What do *back on time* and *back in time* mean?
 
-**3. *In the end of*.** *~~in the end of the month~~* → **at the end of the month.**
+**Back on time** means returning at the agreed time, without being late. **Back in time** means returning early enough for something. In a different meaning, travelling **back in time** means going to the past.
 
-**4. *At the end* for "finally".** *~~At the end we went home~~* (after a long time) → **In the end, we went home.**
+- Lunch ends at two, so please be **back on time**.
+- I'll be **back in time** for dinner.
+- She came **back in time** to help me with the children.
+- The characters in this book travel **back in time** to 1920.
+
+## How do you use *in time for*, *in time to* and *just in time*?
+
+Use **in time for** before a noun or noun phrase to name an event. Use **in time to** before the base form of a verb to name an action. **Just in time** means only just early enough, almost too late.
+
+| Form | Use | Example |
+|---|---|---|
+| **on time** | punctual, not late | The lesson started **on time**. |
+| **on time for** + noun | punctual for an event | Please be **on time for** the exam. |
+| **in time** | early enough; the context explains for what | The ambulance arrived **in time**. |
+| **in time for** + noun | early enough for an event | I got home **in time for** dinner. |
+| **in time to** + base verb | early enough to do an action | She arrived **in time to** say goodbye. |
+| **just in time** (+ for / to) | only just early enough | We got to the gate **just in time to** catch our flight. |
+
+*In* + a period can also say how long an action takes: I finished the report **in two hours**. To express duration in other ways, see [for, during and while](/grammar/prepositions/for-during-while/).
+
+## How do you spell *on time* and *in time*?
+
+Write **on time** and **in time** as two separate words in most sentences. Use a hyphen when **on-time** is an adjective before a noun.
+
+- The bus was **on time**.
+- This airline is known for its **on-time** flights.
+- We left **in time** for lunch.
+
+**Ontime** and **intime** are not the standard spellings of these expressions.
+
+These fixed expressions do not take *the*: say *on time*, not *on the time*, when you mean punctual. Don't use *at time* to express either meaning. For clock times, days and months, use the other [prepositions of time: at, on and in](/grammar/prepositions/prepositions-of-time/): **at** nine, **on** Monday, **in** June.
+
+## What is the difference between *at the end (of)* and *in the end*?
+
+**At the end** refers to the final point of a period, place or event. It is usually followed by **of** + a noun, but it can stand alone when the context is clear. **In the end** means *finally*, often after waiting, discussing or having problems, and it is not followed by *of*.
+
+- We have a quiz **at the end of** the lesson.
+- The toilets are **at the end of** the corridor.
+- The film was long, but everyone clapped **at the end**.
+- We argued for an hour, but **in the end** we agreed.
+
+## What are the common mistakes with these expressions?
+
+| Mistake | Correction | Intended meaning |
+|---|---|---|
+| ~~The bus was in time.~~ | The bus was **on time**. | The bus was punctual. *The bus arrived in time for us to see the start* is correct because the bus arrived early enough. |
+| ~~We got to the airport on time to catch the last flight.~~ | We got to the airport **in time to** catch the last flight. | We were early enough to catch it. *On time* is correct if you only mean punctual for the flight: We got to the airport **on time**. |
+| ~~In the end of the film, they get married.~~ | **At the end of** the film, they get married. | This happens during the final part of the film. |
+| ~~At the end, I decided to buy the blue one.~~ | **In the end**, I decided to buy the blue one. | This was my final decision after a long time choosing. *At the end* is possible if you mean the final point of something already mentioned, such as a film or a lesson. |
 
 **Pro tip:** **on time** = the clock says yes; **in time** = you didn't miss it. **at the end of** = a point; **in the end** = finally.
+
+## Where can you learn more about prepositions?
+
+Continue with [English prepositions](/grammar/prepositions/) or choose another lesson from [B1 English grammar](/grammar/level/b1/).
