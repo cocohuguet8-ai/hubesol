@@ -4,6 +4,7 @@ const lessons = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
+    seoTitle: z.string().optional(),
     description: z.string(),
     level: z.string(),
     hub: z.string(),
