@@ -1,6 +1,8 @@
 ---
 title: "Would rather & Would prefer"
 description: "How to talk about preferences with would rather and would prefer — with an interactive quiz."
+seoTitle: "Would rather or would prefer? Which verb form? — HubESOL"
+seoDescription: "Would rather + base verb; would prefer + to-infinitive or noun. I'd rather you stayed for another person. B1 quiz, exercises and a free PDF."
 level: "B1"
 hub: "Modal Verbs"
 hubSlug: "modal-verbs"

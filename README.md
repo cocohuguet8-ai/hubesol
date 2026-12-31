@@ -20,6 +20,14 @@ Astro static site. Content lives in `src/content/lessons/` (Markdown) and quizze
 2. New quiz JSON in `src/data/quizzes/` and reference its id in the lesson frontmatter (`quiz:`).
 3. Commit + push. Schema (LearningResource, Quiz, FAQPage, Breadcrumbs) is generated automatically.
 
+## SEO title (`seoTitle`)
+Optional. When set, it is used **verbatim** as the HTML `<title>` and `og:title` (include the brand suffix yourself if you want it). Keep it to about 60 characters.
+
+- **Lessons:** add `seoTitle` in the Markdown frontmatter. The schema accepts it. If it is omitted, the title stays `` `${title} — HubESOL` ``. The visible H1 still uses `title`.
+- **Hub and other pages:** pass `seoTitle` to `Base.astro`. If it is omitted, `<title>` stays the existing `title` prop.
+
+Optional lesson field `seoDescription` works the same way for the meta description and `og:description`. If it is omitted, the lesson `description` is used (that field is also the on-page blurb under the H1).
+
 ## Pending TODOs
 - Replace newsletter form `action="#"` in `src/pages/index.astro` with your MailerLite/Brevo endpoint.
 - Add analytics snippet (Cloudflare Web Analytics) in `src/layouts/Base.astro` when ready.
