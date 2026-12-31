@@ -34,7 +34,7 @@ Revisada el 2026-11-22 (Claude). Una fila per pregunta: respostes acceptades i r
 | W8 | Put it in order | (ordena les fitxes) | One of my neighbours has a boat. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
 | W9 | Put it in order | (ordena les fitxes) | I will take the blue one. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
 | W10 | Put it in order | (ordena les fitxes) | My father is a taxi driver. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
-| W11 | Put it in order | (ordena les fitxes) | We saw an elephant at the zoo. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
+| W11 | Put it in order | (ordena les fitxes) | We saw an elephant at the zoo. // At the zoo we saw an elephant. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
 | W12 | Put it in order | (ordena les fitxes) | Only one student passed the exam. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
 | W13 | Put it in order | (ordena les fitxes) | Which one do you want? | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
 | W14 | Put it in order | (ordena les fitxes) | It takes an hour to get there. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
@@ -109,7 +109,7 @@ Revisada el 2026-11-22 (Claude). Una fila per pregunta: respostes acceptades i r
 | L3 | Level check | We only have ___ lesson today, not two. | one | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ | — |
 | L4 | Level check | ___ of my teachers speaks Chinese. | One | ✓ | ✓ | ✓ | ✓ | — | ✓ | ✓ | — |
 | L5 | Level check | (ordena les fitxes) | My aunt is a lawyer. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
-| L6 | Level check | (ordena les fitxes) | He ate an apple after lunch. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
+| L6 | Level check | (ordena les fitxes) | He ate an apple after lunch. // After lunch he ate an apple. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
 | L7 | Level check | (ordena les fitxes) | Only one person knew the answer. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
 | L8 | Level check | (ordena les fitxes) | One day she will be a doctor. // she will be a doctor one day. | ✓ | — | ✓ | ✓ | — | ✓ | ✓ | — |
 | L9 | Level check | This room is too noisy. Can we have a quieter ___? | one | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | — |
