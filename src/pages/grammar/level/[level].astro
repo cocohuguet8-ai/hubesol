@@ -1,14 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-
-const LEVEL_DESCRIPTIONS = {
-  A1: 'Absolute beginner. The essential building blocks of English grammar.',
-  A2: 'Elementary. Everyday grammar for simple, everyday communication.',
-  B1: 'Intermediate. The core grammar most learners spend the longest on.',
-  B2: 'Upper-intermediate. More nuanced structures and common contrasts.',
-  C1: 'Advanced. Precision, style and the grammar native speakers rarely notice they use.',
-};
+import { LEVEL_DESCRIPTIONS, levelHref } from '../../../data/levels.js';
 
 export async function getStaticPaths() {
   const lessons = await getCollection('lessons', ({ data }) => !data.draft);
@@ -20,21 +13,54 @@ export async function getStaticPaths() {
 }
 
 const { level, lessons } = Astro.props;
+const description = LEVEL_DESCRIPTIONS[level] ?? '';
+const pageUrl = `https://hubesol.com${levelHref(level)}`;
+const metaDescription = `All ${level}-level English grammar lessons on HubESOL. ${description}`.trim();
 
 const hubs = {};
 for (const l of lessons) {
   (hubs[l.data.hub] ??= { slug: l.data.hubSlug, items: [] }).items.push(l);
 }
+
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `${level} English Grammar`,
+    description: metaDescription,
+    url: pageUrl,
+    isPartOf: { '@type': 'WebSite', name: 'HubESOL', url: 'https://hubesol.com/' },
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: lessons.length,
+      itemListElement: lessons.map((l, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: l.data.title,
+        url: `https://hubesol.com/grammar/${l.slug}/`,
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Grammar', item: 'https://hubesol.com/grammar/' },
+      { '@type': 'ListItem', position: 2, name: `Level ${level}`, item: pageUrl },
+    ],
+  },
+];
 ---
 <Base
   title={`${level} English Grammar — HubESOL`}
-  description={`All ${level}-level English grammar lessons on HubESOL. ${LEVEL_DESCRIPTIONS[level] ?? ''}`}
+  description={metaDescription}
+  jsonld={jsonld}
 >
   <p class="crumbs">
     <a href="/grammar/">Grammar</a> › Level {level}
   </p>
   <h1>{level} Grammar</h1>
-  <p class="meta"><span class="badge">{level}</span>{LEVEL_DESCRIPTIONS[level] ?? ''}</p>
+  <p class="meta"><span class="badge">{level}</span>{description}</p>
 
   <div class="practice-wrap">
     {Object.entries(hubs).map(([hub, { slug, items }]) => (
