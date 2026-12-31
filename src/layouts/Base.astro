@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { LEVELS, levelHref } from '../data/levels.js';
 const { title, description, jsonld = [], noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -36,6 +37,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         </a>
         <nav class="main">
           <a href="/grammar/">Grammar</a>
+          <a href="/downloads/">Downloads</a>
           <a href="/teachers/lesson-packs/">Teachers</a>
           <a href="/#newsletter">Newsletter</a>
         </nav>
@@ -44,6 +46,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <main><slot /></main>
     <footer class="site">
       <div class="inner">
+        <nav class="footer-levels" aria-label="Grammar levels">
+          <span>Browse by level:</span>
+          {LEVELS.map((l) => (
+            <a href={levelHref(l.code)}>{l.code}</a>
+          ))}
+        </nav>
         © {new Date().getFullYear()} HubESOL — Free English grammar lessons and exercises.
         <span style="margin-left:1rem">·</span>
         <label class="tmode" style="margin-left:1rem"><input type="checkbox" id="tmode-toggle" /> Teacher mode</label>

@@ -4,6 +4,7 @@ import Quiz from '../components/Quiz.astro';
 import Faq from '../components/Faq.astro';
 import TeacherBlock from '../components/TeacherBlock.astro';
 import PracticeSection from '../components/practice/PracticeSection.astro';
+import { LEVELS, levelHref } from '../data/levels.js';
 
 const { lesson, quiz, practice } = Astro.props;
 const d = lesson.data;
@@ -75,7 +76,10 @@ if (quiz) {
     <a href="/grammar/">Grammar</a> › <a href={`/grammar/${d.hubSlug}/`}>{d.hub}</a> › {d.title}
   </p>
   <h1>{d.title}</h1>
-  <p class="meta"><span class="badge">{d.level}</span>{d.description}</p>
+  <p class="meta">
+    <a class="badge" href={levelHref(d.level)} aria-label={`Level: ${d.level}`}>Level: {d.level}</a>
+    {d.description}
+  </p>
 
   <div class="answer-box">
     <span class="label">Quick answer</span>
@@ -111,4 +115,16 @@ if (quiz) {
       </ul>
     </section>
   )}
+
+  <section>
+    <h2>Browse by level</h2>
+    <p class="browse-levels">
+      {LEVELS.map((l, i) => (
+        <>
+          {i > 0 && <span aria-hidden="true"> · </span>}
+          <a href={levelHref(l.code)} class={l.code === d.level ? 'is-current' : undefined}>{l.code}</a>
+        </>
+      ))}
+    </p>
+  </section>
 </Base>

@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
+import { LEVELS, levelHref } from '../../data/levels.js';
 const lessons = await getCollection('lessons', ({ data }) => !data.draft);
 const hubs = {};
 for (const l of lessons) {
@@ -13,6 +14,17 @@ for (const l of lessons) {
 >
   <h1>English Grammar</h1>
   <p>Pick a topic. Every lesson includes a quick answer, full explanation and an interactive quiz.</p>
+
+  <h2>Browse by level</h2>
+  <div class="level-btn-grid">
+    {LEVELS.map((l) => (
+      <a class="level-btn" href={levelHref(l.code)}>
+        <span class="lvl-code">{l.code}</span>
+        <span class="lvl-label">{l.label}</span>
+      </a>
+    ))}
+  </div>
+
   {Object.entries(hubs).map(([hub, { slug, items }]) => (
     <section>
       <h2><a href={`/grammar/${slug}/`}>{hub}</a></h2>
