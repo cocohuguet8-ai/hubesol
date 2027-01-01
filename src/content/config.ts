@@ -6,6 +6,7 @@ const lessons = defineCollection({
     title: z.string(),
     seoTitle: z.string().optional(),
     description: z.string(),
+    seoDescription: z.string().optional(),
     level: z.string(),
     hub: z.string(),
     hubSlug: z.string(),

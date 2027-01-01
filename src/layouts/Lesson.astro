@@ -72,7 +72,7 @@ if (quiz) {
   });
 }
 ---
-<Base title={d.seoTitle ?? `${d.title} — HubESOL`} description={d.description} jsonld={jsonld}>
+<Base title={d.seoTitle ?? `${d.title} — HubESOL`} description={d.seoDescription ?? d.description} jsonld={jsonld}>
   <p class="crumbs">
     <a href="/grammar/">Grammar</a> › <a href={`/grammar/${d.hubSlug}/`}>{d.hub}</a> › {d.title}
   </p>

@@ -1,6 +1,8 @@
 ---
 title: "Changes in Reported Speech"
 description: "How pronouns, time words and place words change in reported speech — this to that, now to then, here to there — with an interactive quiz."
+seoTitle: "What words change in reported speech? — HubESOL"
+seoDescription: "What words change in reported speech? Pronouns, now → then, today → that day, here → there. B1 lesson with examples, quiz, exercises and a free PDF."
 level: "B1"
 hub: "Reported Speech"
 hubSlug: "reported-speech"
