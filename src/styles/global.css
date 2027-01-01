@@ -51,6 +51,10 @@ h2 { font-family: var(--font-head); font-weight: 600; font-size: 1.5rem; margin:
 h3 { font-family: var(--font-head); font-weight: 600; font-size: 1.18rem; margin: 1.6rem 0 0.4rem; }
 a { color: var(--accent); }
 .meta { color: var(--muted); font-size: 1.1rem; line-height: 1.6; }
+.byline { color: var(--muted); font-size: 0.88rem; margin: 0 0 0.55rem; }
+.byline a { color: var(--muted); text-decoration: none; }
+.byline a:hover { color: var(--accent); }
+.disclaimer { color: var(--muted); font-size: 0.88rem; margin: 2rem 0 0; }
 
 /* Badges + breadcrumbs */
 .badge {
@@ -315,6 +319,8 @@ footer.site .inner { max-width: var(--max); margin: 0 auto; padding: 1.3rem 1rem
 footer.site .footer-levels { display: flex; flex-wrap: wrap; gap: 0.35rem 0.85rem; align-items: baseline; margin: 0 0 0.7rem; }
 footer.site .footer-levels a { color: var(--muted); text-decoration: none; font-weight: 600; }
 footer.site .footer-levels a:hover { color: var(--accent); }
+footer.site a { color: var(--muted); }
+footer.site a:hover { color: var(--accent); }
 .browse-levels { margin: 0.4rem 0 0; }
 .browse-levels a.is-current { font-weight: 700; }
 

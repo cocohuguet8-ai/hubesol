@@ -20,7 +20,17 @@ const lessons = defineCollection({
     teacherObjectives: z.array(z.string()).default([]),
     related: z.array(z.object({ title: z.string(), href: z.string() })).default([]),
     draft: z.boolean().default(false),
+    updated: z.coerce.date().optional(),
   }),
 });
 
-export const collections = { lessons };
+const about = defineCollection({
+  type: 'content',
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    disclaimer: z.string(),
+  }),
+});
+
+export const collections = { lessons, about };

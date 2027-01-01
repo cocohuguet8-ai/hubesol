@@ -58,7 +58,7 @@ jobs:
         if: steps.pre.outputs.skip == ''
         with:
           ref: main
-          fetch-depth: 1
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         if: steps.pre.outputs.skip == ''

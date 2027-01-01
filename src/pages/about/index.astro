@@ -1,0 +1,58 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getEntry } from 'astro:content';
+import { AUTHOR, ORGANIZATION } from '../../data/author.js';
+
+const about = await getEntry('about', 'index');
+const { Content } = await about.render();
+const d = about.data;
+const pageUrl = 'https://hubesol.com/about/';
+
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': ORGANIZATION.id,
+    name: ORGANIZATION.name,
+    url: ORGANIZATION.url,
+    logo: ORGANIZATION.logo,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    '@id': AUTHOR.id,
+    name: AUTHOR.name,
+    jobTitle: AUTHOR.jobTitle,
+    description: AUTHOR.bio,
+    url: AUTHOR.url,
+    worksFor: { '@id': ORGANIZATION.id },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://hubesol.com/' },
+      { '@type': 'ListItem', position: 2, name: 'About', item: pageUrl },
+    ],
+  },
+];
+---
+<Base title={`${d.title} — HubESOL`} description={d.description} jsonld={jsonld}>
+  <p class="crumbs">
+    <a href="/">Home</a> › About
+  </p>
+  <h1>{d.title}</h1>
+  <p class="meta">ABOUT_INTRO_PENDING</p>
+
+  <div class="prose">
+    <Content />
+  </div>
+
+  <section>
+    <h2>Author</h2>
+    <p class="byline" id="author">{AUTHOR.name}</p>
+    <p>{AUTHOR.bio}</p>
+  </section>
+
+  <p class="disclaimer">{d.disclaimer}</p>
+</Base>

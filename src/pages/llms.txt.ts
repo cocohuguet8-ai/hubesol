@@ -64,6 +64,7 @@ export const GET: APIRoute = async () => {
     link('Grammar', '/grammar/', 'All grammar topics'),
     link('Downloads', '/downloads/', 'Printable cheat sheets and lesson packs'),
     link('Lesson packs for teachers', '/teachers/lesson-packs/', 'Free printable worksheets'),
+    link('About', '/about/', 'About HubESOL and the lesson author'),
     '',
     '## Levels',
     '',
