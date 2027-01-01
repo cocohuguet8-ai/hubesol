@@ -5,11 +5,26 @@ import Faq from '../components/Faq.astro';
 import TeacherBlock from '../components/TeacherBlock.astro';
 import PracticeSection from '../components/practice/PracticeSection.astro';
 import { LEVELS, levelHref } from '../data/levels.js';
+import { AUTHOR, ORGANIZATION } from '../data/author.js';
+import { CEFR_EXAMS, examLabel } from '../data/cefr-exams.js';
+import {
+  formatDisplayDate,
+  lessonSourcePath,
+  resolvePublishedDate,
+  resolveUpdatedDate,
+} from '../lib/git-dates.mjs';
 
 const { lesson, quiz, practice } = Astro.props;
 const d = lesson.data;
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const packHref = `/packs/${lesson.slug.split('/').pop()}-lesson-pack.pdf`;
+const sourcePath = lessonSourcePath(lesson);
+const dateModified = resolveUpdatedDate(sourcePath, d.updated);
+const datePublished = resolvePublishedDate(sourcePath);
+if (!d.level || !CEFR_EXAMS[d.level]) {
+  throw new Error(`Lesson ${lesson.slug} is missing a mapped CEFR level (got ${JSON.stringify(d.level)}).`);
+}
+const levelBadge = examLabel(d.level);
 
 const jsonld = [
   {
@@ -17,10 +32,24 @@ const jsonld = [
     '@type': 'LearningResource',
     name: d.title,
     description: d.description,
-    educationalLevel: d.level,
+    educationalLevel: {
+      '@type': 'DefinedTerm',
+      name: `CEFR ${d.level}`,
+      termCode: d.level,
+      inDefinedTermSet: 'CEFR',
+    },
     learningResourceType: 'Lesson',
     inLanguage: 'en',
     url,
+    dateModified,
+    ...(datePublished ? { datePublished } : {}),
+    author: {
+      '@type': 'Person',
+      '@id': AUTHOR.id,
+      name: AUTHOR.name,
+      url: AUTHOR.url,
+    },
+    publisher: { '@id': ORGANIZATION.id },
     isPartOf: { '@type': 'WebSite', name: 'HubESOL', url: 'https://hubesol.com/' },
   },
   {
@@ -77,8 +106,13 @@ if (quiz) {
     <a href="/grammar/">Grammar</a> › <a href={`/grammar/${d.hubSlug}/`}>{d.hub}</a> › {d.title}
   </p>
   <h1>{d.title}</h1>
+  <p class="byline">
+    By <a href="/about/">{AUTHOR.name}</a>
+    <span aria-hidden="true"> · </span>
+    Updated <time datetime={dateModified}>{formatDisplayDate(dateModified)}</time>
+  </p>
   <p class="meta">
-    <a class="badge" href={levelHref(d.level)} aria-label={`Level: ${d.level}`}>Level: {d.level}</a>
+    <a class="badge" href={levelHref(d.level)} aria-label={`Level: ${levelBadge}`}>{levelBadge}</a>
     {d.description}
   </p>
 

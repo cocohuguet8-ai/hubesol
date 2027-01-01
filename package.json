@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "npm run validate && astro build",
+    "build": "node scripts/ensure-git-history.mjs && npm run validate && node scripts/check-lesson-levels.mjs && astro build && node scripts/check-lesson-levels.mjs --dist",
     "preview": "astro preview",
     "validate": "node scripts/validate-practice.mjs && node scripts/validate-quizzes.mjs",
     "e2e": "node scripts/e2e.mjs",

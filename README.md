@@ -11,6 +11,7 @@ Astro static site. Content lives in `src/content/lessons/` (Markdown) and quizze
 1. Create a GitHub repo `hubesol` and push this folder.
 2. Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git → select the repo.
    - Framework preset: **Astro** · Build command: `npm run build` · Output: `dist`
+   - `npm run build` unshallows the clone when needed so lesson "Updated" dates, JSON-LD `dateModified` and sitemap `<lastmod>` come from each file's last git commit. Cloudflare Pages clones shallowly by default; the build falls back to a frontmatter `updated` date or the build date if git history is unavailable.
 3. In the Pages project → Custom domains → add `hubesol.com` (and `www.hubesol.com`).
    Cloudflare handles SSL automatically.
 4. Every future `git push` deploys automatically.
