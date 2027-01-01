@@ -15,10 +15,17 @@ PAGE = landscape(A4)  # 841.8898 x 595.2756
 LEFT = 39.68504
 RIGHT = 802.2047
 TABLE_W = 762.5197
-COL_X = (0.0, 152.5039, 350.7591, 564.2646)
-HEADER_H = 19.0
-ROW_H = 17.5
-TABLE_H = HEADER_H + 4 * ROW_H  # 89
+# Wider example column so 11 pt italic examples stay inside the cell.
+COL_X = (0.0, 162.0, 307.0, 557.0)
+HEADER_H = 22.0
+ROW_H = 23.0
+TABLE_H = HEADER_H + 4 * ROW_H  # 114
+TABLE_GAP = 8.0
+NAME_SIZE = 11.0
+BODY_SIZE = 11.0
+HEADER_LABEL_SIZE = 10.5
+SECTION_SIZE = 11.0
+CELL_PAD_X = 6.0
 
 INK = (0.070588, 0.078431, 0.101961)
 MUTED = (0.419608, 0.447059, 0.501961)
@@ -73,7 +80,7 @@ NOTE_LINE_1 = [
     ("Helvetica-Bold", "Remember:"),
     (
         "Helvetica",
-        " For questions and negatives, use the auxiliary (do/does/did in simple tenses): ",
+        " for questions and negatives, use the auxiliary (do/does/did in the present simple and past simple): ",
     ),
     ("Helvetica-Bold", "Do"),
     ("Helvetica", " you work? / I "),
@@ -87,7 +94,13 @@ NOTE_LINE_1 = [
 NOTE_LINE_2 = [
     ("Helvetica", "Full lessons, quizzes and printable packs at hubesol.com/grammar/verb-tenses/"),
 ]
-GOING_TO_NOTE = "Also: be going to for plans"
+GOING_TO_NOTE = (
+    "Also: be going to + base verb for plans and predictions from evidence (I'm going to work.)"
+)
+
+
+def baseline_in_row(row_bottom, row_height, font_size):
+    return row_bottom + (row_height - font_size) / 2.0 + 1.0
 
 
 def draw_header_footer(c):
@@ -118,8 +131,9 @@ def draw_header_footer(c):
 
 def draw_table(c, bottom, section):
     color = section["color"]
-    # row backgrounds, top to bottom
-    y = bottom + TABLE_H
+    top = bottom + TABLE_H
+
+    y = top
     c.setFillColorRGB(*color)
     c.rect(LEFT, y - HEADER_H, TABLE_W, HEADER_H, fill=1, stroke=0)
     y -= HEADER_H
@@ -128,36 +142,38 @@ def draw_table(c, bottom, section):
         c.rect(LEFT, y - ROW_H, TABLE_W, ROW_H, fill=1, stroke=0)
         y -= ROW_H
 
-    # header labels
     c.setFillColorRGB(*WHITE)
-    c.setFont("Helvetica-Bold", 10.5)
-    c.drawString(LEFT + 5, bottom + 73.5 + 1.5, section["title"])
-    c.setFont("Helvetica-Bold", 8.6)
+    c.setFont("Helvetica-Bold", SECTION_SIZE)
+    c.drawString(
+        LEFT + CELL_PAD_X,
+        baseline_in_row(top - HEADER_H, HEADER_H, SECTION_SIZE),
+        section["title"],
+    )
+    c.setFont("Helvetica-Bold", HEADER_LABEL_SIZE)
+    header_base = baseline_in_row(top - HEADER_H, HEADER_H, HEADER_LABEL_SIZE)
     for label, x in (("Form", COL_X[1]), ("Example", COL_X[2]), ("Use it for", COL_X[3])):
-        c.drawString(LEFT + x + 5, bottom + 74.5 + 1.4, label)
+        c.drawString(LEFT + x + CELL_PAD_X, header_base, label)
 
-    # body rows
-    row_name_y = [56.0, 38.5, 21.0, 3.5]
-    row_cell_y = [56.25, 38.75, 21.25, 3.75]
+    name_base_offset = baseline_in_row(0, ROW_H, NAME_SIZE)
+    body_base_offset = baseline_in_row(0, ROW_H, BODY_SIZE)
     for i, (name, form, example, use) in enumerate(section["rows"]):
+        row_bottom = top - HEADER_H - (i + 1) * ROW_H
         c.setFillColorRGB(*INK)
-        c.setFont("Helvetica-Bold", 8.8)
-        c.drawString(LEFT + 5, bottom + row_name_y[i] + 1.7, name)
-        c.setFont("Helvetica", 8.3)
-        c.drawString(LEFT + COL_X[1] + 5, bottom + row_cell_y[i] + 1.7, form)
+        c.setFont("Helvetica-Bold", NAME_SIZE)
+        c.drawString(LEFT + CELL_PAD_X, row_bottom + name_base_offset, name)
+        c.setFont("Helvetica", BODY_SIZE)
+        c.drawString(LEFT + COL_X[1] + CELL_PAD_X, row_bottom + body_base_offset, form)
         c.setFillColorRGB(*EXAMPLE)
-        c.setFont("Helvetica-Oblique", 8.3)
-        c.drawString(LEFT + COL_X[2] + 5, bottom + row_cell_y[i] + 1.7, example)
+        c.setFont("Helvetica-Oblique", BODY_SIZE)
+        c.drawString(LEFT + COL_X[2] + CELL_PAD_X, row_bottom + body_base_offset, example)
         c.setFillColorRGB(*INK)
-        c.setFont("Helvetica", 8.3)
-        c.drawString(LEFT + COL_X[3] + 5, bottom + row_cell_y[i] + 1.7, use)
+        c.setFont("Helvetica", BODY_SIZE)
+        c.drawString(LEFT + COL_X[3] + CELL_PAD_X, row_bottom + body_base_offset, use)
 
-    # grid
     c.setStrokeColorRGB(*LINE)
     c.setLineWidth(0.4)
     c.setLineJoin(1)
     c.setLineCap(1)
-    top = bottom + TABLE_H
     c.rect(LEFT, bottom, TABLE_W, TABLE_H, fill=0, stroke=1)
     c.line(LEFT, top - HEADER_H, RIGHT, top - HEADER_H)
     for i in range(1, 4):
@@ -187,7 +203,29 @@ def draw_note_box(c, bottom, height, lines, leading=10.0):
         y -= leading
 
 
+def assert_fits():
+    col_rights = list(COL_X[1:]) + [TABLE_W]
+    for section in SECTIONS:
+        for name, form, example, use in section["rows"]:
+            cells = (
+                (name, "Helvetica-Bold", NAME_SIZE, 0, col_rights[0]),
+                (form, "Helvetica", BODY_SIZE, COL_X[1], col_rights[1]),
+                (example, "Helvetica-Oblique", BODY_SIZE, COL_X[2], col_rights[2]),
+                (use, "Helvetica", BODY_SIZE, COL_X[3], col_rights[3]),
+            )
+            for text, font, size, x0, x1 in cells:
+                width = stringWidth(text, font, size)
+                if CELL_PAD_X + width > (x1 - x0) - 4:
+                    raise SystemExit(f"overflow: {text!r} in column {x0}-{x1}")
+    note_w = sum(stringWidth(text, font, 8.3) for font, text in NOTE_LINE_1)
+    if note_w > TABLE_W - 16:
+        raise SystemExit(f"remember note overflow: {note_w}")
+    if stringWidth(GOING_TO_NOTE, "Helvetica", 8.3) > TABLE_W - 16:
+        raise SystemExit("going-to note overflow")
+
+
 def build():
+    assert_fits()
     c = canvas.Canvas(OUT, pagesize=PAGE)
     c.setTitle("The 12 English Tenses — One-Page Cheat Sheet")
     c.setAuthor("HubESOL")
@@ -204,26 +242,33 @@ def build():
         "Form, example and use for every tense. Present, past and future — at a glance.",
     )
 
-    # Same table positions as the original one-page sheet.
-    draw_table(c, 396.0787, SECTIONS[0])
-    draw_table(c, 302.0787, SECTIONS[1])
-    draw_table(c, 208.0787, SECTIONS[2])
+    present_top = 485.0787
+    present_bottom = present_top - TABLE_H
+    past_bottom = present_bottom - TABLE_GAP - TABLE_H
+    future_bottom = past_bottom - TABLE_GAP - TABLE_H
+    draw_table(c, present_bottom, SECTIONS[0])
+    draw_table(c, past_bottom, SECTIONS[1])
+    draw_table(c, future_bottom, SECTIONS[2])
 
+    going_y = future_bottom - 16.0
     c.setFillColorRGB(*INK)
     c.setFont("Helvetica", 8.3)
-    c.drawString(LEFT + 8, 192.5, GOING_TO_NOTE)
+    c.drawString(LEFT + 8, going_y, GOING_TO_NOTE)
 
     note_lines = [NOTE_LINE_1, NOTE_LINE_2]
     leading = 10.0
     pad_top = 8.0
     pad_bot = 6.0
     height = pad_top + pad_bot + 8.3 + leading * (len(note_lines) - 1)
-    note_top = 186.0
+    note_top = going_y - 8.0
     note_bottom = note_top - height
+    if note_bottom < 42:
+        raise SystemExit(f"note box collides with footer: bottom={note_bottom}")
     draw_note_box(c, note_bottom, height, note_lines, leading=leading)
 
     c.save()
     print("wrote", OUT)
+    print("tables", present_bottom, past_bottom, future_bottom, "note", note_bottom)
 
 
 if __name__ == "__main__":
