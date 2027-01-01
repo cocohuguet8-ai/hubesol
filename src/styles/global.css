@@ -150,6 +150,8 @@ a.badge:hover { color: var(--accent); border-color: var(--accent); }
   display: inline-flex; align-items: center; justify-content: center;
   flex: none;
 }
+.prose.about-page h2 { display: block; }
+.prose.about-page h2::before { content: none; display: none; }
 
 /* Tables */
 table {
